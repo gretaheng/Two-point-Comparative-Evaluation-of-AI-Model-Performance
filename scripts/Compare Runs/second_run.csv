@@ -1,0 +1,944 @@
+model,record type,prompt,LC-no.,FAST-no.,LCGFT-no.,KW-no.,,LCSH,LCSH URI,FAST,FAST URI,LCGFT,LCGFT URI,Keywords
+ChatGPT 5.2,English-Mono1,Prompt 1,4,5,0,10,,"Dolls—Fiction.
+Voyages and travels—Fiction.
+United States—History—19th century—Fiction.
+Diaries—Fiction",,"Dolls (fast) — Fiction.
+Voyages and travels (fast) — Fiction.
+United States—History—19th century (fast) — Fiction.
+Diary fiction (fast).
+Children’s fiction (fast).",,,,Hitty; doll’s memoir; sea voyages; whaling; India; daguerreotype; Adelina Patti; New England; 19th century; children’s classic.
+ChatGPT 5.2,English-Mono1,Prompt 1 with example,3,3,2,7,,"Dolls—Fiction
+Adventure stories 
+United States—History—19th century—Fiction","http://id.loc.gov/authorities/subjects/sh85038982
+http://id.loc.gov/authorities/subjects/sh85001069
+http://id.loc.gov/authorities/subjects/sh85140204","Dolls 
+Adventure stories 
+United States","http://id.worldcat.org/fast/983827
+http://id.worldcat.org/fast/932370
+http://id.worldcat.org/fast/01240105","Historical fiction
+Adventure fiction","http://id.loc.gov/authorities/genreForms/gf2014026369
+http://id.loc.gov/authorities/genreForms/gf2014026245",dolls; children’s literature; New England; 19th‑century America; adventure; travel; fictional memoir
+ChatGPT 5.2,English-Mono1,Prompt 2,3,1,0,0,,"Dolls—Fiction. 
+Children’s literature, American. 
+Voyages and travels—Fiction. ","https://id.loc.gov/authorities/subjects/sh85039032
+https://id.loc.gov/authorities/subjects/sh85023538
+https://id.loc.gov/authorities/subjects/sh85144335","Adventure stories.
+",http://id.worldcat.org/fast/813215,,,
+ChatGPT 5.2,English-Mono1,Prompt 2 with example,3,1,2,0,,"Dolls—Fiction. 
+Voyages and travels—Fiction. 
+Whaling—Fiction.",,"Dolls—Fiction, ",http://id.worldcat.org/fast/159078,Children’s fiction ; Novels,,
+ChatGPT 5.2,English-Serial,Prompt 1,4,4,0,7,,"Ontario Historical Society — Reports.
+Learned institutions and societies — Ontario.
+Ontario — History — Societies, etc.
+Ontario — History — 20th century.",,"Ontario Historical Society
+Learned institutions and societies
+History
+Ontario",,,,"Ontario Historical Society
+Annual reports
+Historical societies
+Ontario history
+Learned societies
+Canada history
+1910 publications"
+ChatGPT 5.2,English-Serial,Prompt 1 with example,3,3,0,0,,"Ontario Historical Society — History
+Learned institutions and societies — Ontario
+Ontario — History
+","http://id.loc.gov/authorities/subjects/sh2008006476
+http://id.loc.gov/authorities/subjects/sh85075947
+http://id.loc.gov/authorities/subjects/sh85094933","Learned institutions and societies
+History
+Ontario
+","http://id.worldcat.org/fast/997430
+http://id.worldcat.org/fast/958235
+http://id.worldcat.org/fast/1204553",,,
+ChatGPT 5.2,English-Serial,Prompt 2,0,0,0,0,,,,,,,,
+ChatGPT 5.2,English-Serial,Prompt 2 with example,0,0,0,0,,,,,,,,
+ChatGPT 5.2,English-Series,Prompt 1,4,4,0,6,,"Wave drag (Aerodynamics)
+Aerodynamics, Supersonic
+Aircraft—Aerodynamics
+Airplanes—Design and construction",,"Aerodynamics
+Supersonic flow
+Airplanes
+Drag (Aerodynamics)",,,,Aircraft wave drag; supersonic aerodynamics; NASA technical reports; Langley Research Center; aerodynamic analysis; aircraft performance
+ChatGPT 5.2,English-Series,Prompt 1 with example,4,3,0,6,,"Aerodynamics, Supersonic
+Wave drag
+Airplanes—Design and construction
+Aeronautics—Research—United States","http://id.loc.gov/authorities/subjects/sh85001375
+http://id.loc.gov/authorities/subjects/sh85145738
+http://id.loc.gov/authorities/subjects/sh85001669
+http://id.loc.gov/authorities/subjects/sh85001410","Aerodynamics, Supersonic
+Wave drag
+Aircraft design","http://id.worldcat.org/fast/797249
+http://id.worldcat.org/fast/1167417
+http://id.worldcat.org/fast/796446",,,Aircraft wave drag; supersonic aerodynamics; NASA technical reports; Langley Research Center; aerodynamic analysis; aerospace engineering
+ChatGPT 5.2,English-Series,Prompt 2,1,0,0,0,,"Aircraft wave drag $x Analysis.",,,,,,
+ChatGPT 5.2,English-Series,Prompt 2 with example,0,0,0,0,,,,,,,,
+ChatGPT 5.2,English-Mono2-Fiction,Prompt 1,5,5,0,6,,"World War, 1914–1918 — Fiction
+Americans — Italy — Fiction
+Love stories
+War stories
+Ambulance drivers — Fiction","Aeronautics—Research—United States, http://id.loc.gov/authorities/subjects/sh85001410","World War (1914–1918)
+Americans
+Italy
+Love stories
+War stories",,,,"Ernest Hemingway
+First World War
+Modernist literature
+American fiction
+War and romance
+Lost Generation"
+ChatGPT 5.2,English-Mono2-Fiction,Prompt 1 with example,3,3,2,5,,"World War, 1914–1918—Fiction
+American fiction—20th century
+Love stories","http://id.loc.gov/authorities/subjects/sh85148273
+http://id.loc.gov/authorities/subjects/sh85004334
+http://id.loc.gov/authorities/subjects/sh85078428","World War, 1914–1918 (Fiction)
+American fiction
+Love stories","http://id.worldcat.org/fast/1181287
+http://id.worldcat.org/fast/854099
+http://id.worldcat.org/fast/1012497","War fiction
+Love stories","http://id.loc.gov/authorities/genreForms/gf2014026339
+http://id.loc.gov/authorities/genreForms/gf2014026341",World War I; American literature; expatriates; romance; modernist fiction
+ChatGPT 5.2,English-Mono2-Fiction,Prompt 2,3,4,2,5,,"World War, 1914–1918 — Fiction
+Americans — Italy — Fiction
+Love stories",,"World War, 1914-1918
+Americans
+Italy
+Love stories",,"War fiction
+Romance fiction",,"World War I
+American expatriates
+Italy
+War and love
+Modernist literature"
+ChatGPT 5.2,English-Mono2-Fiction,Prompt 2 with example,3,2,1,0,,"War stories, American
+World War, 1914–1918—Fiction
+American fiction—20th century","http://id.loc.gov/authorities/subjects/sh85145420
+http://id.loc.gov/authorities/subjects/sh2008105963
+http://id.loc.gov/authorities/subjects/sh85004228","World War I
+War stories","http://id.worldcat.org/fast/1204285
+http://id.worldcat.org/fast/1164296",War fiction,http://id.loc.gov/authorities/genreForms/gf2014026359,
+ChatGPT 5.2,English-Mono3-NonFiction,Prompt 1,3,4,0,10,,"Lincoln, Abraham, 1809–1865 — Bibliography — Catalogs
+Booksellers’ catalogs — Illinois — Moline
+Rare books — United States — Catalogs",,"Lincoln, Abraham, 1809–1865
+Bibliographies
+Rare books
+Booksellers’ catalogs",,,,Lincolniana; Abraham Lincoln; rare books; book catalogs; bookseller catalogs; bibliographies; Fish bibliography; Oakleaf bibliography; Americana; Illinois publishing
+ChatGPT 5.2,English-Mono3-NonFiction,Prompt 1 with example,3,3,0,6,,"Lincoln, Abraham, 1809–1865—Bibliography
+Presidents—United States—Bibliography
+Book catalogs","http://id.loc.gov/authorities/subjects/sh85077184
+http://id.loc.gov/authorities/subjects/sh85106541
+http://id.loc.gov/authorities/subjects/sh85015829","Lincoln, Abraham, 1809–1865
+Bibliographies
+Booksellers’ catalogs","http://id.worldcat.org/fast/1063791
+http://id.worldcat.org/fast/832384
+http://id.worldcat.org/fast/830260",,,Lincolniana; Abraham Lincoln; rare books; book trade catalogs; bibliographies; Americana
+ChatGPT 5.2,English-Mono3-NonFiction,Prompt 2,3,4,0,6,,"Lincoln, Abraham, 1809–1865 — Bibliography
+Booksellers’ catalogs — Illinois — Moline
+Americana — Bibliography",,"Abraham Lincoln (1809–1865)
+Bibliographies
+Booksellers catalogs
+Illinois",,,,Lincolniana; rare books; antiquarian bookselling; dealer catalog; Fish bibliography; Oakleaf bibliography
+ChatGPT 5.2,English-Mono3-NonFiction,Prompt 2 with example,3,3,1,0,,"Lincoln, Abraham, 1809–1865 — Bibliography — Catalogs
+Book catalogs — Illinois
+Antiquarian booksellers — United States","http://id.loc.gov/authorities/subjects/sh85077216
+http://id.loc.gov/authorities/subjects/sh85015750
+http://id.loc.gov/authorities/subjects/sh85005561","Abraham Lincoln (1809–1865)
+Bibliographies
+Book catalogs","http://id.worldcat.org/fast/34418
+http://id.worldcat.org/fast/830181
+http://id.worldcat.org/fast/832171",Booksellers’ catalogs,http://id.loc.gov/authorities/genreForms/gf2014026045,
+ChatGPT 5.2,English-Mono4-FInctionWSpecial Font,Prompt 1,5,5,0,6,,"Wordless books
+Wood engraving, American
+Artists — Fiction
+Allegories
+Social problems — Fiction",,"Wordless books
+Wood engraving
+Allegory
+Artists
+United States",,,,"Wordless novel
+Woodcuts
+Graphic narrative
+Visual storytelling
+American modernism
+Expressionism"
+ChatGPT 5.2,English-Mono4-FInctionWSpecial Font,Prompt 1 with example,4,3,1,6,,"Woodcut books—United States
+Graphic novels—United States
+Artists—Fiction
+Capitalism—Fiction","http://id.loc.gov/authorities/subjects/sh85148118
+http://id.loc.gov/authorities/subjects/sh2002005203
+http://id.loc.gov/authorities/subjects/sh85008221
+http://id.loc.gov/authorities/subjects/sh85019802","Graphic novels
+Wood engraving
+Artists","http://id.worldcat.org/fast/1012163
+http://id.worldcat.org/fast/1186404
+http://id.worldcat.org/fast/817301",Graphic novels,http://id.loc.gov/authorities/genreForms/gf2014026205,Woodcut novels; wordless books; visual narrative; American graphic art; 20th-century illustration; social criticism
+ChatGPT 5.2,English-Mono4-FInctionWSpecial Font,Prompt 2,4,4,3,0,,"Wordless books
+Artists—Fiction
+Good and evil—Fiction
+Wood engraving, American—20th century",,"Artists
+Good and evil
+Wordless books
+Wood engraving",,"Graphic novels
+Woodcut novels
+Fiction",,
+ChatGPT 5.2,English-Mono4-FInctionWSpecial Font,Prompt 2 with example,3,2,2,5,,"Artists—Fiction
+Wordless books
+Graphic novels
+","http://id.loc.gov/authorities/subjects/sh85008279
+http://id.loc.gov/authorities/subjects/sh85148657
+http://id.loc.gov/authorities/subjects/sh2002007202","Artists
+Graphic novels
+","http://id.worldcat.org/fast/817080
+http://id.worldcat.org/fast/1423886","Graphic novels
+Wordless books
+","http://id.loc.gov/authorities/genreForms/gf2014026297
+http://id.loc.gov/authorities/genreForms/gf2014026299","Wordless novel
+Woodcut illustration
+Expressionism
+Faustian bargain
+American graphic novels"
+ChatGPT 5.2,Non-Latin,Prompt 1,5,5,0,11,,"Reference services (Libraries)
+Reference books
+Library science
+Information services
+Academic libraries — Services",,"Reference services (Libraries)
+Reference books
+Library science
+Information services
+Librarians",,,,"Reference service, library science, information science, bibliographies, indexes, encyclopedias, user education, reference interview, information technology, academic libraries, Punjab University."
+ChatGPT 5.2,Non-Latin,Prompt 1 with example,4,4,0,9,,"Reference services (Libraries)
+Library science
+Bibliography
+Information services
+","http://id.loc.gov/authorities/subjects/sh85112557
+http://id.loc.gov/authorities/subjects/sh85076545
+http://id.loc.gov/authorities/subjects/sh85013156
+http://id.loc.gov/authorities/subjects/sh85066055","Reference services
+Library science
+Bibliography
+Information services
+","http://id.worldcat.org/fast/1094355
+http://id.worldcat.org/fast/997590
+http://id.worldcat.org/fast/832562
+http://id.worldcat.org/fast/970341",,,Reference service; Library and information science; Bibliography; Encyclopedias; Classification systems; National bibliographies; Information sources; Punjabi library science literature; India—Library science.
+ChatGPT 5.2,Non-Latin,Prompt 2,4,4,0,9,,"Reference services (Libraries)
+Reference books
+Library science—India
+Information services",,"Reference services (Libraries)
+Library science
+Information services
+Reference books",,,,Reference service; Library science; Punjabi language library science texts; Information science education; Academic libraries; Bibliographic tools; Encyclopedias; Indexes; Library users services.
+ChatGPT 5.2,Non-Latin,Prompt 2 with example,3,3,1,0,,"Reference services (Libraries)
+Reference books
+Library science","http://id.loc.gov/authorities/subjects/sh85112493
+http://id.loc.gov/authorities/subjects/sh85112499
+http://id.loc.gov/authorities/subjects/sh85076628","Reference services (Libraries)
+Reference books
+Library science","http://id.worldcat.org/fast/1094159
+http://id.worldcat.org/fast/1094155
+http://id.worldcat.org/fast/997475",Textbooks,http://id.loc.gov/authorities/genreForms/gf2014026154,
+DeepSeek,English-Mono1,Prompt 1,5,5,0,10,,"Dolls -- Juvenile fiction
+Adventure stories
+Historical fiction
+Voyages and travels -- Fiction
+Newbery Medal -- 1930",,"Dolls -- Fiction
+Adventure and adventurers -- Fiction
+Sea stories
+Nineteenth century -- Fiction
+Autobiographical fiction",,,,"Hitty (doll)
+Hundred years
+Memoir (fictional)
+Whaling voyage
+India adventure
+19th-century America
+Daguerreotype
+Auction
+Children’s classic
+Newbery Award"
+DeepSeek,English-Mono1,Prompt 1 with example,4,3,2,0,,"Dolls--Fiction
+Voyages and travels--Fiction
+Adventure stories
+Newbery Medal","http://id.loc.gov/authorities/subjects/sh2008102335
+http://id.loc.gov/authorities/subjects/sh2008113316
+http://id.loc.gov/authorities/subjects/sh2007100965
+http://id.loc.gov/authorities/subjects/sh85091525","Dolls
+Adventure stories
+Newbery Medal","http://id.worldcat.org/fast/896492
+http://id.worldcat.org/fast/796975
+http://id.worldcat.org/fast/1036776","Fiction
+Adventure fiction","http://id.loc.gov/authorities/genreForms/gf2014026339
+http://id.loc.gov/authorities/genreForms/gf2014026215",
+DeepSeek,English-Mono1,Prompt 2,,,,,,,,,,,,"Dolls – Fiction
+Adventure stories
+Children’s stories
+Historical fiction
+United States – Social life and customs – 19th century – Fiction
+Sea stories
+Voyages and travels – Fiction
+Genre/Form: Juvenile fiction
+(Assigned using LCSH/FAST based on content inferred from title and chapter titles.)"
+DeepSeek,English-Mono1,Prompt 2 with example,4,3,2,0,,"Dolls--Fiction
+Adventure stories
+Newbery Medal
+United States--Social life and customs--19th century--Fiction","http://id.loc.gov/authorities/subjects/sh2008102312
+http://id.loc.gov/authorities/subjects/sh85001073
+http://id.loc.gov/authorities/subjects/sh85091399
+http://id.loc.gov/authorities/subjects/sh2007101045","Dolls--Fiction
+Adventure fiction
+Newbery Medal","http://id.worldcat.org/fast/1728849
+http://id.worldcat.org/fast/796415
+http://id.worldcat.org/fast/1036839","Adventure fiction
+Historical fiction","http://id.loc.gov/authorities/genreForms/gf2014026219
+http://id.loc.gov/authorities/genreForms/gf2014026370",
+DeepSeek,English-Serial,Prompt 1,4,4,0,8,,"Ontario Historical Society -- Periodicals.
+Ontario -- History -- Societies, etc. -- Periodicals.
+Ontario -- History -- 1867-1918 -- Sources.
+Historical societies -- Ontario -- Periodicals.",,"Historical societies. (facet: Corporate)
+Ontario. (facet: Geographic)
+Annual reports. (facet: Form/Genre)
+(facet: Chronological)",,,,"annual report, history, society, proceedings, Ontario, Canada, 20th century, 1910."
+DeepSeek,English-Serial,Prompt 1 with example,3,3,1,0,," Ontario--History--Societies, etc.
+ Historical societies--Ontario
+ Annual reports","http://id.loc.gov/authorities/subjects/sh85094831;
+http://id.loc.gov/authorities/subjects/sh85061181;
+http://id.loc.gov/authorities/subjects/sh85004991"," Historical societies
+ Annual reports;
+ Ontario","http://id.worldcat.org/fast/958221;
+http://id.worldcat.org/fast/809870;
+http://id.worldcat.org/fast/1204832", Annual reports,http://id.loc.gov/authorities/genreForms/gf2014026056,
+DeepSeek,English-Serial,Prompt 2,4,0,1,0,,"Ontario Historical Society -- Periodicals.
+Ontario -- History -- Societies, etc.
+Historical societies -- Ontario -- Periodicals.
+Annual reports.",,,,Annual reports.,,
+DeepSeek,English-Serial,Prompt 2 with example,3,3,2,0,,"Ontario--History--Societies, etc.
+Historical societies--Ontario
+Societies--Yearbooks","http://id.loc.gov/authorities/subjects/sh2006005293
+http://id.loc.gov/authorities/subjects/sh85061199
+http://id.loc.gov/authorities/subjects/sh99003043","Ontario,
+Historical societies
+Yearbooks","http://id.worldcat.org/fast/1204832
+http://id.worldcat.org/fast/958154
+http://id.worldcat.org/fast/1181468","Yearbooks
+Annual reports","http://id.loc.gov/authorities/genreForms/gf2014026198
+http://id.loc.gov/authorities/genreForms/gf2014026059",
+DeepSeek,English-Series,Prompt 1,4,3,0,6,,"Aerodynamic wave drag
+Supersonic aerodynamics
+Airplanes -- Design and construction
+United States. National Aeronautics and Space Administration -- Publications.",,"Wave drag
+Aerodynamics, Supersonic
+Technical reports",,,,"Aircraft drag, wave drag analysis, NASA report, NASA TM, Langley Research Center, declassified document."
+DeepSeek,English-Series,Prompt 1 with example,3,2,1,0,,"Aerodynamic wave drag
+Airplanes--Design and construction
+Supersonic aerodynamics","http://id.loc.gov/authorities/subjects/sh85001304;
+http://id.loc.gov/authorities/subjects/sh85002849;
+http://id.loc.gov/authorities/subjects/sh85130646","Aerodynamic wave drag
+Airplanes--Design and construction","http://id.worldcat.org/fast/797954
+http://id.worldcat.org/fast/803316",Technical reports,http://id.loc.gov/authorities/genreForms/gf2015026093,
+DeepSeek,English-Series,Prompt 2,3,0,1,0,,"Aerodynamic wave drag 
+Aerodynamics--Research 
+Technical reports 
+",(LCSH: sh85001302); (LCSH: sh85001314); (LCSH: sh85133126),,,NASA technical memorandum (genre/form),,
+DeepSeek,English-Series,Prompt 2 with example,3,2,2,0,,"Aerodynamics, Supersonic
+Wave drag (Aerodynamics)
+Aircraft—Design and construction","http://id.loc.gov/authorities/subjects/sh85001309
+http://id.loc.gov/authorities/subjects/sh2012000263
+http://id.loc.gov/authorities/subjects/sh85002735","Aerodynamics
+Aircraft","http://id.worldcat.org/fast/797829
+http://id.worldcat.org/fast/802703","Technical reports
+Government publications","http://id.loc.gov/authorities/genreForms/gf2015026093
+http://id.loc.gov/authorities/genreForms/gf2014026039",
+DeepSeek,English-Mono2-Fiction,Prompt 1,7,5,0,7,,"World War, 1914–1918 -- Fiction
+War stories
+Love stories
+American fiction -- 20th century
+Italy -- Fiction
+Nurses -- Fiction
+Soldiers -- Fiction",,"War fiction
+Historical fiction
+Love stories
+World War (1914–1918) -- Fiction
+Hemingway, Ernest -- Criticism and interpretation",,,,"WWI
+Ambulance drivers
+Retreat from Caporetto
+Romance
+Tragedy
+Lost Generation
+Modern Library edition"
+DeepSeek,English-Mono2-Fiction,Prompt 1 with example,5,3,3,0,,"American fiction--20th century
+World War, 1914-1918--Fiction
+War stories
+Love stories
+Italy--History--1914-1945--Fiction","http://id.loc.gov/authorities/subjects/sh85004321
+http://id.loc.gov/authorities/subjects/sh2008113356
+http://id.loc.gov/authorities/subjects/sh85145218
+http://id.loc.gov/authorities/subjects/sh85078519
+http://id.loc.gov/authorities/subjects/sh2008124161","War stories
+Historical fiction
+Love stories","http://id.worldcat.org/fast/1170621
+http://id.worldcat.org/fast/957973
+http://id.worldcat.org/fast/1002989","Fiction
+Historical fiction
+War fiction","http://id.loc.gov/authorities/genreForms/gf2014026339
+http://id.loc.gov/authorities/genreForms/gf2014026370
+http://id.loc.gov/authorities/genreForms/gf2014026594",
+DeepSeek,English-Mono2-Fiction,Prompt 2,5,3,3,0,,"World War, 1914-1918 -- Fiction
+War stories
+Love stories
+Italy -- Fiction
+Americans -- Italy -- Fiction",,"World War (1914-1918) 
+War stories 
+Love stories","(OCoLC)fst01180746
+(OCoLC)fst01170627
+(OCoLC)fst01002949","Historical fiction (LCGFT)
+War fiction (LCGFT)
+Novels (LCGFT)",,
+DeepSeek,English-Mono2-Fiction,Prompt 2 with example,5,2,2,0,,"World War, 1914-1918--Fiction
+War stories
+Love stories
+Americans--Italy--Fiction
+Italy--History--1914-1945--Fiction","http://id.loc.gov/authorities/subjects/sh2008113809
+http://id.loc.gov/authorities/subjects/sh85145220
+http://id.loc.gov/authorities/subjects/sh85078519
+http://id.loc.gov/authorities/subjects/sh2009114769
+http://id.loc.gov/authorities/subjects/sh2008104967","War stories
+Love stories","http://id.worldcat.org/fast/1170625
+http://id.worldcat.org/fast/1002575","Fiction
+War fiction","http://id.loc.gov/authorities/genreForms/gf2014026339
+http://id.loc.gov/authorities/genreForms/gf2014026578",
+DeepSeek,English-Mono3-NonFiction,Prompt 1,4,5,0,6,,"Lincoln, Abraham, 1809-1865 -- Bibliography -- Catalogs. Lincoln, Abraham, 1809-1865 -- Bibliography -- Auction catalogs. Booksellers' catalogs -- United States. Auction catalogs -- United States.",,"Catalogs. (Topical) | Lincoln, Abraham, 1809-1865. (Personal) | Booksellers' catalogs. (Form/Genre) | Auction catalogs. (Form/Genre) | United States. (Geographic)",,,,Lincolniana; Fish bibliography; Oakleaf bibliography; Rare books; Sale catalog; Bibliographies.
+DeepSeek,English-Mono3-NonFiction,Prompt 1 with example,3,2,2/1,0,,"Lincoln, Abraham, 1809-1865--Bibliography--Catalogs
+Catalogs, Booksellers'. 
+Bibliography--Catalogs.","http://id.loc.gov/authorities/subjects/sh85077017
+http://id.loc.gov/authorities/subjects/sh85020989
+http://id.loc.gov/authorities/subjects/sh85013863","Catalogs.
+Booksellers' catalogs. ","http://id.worldcat.org/fast/846242
+http://id.worldcat.org/fast/1736229","Catalogs. 
+Keywords: Lincolniana; bibliography; rare books; Fish bibliography; Oakleaf bibliography; bookseller catalog",http://id.loc.gov/authorities/genreForms/gf2014026057,
+DeepSeek,English-Mono3-NonFiction,Prompt 2,1,0,1,0,,"Lincoln, Abraham, 1809-1865--Bibliography--Catalogs.",,,,Catalogs; Bibliographies.,,
+DeepSeek,English-Mono3-NonFiction,Prompt 2 with example,2,3,1,0,,"Catalogs, Booksellers'--United States; Lincoln, Abraham, 1809-1865--Bibliography--Catalogs",http://id.loc.gov/authorities/subjects/sh85020955; http://id.loc.gov/authorities/subjects/sh85077007,"Catalogs (documents); Booksellers' catalogs; Lincoln, Abraham, 1809-1865",http://id.worldcat.org/fast/1927263; http://id.worldcat.org/fast/826499;  http://id.worldcat.org/fast/30196,Catalogs (documents),http://id.loc.gov/authorities/genreForms/gf2014026057,
+DeepSeek,English-Mono4-FInctionWSpecial Font,Prompt 1,5,3,0,8,,"Wordless novels.
+Graphic novels.
+Wood-engraving, American -- 20th century.
+Good and evil -- Fiction.
+Allegories.",,"Wordless books. (Fast)
+Wood-engraving. (Fast)
+Artists -- Fiction. (Fast)",,,,"Woodcut novel, silent novel, visual narrative, Lynd Ward, American printmaking, expressionism, morality tale, 1920s."
+DeepSeek,English-Mono4-FInctionWSpecial Font,Prompt 1 with example,4,2,2,6,,"American fiction--20th century
+Wood-engraving, American--20th century
+Graphic novels
+Stories without words","http://id.loc.gov/authorities/subjects/sh85004320
+http://id.loc.gov/authorities/subjects/sh85147777
+http://id.loc.gov/authorities/subjects/sh94008233
+http://id.loc.gov/authorities/subjects/sh85128419","Graphic novels
+Woodcuts","http://id.worldcat.org/fast/1726637
+http://id.worldcat.org/fast/1179519","Graphic novels
+Wordless novels","http://id.loc.gov/authorities/genreForms/gf2014026362
+http://id.loc.gov/authorities/genreForms/gf2014026972","Lynd Ward, wordless novel, woodcut novel, visual narrative, American artist, Depression-era art"
+DeepSeek,English-Mono4-FInctionWSpecial Font,Prompt 2,0,2,1,3,,,,"Ward, Lynd, 1905-1985 -- Fiction?
+Fables",http://id.worldcat.org/fast/1726604,Wordless novels.,http://id.loc.gov/authorities/genreForms/gf2014026593,"Wood-engraving, American -- 20th century.
+Stories without words.
+Novels."
+DeepSeek,English-Mono4-FInctionWSpecial Font,Prompt 2 with example,3,0,3,0,,"Stories without words
+Wood-engraving, American--20th century
+Ward, Lynd, 1905-1985. Gods' man","http://id.loc.gov/authorities/subjects/sh85128386
+http://id.loc.gov/authorities/subjects/sh85147864
+http://id.loc.gov/authorities/names/no2016091412",,,"Wordless novels
+Woodcut novels
+Graphic novels","http://id.loc.gov/authorities/genreForms/gf2020026013
+http://id.loc.gov/authorities/genreForms/gf2020026014
+http://id.loc.gov/authorities/genreForms/gf2014026362",
+DeepSeek,Non-Latin,Prompt 1,3,3,0,10,,"Reference services (Libraries)
+Library science
+Punjabi language -- Texts",,"Reference services (Libraries)
+Library science
+Punjabi language",,,,"Sandarabh Sewa
+Reference Service
+Library and Information Science
+Reference Sources
+Bibliography
+Encyclopedias
+Directories
+User Education
+Punjab
+India"
+DeepSeek,Non-Latin,Prompt 1 with example,3,2,0,6,,"Reference services (Libraries)--India
+Library science--India
+Information resources--India","http://id.loc.gov/authorities/subjects/sh2008110597;
+http://id.loc.gov/authorities/subjects/sh2009129787;
+http://id.loc.gov/authorities/subjects/sh2009127183;","Reference services (Libraries)
+Library science","http://id.worldcat.org/fast/1092423;
+http://id.worldcat.org/fast/997941;",,,"Reference service, libraries, information sources, bibliographies, user education, Punjabi language library science."
+DeepSeek,Non-Latin,Prompt 2,3,0,1,0,,"Field: 650
+Data: 0 ‡a Reference services (Libraries) ‡z India.
+Field: 650
+Data: 0 ‡a Library science ‡z India.
+Field: 651
+Data: 0 ‡a India ‡v Handbooks, manuals, etc.",,,,Data: 7 ‡a Handbooks and manuals. ‡2 lcgft,,
+DeepSeek,Non-Latin,Prompt 2 with example,4,2,1,0,,"Reference services (Libraries)--India
+Library science--India
+Information resources--India
+Panjabi language--Textbooks for foreign speakers--English","http://id.loc.gov/authorities/subjects/sh2010110449
+http://id.loc.gov/authorities/subjects/sh2009129764
+http://id.loc.gov/authorities/subjects/sh2009127187
+http://id.loc.gov/authorities/subjects/sh2010104899","Reference services (Libraries)
+Library science","http://id.worldcat.org/fast/1092422
+http://id.worldcat.org/fast/997941",Textbooks,http://id.loc.gov/authorities/genreForms/gf2014026192,
+Gemini,English-Mono1,Prompt 1,3,4,0,6,,"Dolls — Juvenile fiction
+Voyages and travels — Juvenile fiction
+Dolls — History — 19th century — Fiction",,"Dolls
+Travel
+History
+Fiction",,,,"Memoirs
+Whaling
+India
+New England
+Antique dolls
+Adelina Patti"
+Gemini,English-Mono1,Prompt 1 with example,3,3,2,7,,"Dolls—Fiction
+Adventure stories
+United States—History—19th century—Fiction","http://id.loc.gov/authorities/subjects/sh85038982
+http://id.loc.gov/authorities/subjects/sh85001069
+http://id.loc.gov/authorities/subjects/sh85140204","Dolls
+Adventure stories
+United States—History—19th century","http://id.worldcat.org/fast/983827
+http://id.worldcat.org/fast/932370
+http://id.worldcat.org/fast/01240105","Historical fiction
+Adventure fiction","http://id.loc.gov/authorities/genreForms/gf2014026369
+http://id.loc.gov/authorities/genreForms/gf2014026245",dolls; children’s literature; New England; 19th‑century America; adventure; travel; fictional memoir
+Gemini,English-Mono1,Prompt 2,2,1,1,0,,"Dolls -- Juvenile fiction
+Voyages and travels -- Juvenile fiction",,Dolls,,Children's fiction,,
+Gemini,English-Mono1,Prompt 2 with example,2,2,1,0,,"Dolls—Juvenile fiction
+Voyages and travels—Juvenile fiction","http://id.loc.gov/authorities/subjects/sh2008101899
+http://id.loc.gov/authorities/subjects/sh2008109613","Dolls
+Fiction","http://id.worldcat.org/fast/896172
+http://id.worldcat.org/fast/1423787",Children's fiction,http://id.loc.gov/authorities/genreForms/gf2014026264,
+Gemini,English-Serial,Prompt 1,2,4,0,4,,"Ontario Historical Society -- Periodicals.
+Ontario -- History -- Societies, etc. -- Periodicals.",,"Ontario Historical Society.
+Ontario.
+History.
+Periodicals.",,,,"Ontario history
+Historical society
+Annual report
+Canadian history"
+Gemini,English-Serial,Prompt 1 with example,2,3,2,7,,"Ontario Historical Society—Periodicals
+Ontario—History—Societies, etc.","http://id.loc.gov/authorities/subjects/sh85094813
+http://id.loc.gov/authorities/subjects/sh85094811","Ontario Historical Society
+History
+Ontario","http://id.worldcat.org/fast/531630
+http://id.worldcat.org/fast/955598
+http://id.worldcat.org/fast/1205626","Annual reports, 
+Periodicals, ","http://id.loc.gov/authorities/genreForms/gf2014026008
+http://id.loc.gov/authorities/genreForms/gf2014026139","Ontario, Canada, Historical Society, Annual Report, 1910, Local History, Institutional Records."
+Gemini,English-Serial,Prompt 2,2,3,1,0,,"Ontario Historical Society—Periodicals.
+Ontario—History—Societies, etc.",,"Ontario.
+History.",, Annual reports.,,
+Gemini,English-Serial,Prompt 2 with example,2,2,2,0,,"Ontario Historical Society—Periodicals
+Ontario—History—Societies, etc.","http://id.loc.gov/authorities/subjects/sh85094813
+http://id.loc.gov/authorities/subjects/sh85094811","Ontario Historical Society, 
+History, ","http://id.worldcat.org/fast/531558
+http://id.worldcat.org/fast/958235","Annual reports
+Periodicals,","http://id.loc.gov/authorities/genreForms/gf2014026043
+http://id.loc.gov/authorities/genreForms/gf2014026139",
+Gemini,English-Series,Prompt 1,4,4,0,4,,"Aerodynamics, Supersonic.
+Drag (Aerodynamics).
+Airplanes--Aerodynamics.
+Wave drag.",,"Aerodynamics, Supersonic.
+Drag (Aerodynamics).
+Airplanes--Aerodynamics.
+Wave drag.",,,,"Aircraft wave drag
+Supersonic flow
+Aerodynamic correlation
+NASA TM X-947"
+Gemini,English-Series,Prompt 1 with example,3,2,0,5,,"Aerodynamics, Supersonic
+Drag (Aerodynamics)
+High-speed aeronautics","http://id.loc.gov/authorities/subjects/sh85001385
+http://id.loc.gov/authorities/subjects/sh85039271
+http://id.loc.gov/authorities/subjects/sh85001321","Aerodynamics
+Supersonic aerodynamics","http://id.worldcat.org/fast/796129
+http://id.worldcat.org/fast/796245",,,Wave drag; Supersonic flight; NASA Technical Memorandum; Aeronautical engineering; Aircraft design.
+Gemini,English-Series,Prompt 2,2,1,1,0,,"Aerodynamics, Supersonic
+Drag (Aerodynamics)",,Aerodynamics,,Technical reports,,
+Gemini,English-Series,Prompt 2 with example,3,1,1,0,,"Aerodynamics, Supersonic
+Drag (Aerodynamics)
+High-speed aeronautics","http://id.loc.gov/authorities/subjects/sh85001306
+http://id.loc.gov/authorities/subjects/sh85039271
+http://id.loc.gov/authorities/subjects/sh85001319",Aerodynamics,http://id.worldcat.org/fast/796695,"Technical reports, ",http://id.loc.gov/authorities/genreForms/gf2014026191,
+Gemini,English-Mono2-Fiction,Prompt 1,5,4,0,6,,"World War, 1914-1918 -- Italy -- Fiction.
+Ambulance drivers -- Fiction.
+Nurses -- Fiction.
+Man-woman relationships -- Fiction.
+War stories, American.",,"World War (1914-1918)
+Man-woman relationships
+Italy
+American fiction",,,,"Lost Generation, Italian Front, Hemingway, Catherine Barkley, Frederic Henry, WWI Fiction"
+Gemini,English-Mono2-Fiction,Prompt 1 with example,4,3,2,7,,"World War, 1914-1918 -- Fiction
+Nurses -- Fiction
+War stories, American
+Italy -- History -- 1914-1918 -- Fiction","http://id.loc.gov/authorities/subjects/sh2008107752
+http://id.loc.gov/authorities/subjects/sh2008112521
+http://id.loc.gov/authorities/subjects/sh85145183
+http://id.loc.gov/authorities/subjects/sh2008114972","War stories
+World War (1914-1918)
+Fiction","http://id.worldcat.org/fast/1170450
+http://id.worldcat.org/fast/1351111
+http://id.worldcat.org/fast/1423787","War fiction
+Novels","http://id.loc.gov/authorities/genreForms/gf2014026526
+http://id.loc.gov/authorities/genreForms/gf2014026448",Ernest Hemingway; World War I; Italian Front; American Literature; Lost Generation; Red Cross; Military Desertion.
+Gemini,English-Mono2-Fiction,Prompt 2,3,0,1,0,,"World War, 1914-1918 -- Fiction 
+Man-woman relationships -- Fiction 
+American fiction -- 20th century",,,,"War stories 
+",,
+Gemini,English-Mono2-Fiction,Prompt 2 with example,4,2,2,0,,"World War, 1914-1918--Fiction
+Man-woman relationships--Fiction
+Americans--Italy--Fiction
+War stories","http://id.loc.gov/authorities/subjects/sh2008113303
+http://id.loc.gov/authorities/subjects/sh2008107055
+http://id.loc.gov/authorities/subjects/sh2008100122
+http://id.loc.gov/authorities/subjects/sh85145170","World War (1914-1918)
+War stories","http://id.worldcat.org/fast/1359411
+http://id.worldcat.org/fast/1170328","War fiction
+Love stories","http://id.loc.gov/authorities/genreForms/gf2014026522
+http://id.loc.gov/authorities/genreForms/gf2014026425",
+Gemini,English-Mono3-NonFiction,Prompt 1,2,3,0,5,,"Lincoln, Abraham, 1809-1865 — Bibliography — Catalogs.
+Rare books — Illinois — Moline — Catalogs.",,"Lincoln, Abraham, 1809-1865.
+Bibliography.
+Catalogs.",,,,"Lincolniana
+Fish Bibliography
+Oakleaf Bibliography
+Book Trade
+Rare Titles"
+Gemini,English-Mono3-NonFiction,Prompt 1 with example,2,3,0,5,,"Lincoln, Abraham, 1809-1865—Bibliography—Catalogs
+Rare books—Illinois—Moline—Catalogs","http://id.loc.gov/authorities/subjects/sh85077130
+http://id.loc.gov/authorities/subjects/sh85111437","Lincoln, Abraham, 1809-1865
+Bibliography
+Catalogs","http://id.worldcat.org/fast/28841/
+http://id.worldcat.org/fast/831442/
+http://id.worldcat.org/fast/1423692/",,,"Lincolniana
+Rare books
+Fish Bibliography
+Oakleaf Bibliography
+Book sales"
+Gemini,English-Mono3-NonFiction,Prompt 2,2,3,2,5,,"Lincoln, Abraham, 1809-1865 — Bibliography — Catalogs.
+Le Claire Book Exchange — Catalogs.",,"Lincoln, Abraham, 1809-1865.
+Bibliography.
+Catalogs.",,"Booksellers' catalogs.
+Bibliographies.",,"Lincolniana, Rare books, Fish bibliography, Oakleaf bibliography, Moline Illinois."
+Gemini,English-Mono3-NonFiction,Prompt 2 with example,2,3,2,7,,"Lincoln, Abraham, 1809-1865 -- Bibliography -- Catalogs
+Rare books -- Illinois -- Moline -- Catalogs",,"Lincoln, Abraham, 1809-1865
+Bibliography
+Catalogs",,"Booksellers' catalogs
+Bibliographies",,Lincolniana; Abraham Lincoln; Rare Books; Book Catalog; Fish Bibliography; Oakleaf Bibliography; Moline Illinois.
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 1,2,1,0,5,,"LCSH: Stories without words
+LCSH: Wood-engraving, American -- 20th century",,Stories without words,,,,Woodcuts; Graphic Novel; Silent Novel; Lynd Ward; 1920s Art.
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 1 with example,3,3,2,0,,"Stories without words
+Wood-engraving, American--20th century
+Graphic novels--United States","http://id.loc.gov/authorities/subjects/sh85128373
+http://id.loc.gov/authorities/subjects/sh85147863
+http://id.loc.gov/authorities/subjects/sh94008233","Graphic novels
+Wood-engraving
+Stories without words","http://id.worldcat.org/fast/1735147
+http://id.worldcat.org/fast/1178772
+http://id.worldcat.org/fast/1133742","Graphic novels
+Wordless novels","http://id.loc.gov/authorities/genreForms/gf2014026339
+http://id.loc.gov/authorities/genreForms/gf2015026047",
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 2,2,1,1,0,,"LCSH: Wood-engraving, American -- 20th century
+LCSH: Stories without words",,"Wood-engraving, American",, Graphic novels,,
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 2 with example,2,2,2,0,,"Wood-engraving, American--20th century
+Stories without words","http://id.loc.gov/authorities/subjects/sh85147901
+http://id.loc.gov/authorities/subjects/sh85128375","Wood-engravings
+Stories without words","http://id.worldcat.org/fast/1178712
+http://id.worldcat.org/fast/1133748","Graphic novels
+Novels without words","http://id.loc.gov/authorities/genreForms/gf2014026339
+http://id.loc.gov/authorities/genreForms/gf2016026090",
+Gemini,Non-Latin-Punjabi,Prompt 1,4,4,0,5,,"Reference services (Libraries)
+Reference books -- Evaluation.
+Information services -- India.
+Libraries -- Reference Dept.",,"Reference services (Libraries)
+Reference books
+Information services
+India",,,,"Library Science
+Punjabi Librarianship
+Information Sources
+User Education
+Bibliography"
+Gemini,Non-Latin-Punjabi,Prompt 1 with example,3,2,0,6,,"Reference services (Libraries)
+Information services
+Bibliography--Methodology","http://id.loc.gov/authorities/subjects/sh85112196
+http://id.loc.gov/authorities/subjects/sh85066141
+http://id.loc.gov/authorities/subjects/sh85013833","Reference services (Libraries)
+Information services","http://id.worldcat.org/fast/1092070
+http://id.worldcat.org/fast/972684",,,"Reference Service, Library Science, Information Sources, Punjabi Library Literature, Bibliography, User Education.
+"
+Gemini,Non-Latin-Punjabi,Prompt 2,4,1,0,0,,"Reference services (Libraries) — India.
+Information services — India.
+Reference books — Bibliography.
+Reference services (Libraries)",,"Reference services (Libraries) 
+",(fst01092144),,,
+Gemini,Non-Latin-Punjabi,Prompt 2 with example,3,2,1,0,,"Reference services (Libraries)
+Information resources
+Bibliography","http://id.loc.gov/authorities/subjects/sh85112204
+http://id.loc.gov/authorities/subjects/sh85066144
+http://id.loc.gov/authorities/subjects/sh85013838","Reference services (Libraries)
+Information resources","http://id.worldcat.org/fast/1092688
+http://id.worldcat.org/fast/973059","Handbooks and manuals,",http://id.loc.gov/authorities/genreForms/gf2014026109,
+Copilot,English-Mono1,Prompt 1,4,5,0,10,,"Dolls—Fiction.
+Voyages and travels—Fiction.
+United States—History—19th century—Fiction.
+Diaries—Fiction",,"Dolls (fast) — Fiction.
+Voyages and travels (fast) — Fiction.
+United States—History—19th century (fast) — Fiction.
+Diary fiction (fast).
+Children’s fiction (fast).",,,,Hitty; doll’s memoir; sea voyages; whaling; India; daguerreotype; Adelina Patti; New England; 19th century; children’s classic.
+Copilot,English-Mono1,Prompt 1 with example,3,3,2,7,,"Dolls—Fiction
+Adventure stories 
+United States—History—19th century—Fiction","http://id.loc.gov/authorities/subjects/sh85038982
+http://id.loc.gov/authorities/subjects/sh85001069
+http://id.loc.gov/authorities/subjects/sh85140204","Dolls 
+Adventure stories 
+United States","http://id.worldcat.org/fast/983827
+http://id.worldcat.org/fast/932370
+http://id.worldcat.org/fast/01240105","Historical fiction
+Adventure fiction","http://id.loc.gov/authorities/genreForms/gf2014026369
+http://id.loc.gov/authorities/genreForms/gf2014026245",dolls; children’s literature; New England; 19th‑century America; adventure; travel; fictional memoir
+Copilot,English-Mono1,Prompt 2,3,1,0,0,,"Dolls—Fiction. 
+Children’s literature, American. 
+Voyages and travels—Fiction. ","https://id.loc.gov/authorities/subjects/sh85039032
+https://id.loc.gov/authorities/subjects/sh85023538
+https://id.loc.gov/authorities/subjects/sh85144335","Adventure stories.
+",http://id.worldcat.org/fast/813215,,,
+Copilot,English-Mono1,Prompt 2 with example,3,1,2,0,,"Dolls—Fiction. 
+Voyages and travels—Fiction. 
+Whaling—Fiction.",,"Dolls—Fiction, ",http://id.worldcat.org/fast/159078,Children’s fiction ; Novels,,
+Copilot,English-Serial,Prompt 1,4,4,0,5,,"Ontario Historical Society — Periodicals.
+Ontario — History — Periodicals.
+Ontario Historical Society — History.
+Historic preservation — Ontario — Periodicals. ",,"Ontario Historical Society. (FAST ID: 508437)
+Ontario $2 fast $0 (FAST ID: 1234761)
+Periodicals. $2 fast $0 (FAST ID: 1991848)
+20th century. $2 fast $0 (FAST ID: 1309972)","http://id.worldcat.org/fast/508437
+http://id.worldcat.org/fast/1234761
+http://id.worldcat.org/fast/1991848
+http://id.worldcat.org/fast/1309972",,,"Ontario history
+Historical societies
+Annual reports
+Canada local history1910 publications"
+Copilot,English-Serial,Prompt 1 with example,4,4,0,6,,"Ontario Historical Society — Periodicals
+Ontario — History — Periodicals
+Canada — History — Societies, etc.
+Historical societies — Ontario
+","http://id.loc.gov/authorities/subjects/sh85095095
+http://id.loc.gov/authorities/subjects/sh85095070
+http://id.loc.gov/authorities/subjects/sh85019262
+http://id.loc.gov/authorities/subjects/sh85061115","Ontario Historical Society — Periodicals
+Ontario — History
+Historical societies
+Canada — History
+","http://id.worldcat.org/fast/1610801
+http://id.worldcat.org/fast/1264261
+http://id.worldcat.org/fast/1015180
+http://id.worldcat.org/fast/1204723",,,Ontario history; historical societies; annual reports; Canada history; local history; heritage organizations
+Copilot,English-Serial,Prompt 2,4,3,0,0,,"Ontario Historical Society — Periodicals
+Ontario — History
+Historical societies — Ontario
+Annual reports",,"Ontario Historical Society (Corporate body) (FAST ID: 508901)
+Ontario — History (FAST ID: 1205669)
+Annual reports (FAST ID: 1465780)","http://id.worldcat.org/fast/508901
+http://id.worldcat.org/fast/1205669
+http://id.worldcat.org/fast/1465780",,,
+Copilot,English-Serial,Prompt 2 with example,3,3,2,0,,"Ontario—History—Periodicals
+Historical societies—Ontario
+Annual reports","http://id.loc.gov/authorities/subjects/sh85094989
+http://id.loc.gov/authorities/subjects/sh85061220
+http://id.loc.gov/authorities/subjects/sh85004815","Ontario—History
+Historical societies
+Annual reports","http://id.worldcat.org/fast/1235181
+http://id.worldcat.org/fast/966043
+http://id.worldcat.org/fast/1240559","Periodicals
+Annual reports","http://id.loc.gov/authorities/genreForms/gf2014026130
+http://id.loc.gov/authorities/genreForms/gf2014026049",
+Copilot,English-Series,Prompt 1,4,5,0,7,,"Wave drag
+Aerodynamics, Supersonic
+Aircraft—Aerodynamics
+Airplanes—Design and construction",,"Wave drag
+Aerodynamics
+Supersonic flight
+Aircraft design
+Technical reports",,,,"aircraft wave drag
+supersonic aerodynamics
+aerodynamic drag
+NASA technical memorandum
+Langley Research Center
+aircraft performance
+high-speed flight"
+Copilot,English-Series,Prompt 1 with example,4,4,2,5,,"Aerodynamics
+Wave drag
+Airplanes—Design and construction
+Supersonic aerodynamics",,"Aerodynamics
+Aircraft design
+Supersonic flight
+Drag (Aerodynamics)",,"Technical reports
+Government publications",,"Aircraft wave drag
+Supersonic aircraft
+Aerodynamic analysis
+NASA technical memorandum
+Langley Research Center"
+Copilot,English-Series,Prompt 2,2,1,1,0,,"Aerodynamics, Supersonic 
+Aircraft performance ","http://id.loc.gov/authorities/subjects/sh85001538
+http://id.loc.gov/authorities/subjects/sh85001552",Wave drag ,,Technical reports ,http://id.loc.gov/authorities/genreForms/gf2014026158,
+Copilot,English-Series,Prompt 2 with example,3,2,1,0,,"Supersonic aerodynamics
+Wave resistance (Aerodynamics)
+Airplanes—Design and construction","https://id.loc.gov/authorities/subjects/sh85130664
+https://id.loc.gov/authorities/subjects/sh85145708
+https://id.loc.gov/authorities/subjects/sh85003263","Aerodynamics
+Supersonic flight","http://id.worldcat.org/fast/797381
+http://id.worldcat.org/fast/1139879",Technical reports,http://id.loc.gov/authorities/genreForms/gf2014026158,
+Copilot,English-Mono2-Fiction,Prompt 1,4,6,0,7,,"World War, 1914–1918—Fiction.
+Soldiers—Fiction.
+Americans—Europe—Fiction.
+Love stories.",,"World War (1914–1918) (fast)
+Soldiers (fast)
+Americans (fast)
+Italy (fast) — setting of the novel
+Love stories (fast)
+War fiction (fast)",,,,war novel; World War I; ambulance drivers; expatriates; romance; Modern Library; classic American literature.
+Copilot,English-Mono2-Fiction,Prompt 1 with example,4,4,2,6,,"World War, 1914–1918—Fiction 
+Soldiers—Fiction
+Italy—History—1914–1922—Fiction
+Love stories","http://id.loc.gov/authorities/subjects/sh85148236
+http://id.loc.gov/authorities/subjects/sh85124698
+http://id.loc.gov/authorities/subjects/sh85068905
+http://id.loc.gov/authorities/subjects/sh85078509","World War (1914–1918)
+Soldiers
+War fiction
+Love stories","https://id.worldcat.org/fast/1180763
+https://id.worldcat.org/fast/01044488
+https://id.worldcat.org/fast/1424051
+https://id.worldcat.org/fast/00941540","War fiction 
+Romance fiction","http://id.loc.gov/authorities/genreForms/gf2014026549
+http://id.loc.gov/authorities/genreForms/gf2014026411",Hemingway; World War I; American literature; expatriate fiction; ambulance drivers; Modern Library editions.
+Copilot,English-Mono2-Fiction,Prompt 2,0,0,0,0,,,,,,,,
+Copilot,English-Mono2-Fiction,Prompt 2 with example,3,2,2,0,,"World War, 1914–1918—Fiction
+War stories, American
+Soldiers—Fiction","http://id.loc.gov/authorities/subjects/sh85148236
+http://id.loc.gov/authorities/subjects/sh85145138
+http://id.loc.gov/authorities/subjects/sh85124554","World War (1914–1918), Fiction. 
+War stories.","http://id.worldcat.org/fast/1413418
+http://id.worldcat.org/fast/1700221","War fiction. 
+Novels. ","http://id.loc.gov/authorities/genreForms/gf2014026494
+http://id.loc.gov/authorities/genreForms/gf2014026092",
+Copilot,English-Mono3-NonFiction,Prompt 1,4,5,0,7,,"Lincoln, Abraham, 1809–1865—Bibliography.
+Booksellers' catalogs—Illinois—Moline.
+Lincolniana—Bibliography.
+Rare books—Catalogs.",,"Lincoln, Abraham, 1809–1865 (FAST)
+Bibliographies (FAST)
+Booksellers and bookselling (FAST)
+Catalogs (FAST)
+Moline (Illinois) (FAST)",,,,"Lincolniana
+Abraham Lincoln
+Book catalogs
+Rare books
+Fish bibliography
+Oakleaf bibliography
+Moline Illinois booksellers"
+Copilot,English-Mono3-NonFiction,Prompt 1 with example,,,,,,,,,,,,
+Copilot,English-Mono3-NonFiction,Prompt 2,3,3,0,0,,"Lincoln, Abraham, 1809–1865—Bibliography
+Rare books—Catalogs
+Booksellers and bookselling—United States—Catalogs","https://id.loc.gov/authorities/subjects/sh85077068
+https://id.loc.gov/authorities/subjects/sh85111285
+https://id.loc.gov/authorities/subjects/sh85015219","Lincoln, Abraham, 1809–1865 (FAST) — FAST ID 117180
+Bibliographies (FAST) — FAST ID 1324179
+Rare books (FAST) — FAST ID 1294131","https://fast.oclc.org/fast/117180
+https://fast.oclc.org/fast/1324179
+https://fast.oclc.org/fast/1294131",,,
+Copilot,English-Mono3-NonFiction,Prompt 2 with example,3,3,1,0,,"Lincoln, Abraham, 1809–1865—Bibliography
+Antiquarian booksellers—Catalogs
+Books—Collectors and collecting","http://id.loc.gov/authorities/subjects/sh85077071
+http://id.loc.gov/authorities/subjects/sh85005763
+http://id.loc.gov/authorities/subjects/sh85015915","Lincoln, Abraham, 1809–1865—Bibliography
+Antiquarian booksellers—Catalogs
+Book collecting","http://id.worldcat.org/fast/902408
+http://id.worldcat.org/fast/1425854
+http://id.worldcat.org/fast/808673","Booksellers' catalogs
+",http://id.loc.gov/authorities/genreForms/gf2014026056,
+Copilot,English-Mono4-FictionWSpecial Font,Prompt 1,3,3,0,5,,"Wood-engraving, American.
+Wordless novels.
+Graphic novels—History and criticism.",,"Wood-engraving, American (fast)
+Wordless novels (fast)
+Graphic novels (fast)",,,,"woodcuts
+wordless book
+visual narrative
+graphic storytelling
+early American graphic novel
+"
+Copilot,English-Mono4-FictionWSpecial Font,Prompt 1 with example,4,3,3,5,,"Wood-engraving, American — 20th century
+Wordless novels
+Graphic novels — United States
+Artists — Fiction","http://id.loc.gov/authorities/subjects/sh85147620
+http://id.loc.gov/authorities/subjects/sh2007000901
+http://id.loc.gov/authorities/subjects/sh2008104484
+http://id.loc.gov/authorities/subjects/sh85008048","Wood-engraving
+Graphic novels
+Wordless novels
+","http://id.worldcat.org/fast/1176976
+http://id.worldcat.org/fast/1455780
+http://id.worldcat.org/fast/1726882","Wordless novels
+Graphic novels
+Woodcuts
+","http://id.loc.gov/authorities/genreForms/gf2014026434
+http://id.loc.gov/authorities/genreForms/gf2014026206
+http://id.loc.gov/authorities/genreForms/gf2014027069","woodcut novel
+silent narrative
+early graphic novel
+expressionist printmaking
+American print artists"
+Copilot,English-Mono4-FictionWSpecial Font,Prompt 2,2,0,2,1,,"Graphic novels 
+Engraving — broader topical for engraving processes","LCSH ID: sh94008233
+LCSH ID: sh85043995",Graphic novels (FAST) ,,"Graphic novels (LCGFT ID: gf2014026362)
+Wood engravings (LCGFT ID: gf2017027268)","http://id.loc.gov/authorities/genreForms/gf2014026362
+http://id.loc.gov/authorities/genreForms/gf2017027268",Graphic novels (FAST) — mapped from LCSH/LCGFT; use your FAST tools to derive the FAST URI. (General FAST info link) [bartoc.org]
+Copilot,English-Mono4-FictionWSpecial Font,Prompt 2 with example,2,0,3,0,,"Artists—Fiction. 
+Faust (Legendary character)—Fiction.",,,,"Wordless novels
+Graphic novels
+Comics (Graphic works)","http://id.loc.gov/authorities/genreForms/gf2020026013
+http://id.loc.gov/authorities/genreForms/gf2014026362 
+http://id.loc.gov/authorities/genreForms/gf2014026266",
+Copilot,Non-Latin-Punjabi,Prompt 1,5,5,0,8,,"Reference services (Libraries)
+Library science
+Information services
+Academic libraries — India
+Punjabi language — Textbooks
+",,"Reference services
+Libraries
+Information science
+India
+Textbooks",,,,"Reference service
+Sandarabh sewa
+Punjabi library science
+Library and information science
+Academic librarianship
+Information services
+Punjabi University
+LIS textbooks (Punjabi)"
+Copilot,Non-Latin-Punjabi,Prompt 1 with example,4,3,1,7,,"Reference services (Libraries)
+Library science
+Libraries—India
+Academic libraries—India","http://id.loc.gov/authorities/subjects/sh85112276
+http://id.loc.gov/authorities/subjects/sh85076541
+http://id.loc.gov/authorities/subjects/sh85076613
+http://id.loc.gov/authorities/subjects/sh2008105286","Reference services
+Library science
+Libraries—India","http://id.worldcat.org/fast/1095303
+http://id.worldcat.org/fast/997513
+http://id.worldcat.org/fast/989549",Textbooks,http://id.loc.gov/authorities/genreForms/gf2014026131,Reference service; Library and information science; Punjabi language textbooks; Academic libraries; Library education; India; Reference work
+Copilot,Non-Latin-Punjabi,Prompt 2,4,3,2,0,,"Reference services (Libraries)
+Library science—India
+Information services
+Punjabi language—Textbooks",,"Reference services
+Libraries
+Information scienc",,"Textbooks
+Academic monographs",,
+Copilot,Non-Latin-Punjabi,Prompt 2 with example,0,0,0,6,,,,,,,,"Reference service (libraries)
+Library and information science
+Reference work
+Library services
+Punjabi-language textbooks
+Libraries—India"

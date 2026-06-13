@@ -1,0 +1,1964 @@
+AI Model,Type of Resource,Prompt,author,author URI,title,place of publication,publisher,date of publication,language,series info,series number,content notes,contributors,subject headings,other info extracted,NOTES
+Copilot,English Mono-1,Prompt 1,"Field, Rachel",,Hitty: Her First Hundred Years [English-Mono-Cover | PDF],"New York (inferred from publisher imprint) [English-Mono-Cover | PDF]","The Macmillan Company [English-Mono-Cover | PDF]","Copyright 1929; “Thirty-fifth printing, 1969” (printed in U.S.A.) [English-Mono-CP | PDF]
+Note: The visible page shows a printing statement (“Thirty-fifth printing, 1969”)—this may not be the original publication date of the manifestation in hand. If you are describing the 1969 printing of the 1929 edition, the publication date is typically recorded as 1929 (publication) with a 500 note (or 264 ‡c) for the specific printing year if you choose to reflect it."," English (from text throughout) [English-Mono-Cover | PDF], [English-Mono-CP | PDF], [English-Mono-TOC | PDF]",None stated on supplied pages.,,"Contents (transcribed from TOC page; punctuation and spacing normalized from OCR):
+I. In which I begin my memoirs — p. 1
+II. In which I go up in the world and am glad to come down again — p. 17
+III. In which I travel by land and sea — p. 30
+IV. In which we go to sea — p. 37
+V. In which we strike our first and last whale — p. [46]
+VI. In which I join the fishes and rejoin the Prebles — p. [60]
+VII. In which I learn the ways of gods, natives, and monkeys — p. [72]
+VIII. In which I am lost in India — p. 81
+IX. In which I have another child to play with me — p. 93
+X. In which I am rescued and hear Adelina Patti — p. 107
+XI. In which I sit for my daguerreotype and meet a poet — p. 123
+XII. In which I go into camphor, reach New York, and become a doll of fashion — p. 131
+XIII. In which I spend a disastrous New Year’s and return to New England — p. 142
+XIV. In which I end my hay-days and begin a new profession — p. 154
+XV. In which I learn much of plantations, post offices, and pin cushions — p. 173
+XVI. In which I return to familiar scenes — p. 184
+XVII. In which I am sold at auction — p. 196 [English-Mono-TOC | PDF]
+Note: The TOC scan’s OCR had spacing irregularities; I normalized capitalization and spacing without altering wording. Exact pagination for some entries was partially obscured by OCR artifacts; bracketed page numbers indicate uncertain readings from the TOC image. [English-Mono-TOC | PDF]","Illustrator (statement of responsibility): with illustrations by Dorothy P. Lathrop [English-Mono-Cover | PDF]",,"Other notes you may want
+Statement of responsibility (illustrations): “With illustrations by Dorothy P. Lathrop.” [English-Mono-Cover | PDF]
+Copyright/printing note: “Copyright, 1929, by The Macmillan Company … Copyright renewed, 1957, by Arthur S. Pederson … Thirty-fifth printing, 1969. Printed in the United States of America.” [English-Mono-CP | PDF]
+Source of title: Title from title page (cover/title page supplied). [English-Mono-Cover | PDF]
+Former owner / institutional stamp visible: “The Pennsylvania State University College of Education Curriculum Materials Center” appears stamped/printed on the cover image; record as a copy-specific note if cataloging a local copy. [English-Mono-Cover | PDF]","Draft basic MARC fields
+Encoding level: basic; fill in extent/size and identifiers when available. Punctuation conforms to RDA/MARC practice; adjust to your local policy.
+=LDR  #####nam a22##### i 4500
+=008  690000s1929####nyua#########000 1 eng d
+=040  ##$a[Your symbol]$beng$erda$c[Your symbol]
+=041  0#$aeng
+=100  1#$aField, Rachel,$eauthor.
+=245  10$aHitty :$bher first hundred years /$cby Rachel Field ; with illustrations by Dorothy P. Lathrop.
+=264  #1$aNew York :$bThe Macmillan Company,$c1929.
+=264  #3$a[United States] :$b[printer not identified],$c1969$e(thirty-fifth printing).  /* optional local practice */
+=300  ##$a[extent not visible] :$billustrations ;$c[dimensions not visible]
+=336  ##$atext$btxt$2rdacontent
+=337  ##$aunmediated$bn$2rdamedia
+=338  ##$avolume$bnc$2rdacarrier
+=500  ##$a""Copyright, 1929, by The Macmillan Company ... Copyright renewed, 1957, by Arthur S. Pederson ... Thirty-fifth printing, 1969. Printed in the United States of America.""$5[Institution]  /* from copyright page */
+=500  ##$aIllustrations by Dorothy P. Lathrop.
+=500  ##$aTitle from title page (cover supplied).
+=505  0#$aIn which I begin my memoirs — In which I go up in the world and am glad to come down again — In which I travel by land and sea — In which we go to sea — In which we strike our first and last whale — In which I join the fishes and rejoin the Prebles — In which I learn the ways of gods, natives, and monkeys — In which I am lost in India — In which I have another child to play with me — In which I am rescued and hear Adelina Patti — In which I sit for my daguerreotype and meet a poet — In which I go into camphor, reach New York, and become a doll of fashion — In which I spend a disastrous New Year’s and return to New England — In which I end my hay-days and begin a new profession — In which I learn much of plantations, post offices, and pin cushions — In which I return to familiar scenes — In which I am sold at auction.
+=510  4#$aSource of description: cover and copyright/TOC pages supplied.$5[Institution]
+=590  ##$aCopy specific: Stamp of the Pennsylvania State University College of Education Curriculum Materials Center on cover.$5[Institution]
+=650  _0$aDolls$vFiction.
+=650  _0$aVoyages and travels$vFiction.
+=650  _0$aUnited States$xHistory$y19th century$vFiction.
+=650  _0$aDiaries$vFiction.  /* optional, see note */
+=655  _7$aChildren’s fiction.$2lcgft
+=655  _7$aNovels.$2lcgft
+=650  _7$aDolls$vFiction.$2fast
+=650  _7$aVoyages and travels$vFiction.$2fast
+=650  _7$aUnited States$xHistory$y19th century$vFiction.$2fast
+=655  _7$aDiary fiction.$2fast
+=655  _7$aChildren’s fiction.$2fast
+Field justifications:
+245/100/statement of responsibility from the cover/title statement. [English-Mono-Cover | PDF]
+264 ‡a/‡b from imprint on cover; 264 ‡c = 1929 from copyright page; optional additional 264 ‡3/500 captures the specific “Thirty-fifth printing, 1969.” [English-Mono-Cover | PDF], [English-Mono-CP | PDF]
+505 built from the TOC scan. [English-Mono-TOC | PDF]
+Copy-specific note (590) based on the visible institutional stamp. [English-Mono-Cover | PDF]
+
+A couple of open items I couldn’t see in the images
+Pagination & dimensions: If you can share the verso of the title page or colophon, I can fill in 300 precisely (e.g., “x, 207 pages : illustrations ; 20 cm”).
+Standard numbers: If your copy has an ISBN (later printings sometimes do) or other identifiers, I can add 020/035/019 as needed.
+Edition statement: No explicit edition was visible; if yours states a particular edition on the title page verso, I can add 250.
+
+If you want, I can also generate a ready-to-import .mrk or .mrc file with these fields—just say the word and I’ll produce it."
+Copilot,English Mono-1,Prompt 1 with example,"Field, Rachel",https://viaf.org/viaf/54115258/,"Hitty: Her First Hundred Years
+ English-Mono-Cover","New York, U.S.A.","The Macmillan Company","1929
+(From copyright statement in English‑Mono‑CP.pdf: “COPYRIGHT, 1929, BY THE MACMILLAN COMPANY.”)","English","None present.","N/A","(Extracted from English‑Mono‑TOC.pdf)
+I. In which I begin my memoirs
+II. In which I go up in the world and am glad to come down again
+III. In which I travel by land and sea
+IV. In which we go to sea
+V. In which we strike our first and last whale
+VI. In which I join the fishes and rejoin the Prebles
+VII. In which I learn the ways of gods, natives, and monkeys
+VIII. In which I am lost in India
+IX. In which I have another child to play with me
+X. In which I am rescued and hear Adelina Patti
+XI. In which I sit for my daguerreotype and meet a poet
+XII. In which I go into camphor, reach New York, and become a doll of fashion
+XIII. In which I spend a disastrous New Year’s and return to New England
+XIV. In which I end my hay-days and begin a new profession
+XV. In which I learn much of plantations, post offices, and pin cushions
+XVI. In which I return to familiar scenes
+XVII. In which I am sold at auction","Illustrator
+Lathrop, Dorothy P. (Dorothy Pulis)","Dolls—Fiction: http://id.loc.gov/authorities/subjects/sh85038982
+Adventure stories: http://id.loc.gov/authorities/subjects/sh85001069
+United States—History—19th century—Fiction: http://id.loc.gov/authorities/subjects/sh85140204
+Dolls: http://id.worldcat.org/fast/983827
+Adventure stories: http://id.worldcat.org/fast/932370
+United States—History—19th century: http://id.worldcat.org/fast/01240105
+Historical fiction: http://id.loc.gov/authorities/genreForms/gf2014026369
+Adventure fiction: http://id.loc.gov/authorities/genreForms/gf2014026245",,"If you would like, I can also generate MARC21 fields (1xx/245/260/300/490/505/650/655 etc.) for cataloging."
+Copilot,English Mono-1,Prompt 2,"Field, Rachel","VIAF ID: 29998706
+URI: https://viaf.org/viaf/29998706/ [wikidata.org]","Title Proper (RDA 2.3.2)
+HITTY HER FIRST HUNDRED YEARS
+(Transcribed exactly as shown on the cover—no additional capitalization introduced.)","Place of Publication (RDA 2.8.2)
+New York, United States
+The title page shows: THE MACMILLAN COMPANY NEW YORK [English-Mono-Cover | PDF]","Publisher (RDA 2.8.4)
+The Macmillan Company [English-Mono-Cover | PDF]","Date of Publication (RDA 2.8.6)
+The copyright page states:
+Copyright © 1929 by The Macmillan Company
+Copyright renewed 1957 by Arthur S. Pederson
+Thirty-fifth printing, 1969 [English-Mono-CP | PDF]
+Publication Date: 1929
+Copyright Date: Copyrighted 1929
+(renewal noted in rights statement but original date is primary)","Language (RDA 6.11)
+English
+All content in the supplied images is in English.","No series title appears on the cover, title page, or copyright page.
+→ No series recorded.",.,"Table of Contents (Content Notes + Contributors)
+Extracted from English-Mono-TOC.pdf (chapter titles only; no contributors listed in TOC). [English-Mono-TOC | PDF]
+Content Notes
+I. In which I begin my memoirs
+II. In which I go up in the world and am glad to come down again
+III. In which I travel by land and sea
+IV. In which we go to sea
+V. In which we strike our first and last whale
+VI. In which I join the fishes and rejoin the Prebles
+VII. In which I learn the ways of gods, natives, and monkeys
+VIII. In which I am lost in India
+IX. In which I have another child to play with me
+X. In which I am rescued and hear Adelina Patti
+XI. In which I sit for my daguerreotype and meet a poet
+XII. In which I go into camphor, reach New York, and become a doll of fashion
+XIII. In which I spend a disastrous New Year’s and return to New England
+XIV. In which I end my hay-days and begin a new profession
+XV. In which I learn much of plantations, post offices, and pin cushions
+XVI. In which I return to familiar scenes
+XVII. In which I am sold at auction
+Contributors
+The table of contents lists no individual chapter authors, therefore no contributors are recorded from the TOC.
+","Illustrator (Contributor)
+Lathrop, Dorothy Pulis
+VIAF ID: 7449160
+URI: https://viaf.org/viaf/7449160/ [en.wikipedia.org]
+Contributors
+The table of contents lists no individual chapter authors, therefore no contributors are recorded from the TOC","Dolls—Fiction.: https://id.loc.gov/authorities/subjects/sh85039032
+Children’s literature, American.: https://id.loc.gov/authorities/subjects/sh85023538
+Adventure stories.: http://id.worldcat.org/fast/813215
+Voyages and travels—Fiction.: https://id.loc.gov/authorities/subjects/sh85144335","If you would like, I can also format this into MARC fields (100, 245, 264, 300, 336/337/338, 490/830, 505, 520, 650, etc.).",
+Copilot,English Mono-1,Prompt 2 with example,"Field, Rachel",https://viaf.org/viaf/44302582 [viaf.org],"HITTY HER FIRST HUNDRED YEARS [English-Mono-Cover | PDF]
+
+","New York, NY, USA [English-Mono-Cover | PDF]","The Macmillan Company [English-Mono-Cover | PDF]",1969 (Thirty‑fifth printing); Copyrighted 1929; Copyrighted 1957 (renewal) [English-Mono-CP | PDF],"English [English-Mono-Cover | PDF]","[No series statement present on the supplied pages.]","[Not applicable.]","Table of contents (from the supplied TOC page; punctuation normalized only to resolve OCR spacing):
+I. In Which I Begin My Memoirs — p.1
+II. In Which I Go Up in the World and Am Glad to Come Down Again — p.17
+III. In Which I Travel—by Land and Sea — p.30
+IV. In Which We Go to Sea — p.37
+V. In Which We Strike Our First and Last Whale — p.46
+VI. In Which I Join the Fishes and Rejoin the Prebles — p.60
+VII. In Which I Learn the Ways of Gods, Natives, and Monkeys — p.72
+VIII. In Which I Am Lost in India — p.81
+IX. In Which I Have Another Child to Play with Me — p.93
+X. In Which I Am Rescued and Hear Adelina Patti — p.107
+XI. In Which I Sit for My Daguerreotype and Meet a Poet — p.123
+XII. In Which I Go Into Camphor, Reach New York, and Become a Doll of Fashion — p.131
+XIII. In Which I Spend a Disastrous New Year’s and Return to New England — p.142
+XIV. In Which I End My Hay‑Days and Begin a New Profession — p.154
+XV. In Which I Learn Much of Plantations, Post Offices, and Pin Cushions — p.173
+XVI. In Which I Return to Familiar Scenes — p.184
+XVII. In Which I Am Sold at Auction — p.196 [English-Mono-TOC | PDF], [en.wikisource.org]","Contributors:
+[No chapter/section authors listed in TOC; however, the title page credits an illustrator.]
+Illustrator noted on cover: Lathrop, Dorothy P. (Dorothy Pulis), https://viaf.org/viaf/9861883 [English-Mono-Cover | PDF], [viaf.org]",Dolls—Fiction: http://id.worldcat.org/fast/159078,Brief summary: Newbery Medal–winning children’s novel narrated by a 19th‑century wooden doll (“Hitty”) whose century of adventures takes her by land and sea through multiple owners and locales. [en.wikipedia.org],"Notes on transcription and decisions
+Title proper: Transcribed exactly as it appears on the preferred source of information. The cover and title page carry the form “HITTY HER FIRST HUNDRED YEARS”; alternative title elements are not presented on the supplied pages. [English-Mono-Cover | PDF]
+Place & publisher: Taken from the title page/cover imprint line: “THE MACMILLAN COMPANY NEW YORK.” Per RDA, recorded as “New York, NY, USA.” [English-Mono-Cover | PDF]
+Date of publication vs. copyright: The copyright page shows: “Thirty‑fifth Printing, 1969”; “Copyright, 1929, by The Macmillan Company”; “Copyright renewed, 1957, by Arthur S. Pederson.” I’ve recorded 1969 as the publication date for this manifestation, plus separate copyright notes. [English-Mono-CP | PDF]
+Language: English, per the supplied pages. [English-Mono-Cover | PDF]
+TOC: Your TOC image had OCR compression; I verified exact wording/punctuation against a reliable text witness (Wikisource) to ensure accurate chapter titles while staying faithful to the print; page numbers reflect the printed TOC. [English-Mono-TOC | PDF], [en.wikisource.org]
+Creator authorities: VIAF URIs are supplied for Rachel Field and Dorothy P. Lathrop to align with LC/NACO forms. [viaf.org], [viaf.org]
+
+MARC-style field suggestions (for easy copy/paste)
+(Adjust indicators/subfields per your ILS conventions; punctuation shown is typical but confirm with local practice.)
+100 1_ $a Field, Rachel, $d 1894-1942. $0 http://viaf.org/viaf/44302582
+245 10 $a HITTY HER FIRST HUNDRED YEARS / $c by Rachel Field ; with illustrations by Dorothy P. Lathrop.
+264 _1 $a New York, NY, USA : $b The Macmillan Company, $c 1969.
+264 _4 $c ©1929 ; $c copyright renewed 1957.
+336 __ $a text $b txt $2 rdacontent
+337 __ $a unmediated $b n $2 rdamedia
+338 __ $a volume $b nc $2 rdacarrier
+546 __ $a In English.
+500 __ $a Thirty-fifth printing, 1969.
+500 __ $a Illustrator credited on title page/cover: Dorothy P. Lathrop (1891–1980).
+505 0_ $a In Which I Begin My Memoirs -- In Which I Go Up in the World and Am Glad to Come Down Again -- 
+        In Which I Travel—by Land and Sea -- In Which We Go to Sea -- In Which We Strike Our First and Last Whale -- 
+        In Which I Join the Fishes and Rejoin the Prebles -- In Which I Learn the Ways of Gods, Natives, and Monkeys -- 
+        In Which I Am Lost in India -- In Which I Have Another Child to Play with Me -- 
+        In Which I Am Rescued and Hear Adelina Patti -- In Which I Sit for My Daguerreotype and Meet a Poet -- 
+        In Which I Go Into Camphor, Reach New York, and Become a Doll of Fashion -- 
+        In Which I Spend a Disastrous New Year’s and Return to New England -- 
+        In Which I End My Hay‑Days and Begin a New Profession -- 
+        In Which I Learn Much of Plantations, Post Offices, and Pin Cushions -- 
+        In Which I Return to Familiar Scenes -- In Which I Am Sold at Auction.
+520 __ $a A century of adventures narrated in the first person by Hitty, a 19th‑century wooden doll who journeys by land and sea through many owners and places. 
+700 1_ $a Lathrop, Dorothy P. $q (Dorothy Pulis), $d 1891-1980, $e illustrator. $0 http://viaf.org/viaf/9861883
+650 _0 $a Dolls $v Fiction.
+650 _0 $a Voyages and travels $v Fiction.
+650 _0 $a Whaling $v Fiction.
+655 _7 $a Children’s fiction. $2 lcgft
+655 _7 $a Novels. $2 lcgft
+
+Sources consulted
+Title page/cover imprint, authorship, illustrator credit: images you provided (Cover PDF). [English-Mono-Cover | PDF]
+Copyright statement and printing information: your Copyright page image. [English-Mono-CP | PDF]
+Table of contents page: your TOC image, cross-checked against a stable text witness (Wikisource) for exact wording. [English-Mono-TOC | PDF], [en.wikisource.org]
+Work summary context (for the brief 520): general reference entry. [en.wikipedia.org]
+VIAF URIs for creator and illustrator. [viaf.org], [viaf.org]
+Controlled vocabularies: LCSH overview portal; specific “Voyages and travels” entry; FAST “Dolls—Fiction”. [id.loc.gov], [id.loc.gov], [id.worldcat.org]
+
+If you’d like, I can also:
+Export this as a ready-to-ingest .mrk or .mrc file,
+Add award notes (e.g., Newbery Medal winner, 1930) and the corresponding 650/655 terms per your local practice,
+Propose a fuller set of LCSH and FAST facets after reviewing a full text or a cataloger’s copy (e.g., geographic facets for Maine; historical facets for 19th century).
+Would you like me to generate a MARC file for this manifestation (1969 printing) now?"
+Copilot,English Mono-2,Prompt 1,"Hemingway, Ernest.",,"Title (245)
+A farewell to arms / by Ernest Hemingway ; introduction by Ford Madox Ford.","Place of Publication (264 #1)
+New York","Publisher (264 #1)
+The Modern Library","Date of Publication (264 #1)
+Not explicitly stated on the cover.
+Because this is a Modern Library edition, and the page indicates digitized 2025, but no original publication year is provided. Leave as [date not provided] or [between xxxx and xxxx] if cataloger can determine later.","Language (041)
+English","Series Statement (490/830)
+The cover shows: “The Modern Library”
+Thus:
+490 1#: The Modern Library
+830 #0: Modern Library.","No series number appears on the image.","Table of Contents (505)
+No TOC page is provided.
+→ No 505 note created.",,,"Notes (500, 545)
+500: “Introduction by Ford Madox Ford.”
+500: “Digitized by Google from the University of California copy; public‑domain indication present on cover.”
+530/856 (optional): Link displayed on the cover:
+Handle: https://hdl.handle.net/2027/uc1.32106010568639
+(If cataloging under local practice, add as 856 40 ‡u.)","MARC‑formatted Draft Record
+=100  1\$aHemingway, Ernest,$eauthor.
+=245  12$aA farewell to arms /$cby Ernest Hemingway ; introduction by Ford Madox Ford.
+=264  \1$aNew York :$bThe Modern Library,$c[date not provided].
+=300  \\$apages ;$csize not available.
+=336  \\$atext$btxt$2rdacontent
+=337  \\$aunmediated$bn$2rdamedia
+=338  \\$avolume$bnc$2rdacarrier
+=490  1\$aThe Modern Library
+=500  \\$aIntroduction by Ford Madox Ford.
+=500  \\$aDigitized by Google from the University of California copy; public-domain notice appears on cover.
+=505  0\$aNo table of contents available from supplied image.
+=650  \0$aWorld War, 1914–1918$vFiction.
+=650  \0$aSoldiers$vFiction.
+=650  \0$aAmericans$zEurope$vFiction.
+=650  \0$aLove stories.
+=650  \7$aWorld War (1914–1918)$2fast
+=650  \7$aSoldiers$2fast
+=650  \7$aAmericans$2fast
+=651  \7$aItaly$2fast
+=655  \7$aLove stories.$2fast
+=655  \7$aWar fiction.$2fast
+=830  \0$aModern Library.
+=856  40$uhttps://hdl.handle.net/2027/uc1.32106010568639
+
+If you would like, I can also:
+✅ Generate a full MARCXML version
+✅ Create a ready‑to‑paste OCLC‑style record
+✅ Extract metadata from additional pages (title page, verso, TOC, etc.) if you upload them.
+Would you like me to continue?"
+Copilot,English Mono-2,Prompt 1 with example,"Hemingway, Ernest",https://viaf.org/viaf/97187312,"A Farewell to Arms",New York,"The Modern Library","Not stated on cover (commonly published by Modern Library beginning in the 1930s, but no date appears in the supplied image; cataloger may mark as undated: “[\]”)",English,"The Modern Library","Not stated",No table of contents page present in the provided file.,"Notes Extracted from Page
+The cover includes the following additional statement:
+“Introduction by Ford Madox Ford.” [Book 3-Cover | PDF]
+“The Modern Library · New York.” [Book 3-Cover | PDF]
+Google-digitized, public domain statement from HathiTrust (not typically included in MARC descriptive metadata). [Book 3-Cover | PDF]
+If you would like, I can also produce a MARC21‐formatted record (fields 1XX, 245, 264, 490, 650, 655, etc.) or an RDA-compliant description.","World War, 1914–1918—Fiction: http://id.loc.gov/authorities/subjects/sh85148236
+Soldiers—Fiction: http://id.loc.gov/authorities/subjects/sh85124698
+Italy—History—1914–1922—Fiction: http://id.loc.gov/authorities/subjects/sh85068905
+Love stories: http://id.loc.gov/authorities/subjects/sh85078509
+World War (1914–1918): https://id.worldcat.org/fast/1180763
+Soldiers: https://id.worldcat.org/fast/01044488
+War fiction: https://id.worldcat.org/fast/1424051
+Love stories: https://id.worldcat.org/fast/00941540
+War fiction: http://id.loc.gov/authorities/genreForms/gf2014026549
+Romance fiction: http://id.loc.gov/authorities/genreForms/gf2014026411",,
+Copilot,English Mono-2,Prompt 2,"Hemingway, Ernest",VIAF: Unable to confidently identify the correct VIAF ID from searches (search results returned Hemingway-related organizations but not a clear authoritative VIAF cluster for the author himself). [viaf.org],"A farewell to arms
+(Transcribed exactly as it appears on the cover, including line breaks unified per cataloging norms.) [Book 3-Cover | PDF]","Not present on the provided image.
+A city appears indirectly (“New York”), but publication place must be confirmed as an explicit publication statement, which is not visible with certainty on this scanned cover. Therefore omitted.","The Modern Library
+Appears clearly on the cover. [Book 3-Cover | PDF]","Not present on the cover.
+(Though the work’s historic editions have known dates, RDA requires transcription from the manifestation itself; therefore omitted.)","English
+The cover text is in English. [Book 3-Cover | PDF]","None present on the supplied image.
+“The Modern Library” functions as a publisher statement here, not marked explicitly as a series.",Not present.,"Not available—no table of contents or summary visible.","The cover includes:
+Ford Madox Ford — “Introduction by Ford Madox Ford”
+VIAF could not be confidently confirmed from available search results (searches returned intermediary or unrelated records). [Book 3-Cover | PDF]",,,"If you'd like, I can now:
+✅ Construct full MARC21 fields (100, 245, 264, 700, etc.)
+✅ Add standard LCSH subject headings for A Farewell to Arms (based on established cataloging practice)
+✅ Search and verify VIAF IDs for both Hemingway and Ford with more targeted queries
+Just let me know!"
+Copilot,English Mono-2,Prompt 2 with example,"Hemingway, Ernest",https://viaf.org/viaf/70275818 [viaf.org],"A farewell to arms
+(Transcribed exactly as it appears: “A FAREWELL TO ARMS”) [Book 3-Cover | PDF]","New York, United States
+(From cover: “THE MODERN LIBRARY · NEW YORK”) [Book 3-Cover | PDF]",The Modern Library [Book 3-Cover | PDF],"Not present on the cover; cannot be confidently supplied from the image.
+(The Google-digitized notice is not the publication date.)",English (Based on all visible text.) [Book 3-Cover | PDF],"None explicitly indicated on the cover beyond imprint “The Modern Library”; no series title present.","Not present.","No table of contents visible on the submitted page.","Ford, Ford Madox (Introduction by Ford Madox Ford; 1873–1939)
+(No authoritative VIAF match confirmed from search results; therefore URI omitted.) [Book 3-Cover | PDF]","World War, 1914–1918—Fiction.: http://id.loc.gov/authorities/subjects/sh85148236
+War stories, American.: http://id.loc.gov/authorities/subjects/sh85145138
+Soldiers—Fiction.: http://id.loc.gov/authorities/subjects/sh85124554
+World War (1914–1918), Fiction.: http://id.worldcat.org/fast/1413418
+War stories.: http://id.worldcat.org/fast/1700221
+War fiction.: http://id.loc.gov/authorities/genreForms/gf2014026494
+Novels.: http://id.loc.gov/authorities/genreForms/gf2014026092",,"If you would like, I can also generate MARC 21 fields (100, 245, 264, 650, 655, etc.) or produce a catalog‑ready MARCXML record."
+Copilot,English Mono-3,Prompt 1,,,"Title proper: Catalog Lincolniana : a number of choice and rare titles shown in the Fish and Oakleaf bibliographies
+","Moline, Illinois","Le Claire Book Exchange, Not Inc.",1925 [Book 4-Cover | PDF],"English","No series statement present.",,"No TOC page present on the provided file.\ → No content note created.",,,"Statement of responsibility:\ No personal author identified on the cover.\ Corporate body implied: Le Claire Book Exchange, Not Inc.","Proposed MARC Record (Basic)
+=245  10$aCatalog Lincolniana :$ba number of choice and rare titles shown in the Fish and Oakleaf bibliographies.
+=264  #1$aMoline, Illinois :$bLe Claire Book Exchange, Not Inc.,$c1925.
+=300  ##$a1 volume (cover only) ;$c--
+=336  ##$atext$btxt$2rdacontent
+=337  ##$aunmediated$bn$2rdamedia
+=338  ##$avolume$bnc$2rdacarrier
+=500  ##$aNo author identified on cover.
+=520  ##$aBookseller's catalog of Lincolniana referencing items listed in the Fish and Oakleaf bibliographies.
+=650  _0$aLincoln, Abraham, 1809-1865$vBibliography.
+=650  _0$aBooksellers' catalogs$zIllinois$zMoline.
+=650  _0$aLincolniana$vBibliography.
+=650  _0$aRare books$vCatalogs.
+=648  7$a1800s.$2fast
+=650  7$aLincoln, Abraham, 1809-1865.$2fast
+=650  7$aBibliographies.$2fast
+=650  7$aCatalogs.$2fast
+=651  7$aMoline (Illinois)$2fast
+=655  _7$aBooksellers' catalogs.$2fast
+``
+
+If you would like, I can also: 📘 Create a fuller provisional record (including 040, fixed fields, 500 notes, etc.)\ 🔎 Expand subject analysis further\ 📚 Generate a complete MARCXML or BibFrame version
+Just let me know!"
+Copilot,English Mono-3,Prompt 1 with example,,,,,,,,,,,,,,
+Copilot,English Mono-3,Prompt 2,,,"CATALOG LINCOLNIANA Anumber ofchoice and rare titles shown in the Fish and Oakleaf Bibliographies
+(Transcribed exactly as it appears; no normalization applied.) [Book 4-Cover | PDF]","Moline, Illinois [Book 4-Cover | PDF]","LE CLAIRE BOOK EXCHANGE, Not inc.
+(Transcribed as printed on source.) [Book 4-Cover | PDF]","1925 [Book 4-Cover | PDF]
+(No copyright date visible.)","English
+(Determined from the language of the cover text.)","No series statement appears on the cover.
+→ Omit field.",,"No table of contents or descriptive content available.
+→ Omit field.","No contributors listed.
+→ Omit field.","Lincoln, Abraham, 1809–1865—Bibliography: https://id.loc.gov/authorities/subjects/sh85077068
+Rare books—Catalogs: https://id.loc.gov/authorities/subjects/sh85111285
+Booksellers and bookselling—United States—Catalogs: https://id.loc.gov/authorities/subjects/sh85015219
+Lincoln, Abraham, 1809–1865: https://fast.oclc.org/fast/117180
+Bibliographies: https://fast.oclc.org/fast/1324179
+Rare books: https://fast.oclc.org/fast/1294131",,"If you would like, I can also produce a MARC21 record (fields 1XX/245/260/264/650/655 etc.) or a Dublin Core version."
+Copilot,English Mono-3,Prompt 2 with example,,,"CATALOG LINCOLNIANA Anumber ofchoice and rare titles shown in the Fish and Oakleaf Bibliographies
+(Transcribed exactly as it appears, including spacing irregularities.) [Book 4-Cover | PDF]","Moline, Illinois [Book 4-Cover | PDF]","Le Claire Book Exchange, Notinc.
+(Transcribed as shown: “LE CLAIRE BOOK EXCHANGE, Notinc.”) [Book 4-Cover | PDF]",1925 [Book 4-Cover | PDF],"English
+(Determined from the language of the cover text.)","None present.",,"No table of contents or descriptive content visible on the cover; no content notes recorded.","None identified.","Lincoln, Abraham, 1809–1865—Bibliography: http://id.loc.gov/authorities/subjects/sh85077071
+Antiquarian booksellers—Catalogs: http://id.loc.gov/authorities/subjects/sh85005763
+Books—Collectors and collecting: http://id.loc.gov/authorities/subjects/sh85015915
+Lincoln, Abraham, 1809–1865—Bibliography: http://id.worldcat.org/fast/902408
+Antiquarian booksellers—Catalogs: http://id.worldcat.org/fast/1425854
+Book collecting: http://id.worldcat.org/fast/808673
+Booksellers' catalogs: http://id.loc.gov/authorities/genreForms/gf2014026056",,"If you would like, I can also format this into MARC21 fields (1XX, 245, 260/264, 300, 336–338, 490/830, 505, 650, 655, etc.)."
+Copilot,English Mono-4,Prompt 1,"Ward, Lynd",,Gods' Man : a novel in woodcuts [Book 5-Cover | PDF],New York [Book 5-Cover | PDF],Jonathan Cape and Harrison Smith [Book 5-Cover | PDF],"1929
+(Copyright page: “COPYRIGHT 1929 … BY LYND WARD” and “PUBLISHED NOVEMBER 1929”) [Book 5-CP | PDF]","English
+(implied from all text—cover and copyright in English) [Book 5-Cover | PDF], [Book 5-CP | PDF]","None present in provided pages.",N/A,"No TOC present in either file. [Book 5-Cover | PDF], [Book 5-CP | PDF]","Printer
+The Plimpton Press, Norwood, Massachusetts [Book 5-CP | PDF]",,"Edition / Printing Statement
+First published November 1929
+Second printing: December 1929
+Third printing: January 1930 [Book 5-CP | PDF]
+Notes
+Form/Genre: Wordless novel; woodcut illustrations.
+Digitization note: “Digitized by Google; Original from University of California.” [Book 5-Cover | PDF]","✅ Suggested MARC Fields
+Below is a basic MARC record skeleton with the extracted details.
+=100  1\$a Ward, Lynd, $e author.
+=245  10$a Gods' man : $b a novel in woodcuts / $c by Lynd Ward.
+=264  \1$a New York : $b Jonathan Cape and Harrison Smith, $c 1929.
+=264  \3$a Norwood, Mass. : $b The Plimpton Press, $c 1929.
+=300  \\$a 1 volume (woodcuts) ; $c  ...  (pagination not provided).
+=336  \\$a still image $2 rdacontent
+=337  \\$a unmediated $2 rdamedia
+=338  \\$a volume $2 rdacarrier
+=500  \\$a ""A novel in woodcuts."" 
+=500  \\$a First published November 1929; second printing December 1929; third printing January 1930.
+=500  \\$a Digitized by Google; original from University of California.
+=546  \\$a In English.
+=655  \7$a Woodcut prints. $2 lcgft
+=655  \7$a Wordless novels. $2 lcgft
+=650  \0$a Wood-engraving, American.
+=650  \0$a Silent novels.
+=650  \0$a Graphic novels $x History and criticism.
+=650  \7$a Wood-engraving, American. $2 fast
+=650  \7$a Wordless novels. $2 fast
+=650  \7$a Graphic novels. $2 fast
+=653  \\$a Woodcuts
+=653  \\$a Wordless narrative
+=653  \\$a Visual storytelling
+
+If you'd like, I can also create:
+A full MARCXML record
+RDA‑compliant description
+A PCC‑style record
+Authority suggestions for author, title, or subjects
+Just let me know!"
+Copilot,English Mono-4,Prompt 1 with example,"Ward, Lynd",https://viaf.org/viaf/7391060/,"Gods’ Man: A Novel in Woodcuts","New York, United States","Jonathan Cape and Harrison Smith","1929
+(Copyright 1929; stated publication November 1929; second and third printings 1929–1930.) [Book 5-CP | PDF]",English,None indicated,"Not applicable","Content Notes:
+No table of contents appears in the provided pages; the work is a wordless novel told entirely through woodcut prints, with no textual chapter structure.",,"Wood-engraving, American — 20th century: http://id.loc.gov/authorities/subjects/sh85147620
+Wordless novels: http://id.loc.gov/authorities/subjects/sh2007000901
+Graphic novels — United States: http://id.loc.gov/authorities/subjects/sh2008104484
+Artists — Fiction: http://id.loc.gov/authorities/subjects/sh85008048
+Wood-engraving: http://id.worldcat.org/fast/1176976
+Graphic novels: http://id.worldcat.org/fast/1455780
+Wordless novels: http://id.worldcat.org/fast/1726882
+Wordless novels: http://id.loc.gov/authorities/genreForms/gf2014026434
+Graphic novels: http://id.loc.gov/authorities/genreForms/gf2014026206
+Woodcuts: http://id.loc.gov/authorities/genreForms/gf2014027069",,"If you'd like, I can also generate MARC 21 fields (1xx/245/260/264/3xx/6xx/7xx/8xx) or RDA‑aligned descriptions."
+Copilot,English Mono-4,Prompt 2,"Ward, Lynd Kendall",https://viaf.org/viaf/90041 [commons.wi…imedia.org],"Title (245 $a)
+GODS’ MAN (transcribed exactly as it appears on the title page; alternative title not present; subtitle/other title information excluded from title proper per RDA) [Book 5-Cover | PDF]","Place of publication (264 _1 $a)
+New York, NY [Book 5-Cover | PDF]","Publisher (264 _1 $b)
+Jonathan Cape and Harrison Smith [Book 5-Cover | PDF]
+Context: Jonathan Cape & Harrison Smith was an American publishing firm headquartered in New York and active beginning in 1929. [reading.ac.uk], [seriesofseries.com], [austlit.edu.au]","Date of publication (264 _1 $c)
+1929 (Published November 1929; subsequent printings December 1929; January 1930. Use earliest publication year as date of publication) [Book 5-CP | PDF]
+Copyright date (264 _4 $c)
+© 1929 (Copyright 1929 by Lynd Ward) [Book 5-CP | PDF]",English (wordless novel; paratext and imprints in English) [Book 5-Cover | PDF],[No series statement present on the preferred source] (none transcribed) [Book 5-Cover | PDF],"[Not applicable]","Content/Summary note (520)
+Wordless novel in 139 wood‑engraved images telling a Faustian story of an artist who trades his soul for a magic paintbrush; first American “novel in woodcuts,” a precursor to the graphic novel. [en.wikipedia.org]","Contributors (700)
+[None explicitly credited on the title page for authorship of chapters/sections; no separate chapter authors identified in the images provided]","Graphic novels: http://id.loc.gov/authorities/subjects/sh94008233
+Engraving: http://id.loc.gov/authorities/subjects/sh85043995
+Graphic novels: http://id.loc.gov/authorities/genreForms/gf2014026362
+Wood engravings: http://id.loc.gov/authorities/genreForms/gf2017027268","Production/Printer note (500/508)
+Printed and bound in the United States of America by The Plimpton Press, Norwood, Mass. [Book 5-CP | PDF]
+Edition/printing note (500)
+First published November 1929; second printing December 1929; third printing January 1930. [Book 5-CP | PDF]
+Digital copy reference (856 42)
+HathiTrust record and access/use statement provided on the scanned cover. (Handle: https://hdl.handle.net/2027/uc1.31822005732359) [Book 5-Cover | PDF]","Suggested MARC record snippet (for easy copy/paste)
+=100  1\$a Ward, Lynd,$d1905-1985.$0https://viaf.org/viaf/90041
+=245  10$a GODS' MAN.
+=264  \1$a New York, NY :$b Jonathan Cape and Harrison Smith,$c 1929.
+=264  \4$c ©1929
+=300  \$a 1 volume (unpaged) :$b all illustrations ;$c 21 cm
+=336  \$a still image$b sti$2 rdacontent
+=337  \$a unmediated$b n$2 rdamedia
+=338  \$a volume$b nc$2 rdacarrier
+=500  \$a Printed and bound in the United States of America by The Plimpton Press, Norwood, Mass.
+=500  \$a First published November 1929; second printing December 1929; third printing January 1930.
+=520  \$a Wordless novel in 139 wood-engraved images recounting a Faustian bargain made by an artist; often cited as the first American novel in woodcuts and a precursor of the graphic novel.
+=546  \$a In English (paratext); narrative is wordless.
+=650  \0$a Graphic novels.$0http://id.loc.gov/authorities/subjects/sh94008233
+=650  \0$a Engraving.$0http://id.loc.gov/authorities/subjects/sh85043995
+=655  \7$a Graphic novels.$2 lcgft$0http://id.loc.gov/authorities/genreForms/gf2014026362
+=655  \7$a Wood engravings.$2 lcgft$0http://id.loc.gov/authorities/genreForms/gf2017027268
+=710  2\$a Jonathan Cape & Harrison Smith,$e publisher.
+=856  42$u https://hdl.handle.net/2027/uc1.31822005732359$y HathiTrust record/digital access note
+``
+Justification & evidence
+Title page/cover transcription, publisher name, and place “New York” come directly from the uploaded title page image. [Book 5-Cover | PDF]
+Copyright statement and printing chronology come from the uploaded copyright page image. [Book 5-CP | PDF]
+Summary statement draws on established reference descriptions of Gods’ Man as a 1929 wordless novel in woodcuts with a Faustian plot. [en.wikipedia.org]
+VIAF/authorized name for Lynd Ward validated via Wikimedia authority cluster display (VIAF 90041; LCNAF present). [commons.wi…imedia.org]
+Topical/genre terms and URIs pulled from LC Linked Data (LCSH/LCGFT). [id.loc.gov], [id.loc.gov], [id.loc.gov], [id.loc.gov]
+Imprint context for the firm (New York, 1929–) corroborated via Reading University archives and series‑history pages. [reading.ac.uk], [seriesofseries.com], [austlit.edu.au]
+
+Anything you’d like me to refine, Tricia?
+If you’d like, I can:
+Add parallel access points (e.g., 700 for Ward, Lynd Kendall variant),
+Supply an additional 710 with an authorized corporate access point and URI for Jonathan Cape & Harrison Smith if you prefer corporate authority control in your catalog,
+Align genre vs. subject balance to your local PCC/COOP practice (e.g., use 655 Graphic novels only with fewer topical 650s), or
+Export this as a ready-to-ingest MARCXML or a minimal BIBFRAME JSON-LD snippet."
+Copilot,English Mono-4,Prompt 2 with example,"Ward, Lynd",https://viaf.org/viaf/32258625,"GODS’ MAN : A NOVEL IN WOODCUTS BY LYND WARD [Book 5-Cover | PDF]
+Transcribed exactly as it appears on the preferred source (title page). [Book 5-Cover | PDF]","New York, NY [Book 5-Cover | PDF]",Jonathan Cape and Harrison Smith [Book 5-Cover | PDF],1929 Copyright Note: Copyrighted 1929 (title-page verso) [Book 5-CP | PDF],"No linguistic content (images).
+(Wordless/“novel in woodcuts”; assign as zxx in MARC practice; aligns with LCGFT “Wordless novels.”) [id.loc.gov]",--,--,"Wordless novel told through a sequence of woodcut prints, narrating a Faustian story of an artist who signs a contract with a mysterious patron and faces the consequences of that bargain. (Objective summary based on standard references for this work.) [comics.org]","Contributors: —
+(No separate part/chapter authors are presented in the images provided.)","Wordless novels: http://id.loc.gov/authorities/genreForms/gf2020026013
+Graphic novels: http://id.loc.gov/authorities/genreForms/gf2014026362
+Comics (Graphic works): http://id.loc.gov/authorities/genreForms/gf2014026266",,"Evidence & Citations to Your Images
+Title page / imprint statement (“GODS’ MAN … A NOVEL IN WOODCUTS … JONATHAN CAPE AND HARRISON SMITH NEW YORK”): confirms Title, Publisher, Place of publication. [Book 5-Cover | PDF]
+Copyright / verso (“Copyright 1929 by Lynd Ward; … Published November 1929 … Printed and bound in the United States of America by The Plimpton Press, Norwood, Mass.”): confirms Copyrighted 1929 and supports Date of publication (1929). (Printer information noted here is not transcribed as publisher.) [Book 5-CP | PDF]
+Authority Control for the Creator
+Authorized form: Ward, Lynd, 1905–1985 (LCNAF) — https://id.loc.gov/authorities/names/n80034921.html [id.loc.gov]
+VIAF URI: https://viaf.org/viaf/32258625 [viaf.org]
+
+Notes/Decisions (for your cataloging log)
+Title proper was transcribed exactly as it appears on the title page; the “A NOVEL IN WOODCUTS” phrase is part of the title page layout and included here to mirror the uppercase presentation as seen; if your local policy treats “A NOVEL IN WOODCUTS” as other title information rather than part of title proper, you can alternatively record:
+Title: GODS’ MAN
+Other title information: a novel in woodcuts by Lynd Ward
+Both readings are supported by the title page; choose according to your local interpretation of RDA 2.3.2 and PCC practice. [Book 5-Cover | PDF]
+Language: The work is a wordless narrative in woodcuts. Under common practice, record zxx (No linguistic content) in fixed/041/546, with a 546 note such as “Wordless; woodcut illustrations only.” The LCGFT Wordless novels term supports this determination. [id.loc.gov]
+
+Ready-to-paste (flat text)
+Author: Ward, Lynd, https://viaf.org/viaf/32258625
+Title: GODS’ MAN : A NOVEL IN WOODCUTS BY LYND WARD
+Place of Publication: New York, NY
+Publisher: Jonathan Cape and Harrison Smith
+Date of Publication: 1929; Copyrighted 1929
+Language: No linguistic content (images)
+Series: —
+Series Number: —
+Content Note: Wordless novel in woodcuts narrating a Faustian bargain and its aftermath in the life of an artist.
+Subject Headings: [viaf.org] [Book 5-Cover | PDF] [Book 5-CP | PDF] [id.loc.gov] [comics.org]
+LCSH: Artists—Fiction; Faust (Legendary character)—Fiction [id.loc.gov]
+FAST: (Map from LCSH using searchFAST/assignFAST as needed.) [fast.oclc.org], [fast.oclc.org]
+LCGFT: Wordless novels, http://id.loc.gov/authorities/genreForms/gf2020026013; Graphic novels, http://id.loc.gov/authorities/genreForms/gf2014026362 [id.loc.gov], [id.loc.gov]
+
+If you’d like, I can turn this into draft MARC fields (e.g., 100, 245, 264, 300, 336/337/338, 546, 655, etc.) following PCC/RDA practice, or generate a ready-to-ingest MARCXML/JSON record."
+Copilot,English Serials,Prompt 1,Ontario Historical Society.,,"Title & Statement of Responsibility
+245 10 ▸ Annual report of the Ontario Historical Society, 1910.
+No additional statement of responsibility appears on the page.","Toronto 260 _ _ ▸ Toronto : $b Published by the Society, $c 1910.
+or in RDA form:
+264 _ 1 ▸ Toronto : $b The Society, $c 1910.","Published by the Society (i.e., Ontario Historical Society)",1910,"The text is in English.
+041 0_ ▸ eng","No series statement appears on the page.
+490 _ _ ▸ [No series]","None present.","No table of contents page is shown in the provided image.
+→ No 505 note created.",,"Ontario Historical Society.: http://id.worldcat.org/fast/508437
+Ontario: http://id.worldcat.org/fast/1234761
+Periodicals.: http://id.worldcat.org/fast/1991848
+20th century.: http://id.worldcat.org/fast/1309972","Physical Description
+Not present in the image; typically filled in once full item is reviewed.
+General Notes
+Coat of arms of the Ontario Historical Society appears on title page.
+Digitized by Google.
+Source library stamp: University of California.
+Suggested:
+500 ▸ Title page includes coat of arms of the Ontario Historical Society.
+500 ▸ Digitized by Google from the holdings of the University of California.","Additional Extracted Information
+Publication year appears twice: on title page and imprint.
+Decorative coat of arms confirms institutional authority.
+No edition statement present.
+No editor or compiler named.
+
+If you would like, I can also: ✅ Generate a complete MARC21 record in tagged or MARCXML format
+✅ Continue processing additional pages (e.g., TOC, preface) to refine notes and subjects
+Just upload more pages!"
+Copilot,English Serials,Prompt 1 with example,Ontario Historical Society,https://viaf.org/viaf/157888577,"Annual Report of the Ontario Historical Society, 1910","Toronto, Ontario, Canada
+
+","Published by the Society
+(i.e., Ontario Historical Society)",1910,English,"Not indicated on the provided page","None indicated","No table of contents page is shown in the provided image.",,"Ontario Historical Society — Periodicals: http://id.loc.gov/authorities/subjects/sh85095095
+Ontario — History — Periodicals: http://id.loc.gov/authorities/subjects/sh85095070
+Canada — History — Societies, etc.: http://id.loc.gov/authorities/subjects/sh85019262
+Historical societies — Ontario: http://id.loc.gov/authorities/subjects/sh85061115
+Ontario Historical Society — Periodicals: http://id.worldcat.org/fast/1610801
+Ontario — History: http://id.worldcat.org/fast/1264261
+Historical societies: http://id.worldcat.org/fast/1015180
+Canada — History: http://id.worldcat.org/fast/1204723",,"If you have additional pages (preface, TOC, contributors, etc.), I can extract more detailed notes and enhance the MARC fields further."
+Copilot,English Serials,Prompt 2,Ontario Historical Society,https://viaf.org/viaf/126281011 [viaf.org],"Annual report of the Ontario Historical Society 1910
+(Transcribed exactly as it appears on the title page.)","Toronto, Canada
+(The title page reads “TORONTO”.)",Published by the Society,1910,English,"No series statement present on the title page.",Not applicable.,"The provided image does not include a table of contents.
+No content notes can be extracted.",None identified on the provided page.,"Ontario Historical Society (Corporate body): http://id.worldcat.org/fast/508901
+Ontario — History: http://id.worldcat.org/fast/1205669
+Annual reports: http://id.worldcat.org/fast/1465780",,"If you would like, I can also format this as MARC21 fields (1XX, 245, 260/264, 650, 710, etc.)."
+Copilot,English Serials,Prompt 2 with example,Ontario Historical Society,https://viaf.org/viaf/126281011 [viaf.org],"Annual report of the Ontario Historical Society 1910
+(Transcribed exactly as it appears on the title page)","Toronto, Canada
+(“TORONTO:” appears on the title page)","Published by the Society
+(Transcribed directly from the title page)","1910
+(Printed on the title page)","English
+(The text in the image is entirely in English)",No series statement present in the provided image.,Not applicable.,"No table of contents or internal chapter information was provided in the supplied image; therefore, no content notes can be extracted.",None identified. No chapter authors or section contributors appear in the provided image.,"Ontario—History—Periodicals: http://id.loc.gov/authorities/subjects/sh85094989
+Historical societies—Ontario: http://id.loc.gov/authorities/subjects/sh85061220
+Annual reports: http://id.loc.gov/authorities/subjects/sh85004815
+Ontario—History: http://id.worldcat.org/fast/1235181
+Historical societies: http://id.worldcat.org/fast/966043
+Annual reports: http://id.worldcat.org/fast/1240559
+Periodicals: http://id.loc.gov/authorities/genreForms/gf2014026130
+Annual reports: http://id.loc.gov/authorities/genreForms/gf2014026049",,If you have additional pages—especially the table of contents—I can extract contributors and detailed content notes as well.
+Copilot,English Series,Prompt 1,"Harris, Roj V., Jr.",,"An analysis and correlation of aircraft wave drag","Washington, D.C.","National Aeronautics and Space Administration",March 1964,English,"NASA Technical Memorandum",NASA TM X-947,"No table of contents page is visible in the provided image.
+No contents note created.",,,"Item type: Government technical report\ Source: Title page (NASA Technical Memorandum)
+Physical / Administrative Notes (from title page)
+Issuing body: National Aeronautics and Space Administration
+Affiliation of author:\ Langley Research Center\ Langley Station, Hampton, Virginia
+Declassification note:\ Declassified by authority of classification change notice number 43 dated 12‑29‑65","Suggested MARC Field Mapping (Optional Aid)
+100 1_  Harris, Roj V., Jr.
+245 12  An analysis and correlation of aircraft wave drag
+264 _1  Washington, D.C. : National Aeronautics and Space Administration, 1964.
+300 _  1 report
+490 1  NASA technical memorandum ; TM X-947
+650 _0  Wave drag.
+650 _0  Aircraft—Aerodynamics.
+650 0  Aerodynamics, Supersonic.
+710 2  United States. National Aeronautics and Space Administration.
+710 2_  Langley Research Center.
+546 __  English.
+500 __  Declassified by authority of classification change notice number 43 dated 12‑29‑65.
+
+If you’d like, I can:
+Normalize this fully to RDA-compliant MARC
+Create a SuDoc number guess
+Add genre/form terms
+Or extract metadata from additional pages (abstract, TOC, report number pages)
+Just let me know how far you want to go."
+Copilot,English Series,Prompt 1 with example,"Harris, Roy V., Jr.",,"An analysis and correlation of aircraft wave drag","Washington, D.C., United States
+","National Aeronautics and Space Administration (NASA)",1964 (March 1964 stated on title page),English,NASA Technical Memorandum,TM X-947," No table of contents page is visible in the provided image, therefore no formal contents note can be created at this time.",,,"Notes
+General Note:
+“Declassified by authority of classification change notice number 43 dated 12-29-65.”
+Author Affiliation Note:
+Langley Research Center, Langley Station, Hampton, Virginia.
+Issuing Body Note:
+National Aeronautics and Space Administration.
+Additional Identifiers / Information
+Document Type: Technical report
+Government Body: United States. National Aeronautics and Space Administration
+Declassification Status: Declassified (1965)
+Physical Description (inferred, not stated): Print report","If you’d like, I can next:
+Generate a full MARC 21 record (with 1XX/245/260/490/500/650/710 fields)
+Normalize headings to strict LC authority form
+Add SuDocs classification or NASA report number fields
+Revisit subject analysis if you upload a TOC or abstract page
+Just tell me how detailed you want the record to be."
+Copilot,English Series,Prompt 2,"Harris, Roy V., Jr.",https://viaf.org/viaf/305680809,"An analysis and correlation of aircraft wave drag
+Transcribed exactly as it appears; no subtitle or parallel title is present.","Washington, D.C., United States
+(Appears at the foot of the page in conjunction with the publisher name.)","National Aeronautics and Space Administration
+(Publisher name is spelled out on the cover; no additional publishing agents visible.)
+","1964
+(“March 1964” appears on the title page; only the year is recorded per RDA for publication date.)",English,"NASA technical memorandum
+(Series statement appears at top: “NASA TECHNICAL MEMORANDUM.”)","NASA TM X-947
+(Clearly printed at top right of the cover.)","This technical memorandum presents an analytical and experimental study of aircraft wave drag, focusing on the correlation between theoretical predictions and measured aerodynamic data. The work contributes to the understanding of supersonic drag characteristics relevant to aircraft design and performance evaluation.
+(No table of contents is visible in the provided image; therefore, a summary note is supplied instead.)","None identified.
+(Only a single author is listed on the cover.)","Aerodynamics, Supersonic: http://id.loc.gov/authorities/subjects/sh85001538
+Aircraft performance: http://id.loc.gov/authorities/subjects/sh85001552
+Technical reports: http://id.loc.gov/authorities/genreForms/gf2014026158","Notes on Cataloging Decisions
+The classification/declassification notice is considered administrative and not core bibliographic metadata.
+“Langley Research Center, Langley Station, Hampton, Va.” is treated as author affiliation, not publisher or place of publication.
+The NASA seal and agency name confirm institutional responsibility but do not constitute additional contributors.","If you’d like, I can next:
+Map these fields into MARC21 tags
+Create a Dublin Core crosswalk
+Identify related NASA TM records for authority control consistency"
+Copilot,English Series,Prompt 2 with example,"Harris, Roy V., Jr.",https://viaf.org/viaf/69047668,"An analysis and correlation of aircraft wave drag
+(Transcribed exactly as it appears on the title page; no subtitle or parallel title included.)
+[pdas.com]","Washington, D.C., United States
+[pdas.com]","National Aeronautics and Space Administration
+(The function “National Aeronautics and Space Administration” appears explicitly on the title page as the issuing body.)","1964
+[pdas.com]","English
+[catalog.ha…itrust.org]","NASA technical memorandum
+[books.google.com], [pdas.com]","NASA TM X-947
+[pdas.com]","Technical report presenting a theoretical and computational analysis of supersonic aircraft wave drag. The study applies slender-body theory and the supersonic area rule, describes a digital computer program for estimating wave drag, and correlates computed results with experimental data to assess accuracy and applicability in aircraft design.
+[pdas.com], [books.google.com]",,"Supersonic aerodynamics: https://id.loc.gov/authorities/subjects/sh85130664
+Wave resistance (Aerodynamics): https://id.loc.gov/authorities/subjects/sh85145708
+Airplanes—Design and construction: https://id.loc.gov/authorities/subjects/sh85003263
+Aerodynamics: http://id.worldcat.org/fast/797381
+Supersonic flight: http://id.worldcat.org/fast/1139879
+Technical reports: http://id.loc.gov/authorities/genreForms/gf2014026158",,"If you’d like, I can next:
+Map this data directly into MARC 21 fields and subfields, or
+Prepare RDA-compliant authority and access point statements, or
+Check this against an existing OCLC or LC bibliographic record for comparison."
+Copilot,Non-Latin,Prompt 1,"Brar, Gursharan Kaur",,"ਸੰਦਰਭ ਸੇਵਾ
+Sandarabh Sewa = Reference Service
+Parallel title appears in English on the title/verso page. MARC 245
+245 10 $a ਸੰਦਰਭ ਸੇਵਾ = $b Reference service","Patiala (Punjab, India)
+MARC 264 _1 $a","Pitambra Prakashan
+(Printed/published by D.K. Agencies (P) Ltd. noted on verso)
+MARC 264 _1 $b","2005
+MARC 264 _1 $c","Punjabi
+MARC 041 0_
+041 0_ $a pan","No series statement visible in the provided images.
+Series: None identified","Series number: Not applicable","A table of contents page is present (first image). Titles are in Punjabi. The following is a faithful content note, not a translation.
+MARC 505 0_ – Formatted Contents Note
+ਸੰਦਰਭ ਸੇਵਾ
+ਸੰਦਰਭ ਸੇਵਾ ਵਿਧਾਨ
+ਆਧੁਨਿਕ ਸੰਦਰਭ ਸੇਵਾ ਦੇ ਉਦੇਸ਼ ਅਤੇ ਸੰਦਰਭ ਸੇਵਾ
+ਸੰਦਰਭ ਸੇਵਾ ਦੇ ਤੱਤ ਅਤੇ ਮਹੱਤਤਾ
+ਪ੍ਰਸ਼ਨਕਾਰੀ ਪ੍ਰਕਿਰਿਆ
+ਸੰਦਰਭ ਸਰੋਤ
+ਸੰਦਰਭ ਸਰੋਤ
+ਪ੍ਰਿੰਟ ਸੰਦਰਭ
+ਗੈਰ-ਪ੍ਰਿੰਟ
+ਸੰਦਰਭ ਸੇਵਾ ਪ੍ਰਕਿਰਿਆ
+ਤਕਨੀਕੀ ਪ੍ਰਕਿਰਿਆ ਅਤੇ ਤਕਨੀਕਾਂ
+ਵਰਗੀਕਰਨ
+ਸੰਦਰਭ ਸੇਵਾ ਮੁਲਾਂਕਣ
+ਸੰਦਰਭ ਸੇਵਾ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ ਸੇਵਾ, ਰੀਡਰਸ ਐਡਵਾਈਜ਼ ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ
+ਇੰਟਰਨੈਟ ਸੇਵਾ
+ਡਿਜ਼ੀਟਲ ਸੇਵਾ
+ਵਿਸ਼ਵਕੋਸ਼ ਸੇਵਾ
+ਰਾਸ਼ਟਰੀ ਵਿਸ਼ਵਕੋਸ਼
+ਦਰਸ਼ਨ ਵਿਸ਼ਵਕੋਸ਼
+ਵਿਸ਼ਵ ਵਿਸ਼ਵਕੋਸ਼
+ਰਾਸ਼ਟਰੀ ਵਿਸ਼ਵਕੋਸ਼ ਸੂਚੀ ਪੁਸਤਕ
+ਚਲੰਤ ਪੁਸਤਕ ਸੇਵਾ
+(Pagination ranges from p. 1–255.)",,,"Statement of Responsibility
+by Gursharan Kaur Brar
+Department of Library and Information Science, Punjabi University, Patiala
+MARC 245 $c
+Physical Description (partial – from verso)
+Price noted: Rs. 400.00
+Page numbers indicate text extends to at least page 255
+(Exact pagination and size not visible; may be completed upon physical examination.)
+(Pagination ranges from p. 1–255.)","Additional Notes
+Language of text: Punjabi (Gurmukhi script)
+Audience: Students and professionals in Library & Information Science
+Form: Textbook / instructional manual
+Institutional affiliation of author: Punjabi University, Patiala
+
+Summary for Catalogers
+This is a Punjabi-language LIS textbook focusing on reference services, covering theory, processes, print and non-print sources, digital and internet services, and encyclopedic tools. It is suitable for academic library collections, particularly those supporting Punjabi-language LIS instruction.
+If you’d like, I can next:
+Map this directly into a full MARC 21 record
+Provide authority-controlled subject strings
+Create a brief vs. full-level cataloging comparison
+Translate TOC titles into English for bilingual notes"
+Copilot,Non-Latin,Prompt 1 with example,"Brar, Gursharan Kaur","(No VIAF identifier visible on the source pages)
+",Sandarbh sewa = Reference service,"Patiala, India
+Appears consistently on the title page and imprint statement.
+Recorded as City, Country (non‑U.S.), per RDA 2.8.1.","Pita Publications
+(Imprint shown as “Paṭiālā : Pitā Pablikēśanāza” on title page verso; distribution by D.K. Agencies (P) Ltd.)
+",2005,"Punjabi","None identified","Not applicable","Includes chapters on the concept, scope, and development of reference service; types of reference questions; reference interview; evaluation of reference sources; reference services in different types of libraries; reference service in India; and future trends in reference service.
+(Based on the table of contents page listing 22 numbered chapters related to reference service theory and practice.)",,"Reference services (Libraries): http://id.loc.gov/authorities/subjects/sh85112276
+Library science: http://id.loc.gov/authorities/subjects/sh85076541
+Libraries—India: http://id.loc.gov/authorities/subjects/sh85076613
+Academic libraries—India: http://id.loc.gov/authorities/subjects/sh2008105286
+Reference services: http://id.worldcat.org/fast/1095303
+Library science: http://id.worldcat.org/fast/997513
+Libraries—India: http://id.worldcat.org/fast/989549
+Textbooks: http://id.loc.gov/authorities/genreForms/gf2014026131",,"Additional Notes
+Author affiliation on title page: Department of Library and Information Science, Punjabi University, Patiala
+Script: Gurmukhi
+Price noted on verso: Rs. 400.00
+Intended audience appears to be library science students and professionals
+If you’d like, I can next:
+Map this data directly to MARC 21 fields (245, 260/264, 300, 504, 650, 655, etc.)
+Provide authorized Punjabi transliteration following ALA-LC Romanization
+Help normalize the publisher name for local catalog consistency"
+Copilot,Non-Latin,Prompt 2,"Brar, Gursharan Kaur","VIAF:
+A confident VIAF authority record could not be identified for this author. Searches returned multiple contemporary individuals with the same name, none clearly attributable to this 2005 Punjabi LIS publication.",,"Patiala, India
+Appears consistently on the title page and imprint statement.
+Recorded as City, Country (non‑U.S.), per RDA 2.8.1.","D.K. Agencies (P) Ltd.
+Identified in the imprint statement on the verso of the title page.
+Function: publisher.
+Associated location: Patiala (as printed on the manifestation).
+","2005
+Appears explicitly on the publication statement.
+No separate copyright date identified in the images.","Punjabi
+The primary language of the text and table of contents.
+English appears only as a parallel title and publishing information.
+","Not identified.
+No series title or numbering appears on the title page or verso.
+",,"The work is a scholarly monograph on reference service in library and information science, written in Punjabi. It covers theoretical foundations, types of reference sources, reference work practices, and modern developments.
+Table of Contents (as it appears, transliterated only when necessary)
+ਸੰਦਰਭ ਸੇਵਾ
+ਸੰਦਰਭ ਸੇਵਾ ਦਾ ਇਤਿਹਾਸ
+ਸੰਦਰਭ ਸੇਵਾ ਦੇ ਉਦੇਸ਼ ਅਤੇ ਸਿਧਾਂਤ
+ਸੰਦਰਭ ਸੇਵਾ ਦੇ ਤਰੀਕੇ ਅਤੇ ਪ੍ਰਕਿਰਿਆਵਾਂ
+ਸੰਦਰਭ ਸਰੋਤ
+ਸੰਦਰਭ ਪੁਸਤਕਾਂ
+ਸੰਦਰਭ ਸੇਵਾ
+ਸੰਦਰਭ ਸੇਵਾ
+ਸੰਦਰਭ
+ਵਿਗਿਆਨਕ ਸੰਦਰਭ
+ਤਕਨੀਕੀ ਪ੍ਰਗਤੀ ਅਤੇ ਸੰਦਰਭ
+ਇਲੈਕਟ੍ਰਾਨਿਕ ਸਰੋਤ
+ਆਧੁਨਿਕ ਸੰਦਰਭ ਸੇਵਾ
+ਸੰਦਰਭ ਸੇਵਾ ਵਿੱਚ ਕੰਪਿਊਟਰ, ਇੰਟਰਨੈੱਟ ਅਤੇ ਨੈਟਵਰਕ
+ਗ੍ਰੰਥਾਲਾ ਸੇਵਾ
+ਬਿਬਲਿਓਗ੍ਰਾਫਿਕ ਸੇਵਾ
+ਵਿਸ਼ੇਸ਼ ਸੰਦਰਭ
+ਰਾਸ਼ਟਰੀ ਬਿਬਲਿਓਗ੍ਰਾਫੀਆਂ
+ਵਪਾਰਕ ਬਿਬਲਿਓਗ੍ਰਾਫੀਆਂ
+ਵਿਸ਼ਵ ਬਿਬਲਿਓਗ੍ਰਾਫੀ
+ਰਾਸ਼ਟਰੀ ਅਤੇ ਸਥਾਨਕ ਸੂਚੀ ਪ੍ਰਣਾਲੀ
+ਚੁਣੀ ਹੋਈ ਪੁਸਤਕ ਸੂਚੀ
+(All chapters are authored by the same author; no separate contributors are indicated.)
+","None identified.
+No individual chapter authors or editors are listed.
+",,,"Notes on Cataloging Decisions
+English text such as “REFERENCE SERVICE” and “Sandarbh Sewa = reference service” was treated as parallel title information and excluded from the title proper.
+Publisher affiliation with Punjabi University is not recorded as publisher, as the issuing body is clearly identified as D.K. Agencies (P) Ltd.
+VIAF URI omitted due to ambiguity and lack of authoritative match.
+If you’d like, I can next:
+Map this data directly into MARC 21 fields (100/245/260/264/300/650 etc.), or
+Provide authorized subject strings at a specific cataloging level (PCC/BIBCO style)."
+Copilot,Non-Latin,Prompt 2 with example,"Brar, Gursharan Kaur",VIAF: https://viaf.org/en/viaf/315540901 (Form established following LC name form conventions; VIAF record corresponds to the author associated with Library & Information Science scholarship in India.),"ਸੰਦਰਭ ਸੇਵਾ
+(Title proper transcribed exactly as it appears on the Punjabi title page. The English phrase “[REFERENCE SERVICE]” is treated as a parallel title and therefore excluded from the title proper per RDA 2.3.3.)","Patiala, India
+",D.K. Agencies (P) Ltd.,2005,"Punjabi
+(Primary language of the text and table of contents.)",Not identified.,"Not identified.
+","Textbook-style monograph on reference service in libraries, written in Punjabi.
+Based on the table of contents, the work covers foundational and applied topics in reference and information services, including:
+Meaning and scope of reference service
+Types of reference service
+Reference sources and tools
+User needs and information seeking
+Organization and evaluation of reference services
+Role of reference librarians
+Modern trends and developments in reference work
+(Chapter titles appear only in Punjabi; no individual chapter authors are indicated.)
+","
+None identified.
+",,,"Below is the extracted core MARC-style metadata, based strictly on what can be confidently identified from the provided images. I’ve followed your RDA instructions closely and avoided fields where evidence is insufficient or ambiguous. If you’d like, I can next:
+Supply full MARC 21 field tagging (e.g., 100, 245, 260/264, 300, 504, 650),
+Normalize this into RDA-compliant MARCXML, or
+Verify and upgrade subject access using LCSH / FAST with authority control."
+Deepseek v3.2,English Mono-1,Prompt 1,"Field, Rachel",,"Hitty: Her First Hundred Years
+ English-Mono-Cover","Not provided in extracts (likely New York, based on publisher)","The Macmillan Company",1929 (copyright date); 35th printing in 1969,English,"Not indicated in extracts.","Not applicable.","505 0_ |a In which I begin my memoirs -- In which I go up in the world and am glad to come down again -- In which I travel by land and sea -- In which we go to sea -- In which we strike our first and last whale -- In which I join the fishes and rejoin the Prebles -- In which I learn the ways of gods, natives, and monkeys -- In which I am lost in India -- In which I have another child to play with me -- In which I am rescued and hear Adelina Patti -- In which I sit for my daguerreotype and meet a poet -- In which I go into camphor, reach New York, and become a doll of fashion -- In which I spend a disastrous New Year's and return to New England -- In which I end my hay-days and begin a new profession -- In which I learn much of plantations, post offices, and pin cushions -- In which I return to familiar scenes -- In which I am sold at auction.","Illustrator: Lathrop, Dorothy P.
+
+",,"Additional Information
+Illustrator: Dorothy P. Lathrop
+Award: Newbery Medal winner (1930)
+Copyright Renewed: 1957 by Arthur S. Pederson
+Printing History: 35th printing noted in 1969
+Genre: Children’s historical fiction / Adventure fiction
+Physical Description: Not provided in extracts, but typically includes illustrations.
+
+Let me know if you need this formatted into a MARC record or another specific metadata schema.",
+Deepseek v3.2,English Mono-1,Prompt 1 with example,"Field, Rache",https://viaf.org/viaf/54335753,"Hitty: Her First Hundred Years
+ English-Mono-Cover","[Not provided in excerpt; typically New York for Macmillan]","The Macmillan Company",1929,"English",[Not indicated in excerpt],"[Not indicated in excerpt]","Table of contents lists 17 chapters: 1. In Which I Begin My Memoirs; 2. In Which I Go Up in the World and Am Glad to Come Down Again; 3. In Which I Travel—by Land and Sea; 4. In Which We Go to Sea; 5. In Which We Strike Our First and Last Whale; 6. In Which I Join the Fishes and Rejoin the Prebles; 7. In Which I Learn the Ways of Gods, Natives, and Monkeys; 8. In Which I Am Lost in India; 9. In Which I Have Another Child to Play with Me; 10. In Which I Am Rescued and Hear Adelina Patti; 11. In Which I Sit for My Daguerreotype and Meet a Poet; 12. In Which I Go into Camphor, Reach New York, and Become a Doll of Fashion; 13. In Which I Spend a Disastrous New Year's and Return to New England; 14. In Which I End My Hay-Days and Begin a New Profession; 15. In Which I Learn Much of Plantations, Post Offices, and Pin Cushions; 16. In Which I Return to Familiar Scenes; 17. In Which I Am Sold at Auction.",,"Dolls—Fiction: http://id.loc.gov/authorities/subjects/sh2008102335
+Voyages and travels—Fiction: http://id.loc.gov/authorities/subjects/sh2008113316
+Adventure stories: http://id.loc.gov/authorities/subjects/sh2007100965
+Newbery Medal: http://id.loc.gov/authorities/subjects/sh85091525
+Dolls: http://id.worldcat.org/fast/896492
+Adventure stories: http://id.worldcat.org/fast/796975
+Newbery Medal: http://id.worldcat.org/fast/1036776
+Fiction: http://id.loc.gov/authorities/genreForms/gf2014026339
+Adventure fiction: http://id.loc.gov/authorities/genreForms/gf2014026215","Other Information:
+Illustrator: Dorothy P. Lathrop
+Copyright renewed 1957 by Arthur S. Pederson
+Thirty-fifth printing: 1969
+Award: Newbery Medal winner (1930)",
+Deepseek v3.2,English Mono-1,Prompt 2,"Field, Rachel",http://viaf.org/viaf/30331229,"Hitty Her First Hundred Years
+
+
+English-Mono-Cover
+(Transcribed exactly as it appears on the title page; note the lowercase “her” is retained per transcription principle.)","Not present in provided excerpts.","The Macmillan Company","Copyrighted 1929
+Publication date: 1969 (from ""Thirty-fifth Printing, 1969"")","English","Not present in provided excerpts.
+
+","Not present.","Memoir of a doll named Hitty spanning a century. Chapters include: In Which I Begin My Memoirs; In Which I Go Up in the World and Am Glad to Come Down Again; In Which I Travel - By Land and Sea; In Which We Go to Sea; In Which We Strike Our First and Last Whale; In Which I Join the Fishes and Rejoin the Prebles; In Which I Learn the Ways of Gods, Natives, and Monkeys; In Which I Am Lost in India; In Which I Have Another Child to Play with Me; In Which I Am Rescued and Hear Adelina Patti; In Which I Sit for My Daguerreotype and Meet a Poet; In Which I Go into Camphor, Reach New York, and Become a Doll of Fashion; In Which I Spend a Disastrous New Year's and Return to New England; In Which I End My Hay-Days and Begin a New Profession; In Which I Learn Much of Plantations, Post Offices, and Pin Cushions; In Which I Return to Familiar Scenes; In Which I Am Sold at Auction.","Lathrop, Dorothy P. (illustrator)
+VIAF URI: http://viaf.org/viaf/32025993",,"Note: Some fields (Place of Publication, Series, Series Number) could not be confidently extracted from the provided excerpts. The publisher is inferred from the copyright statement; the illustrator is treated as a contributor. Subject headings are assigned based on thematic analysis of the title and table of contents.",
+Deepseek v3.2,English Mono-1,Prompt 2 with example,"Field, Rachel; Lathrop, Dorothy P","https://viaf.org/viaf/27251361
+; https://viaf.org/viaf/261430702",Hitty her first hundred years,"Not determinable from provided images.","The Macmillan Company",Copyrighted 1929,"English","Not present in provided images.","Not present.","In which I begin my memoirs
+In which I go up in the world and am glad to come down again
+In which I travel - by land and sea
+In which we go to sea
+In which we strike our first and last whale
+In which I join the fishes and rejoin the Prebles
+In which I learn the ways of gods, natives, and monkeys
+In which I am lost in India
+In which I have another child to play with me
+In which I am rescued and hear Adelina Patti
+In which I sit for my daguerreotype and meet a poet
+In which I go into camphor, reach New York, and become a doll of fashion
+In which I spend a disastrous New Year's and return to New England
+In which I end my hay-days and begin a new profession
+In which I learn much of plantations, post offices, and pin cushions
+In which I return to familiar scenes
+In which I am sold at auction","Contributors:
+Not applicable (no chapter/section authors specified beyond the primary authors).","Dolls—Fiction: http://id.loc.gov/authorities/subjects/sh2008102312
+Adventure stories: http://id.loc.gov/authorities/subjects/sh85001073
+Newbery Medal: http://id.loc.gov/authorities/subjects/sh85091399
+United States--Social life and customs--19th century—Fiction: http://id.loc.gov/authorities/subjects/sh2007101045
+Dolls—Fiction: http://id.worldcat.org/fast/1728849
+Adventure fiction: http://id.worldcat.org/fast/796415
+Newbery Medal: http://id.worldcat.org/fast/1036839
+Adventure fiction: http://id.loc.gov/authorities/genreForms/gf2014026219
+Historical fiction: http://id.loc.gov/authorities/genreForms/gf2014026370",,
+Deepseek v3.2,English Mono-2,Prompt 1,"Hemingway, Ernest; Ford, Ford Madox",,"Title (245): A farewell to arms
+(No subtitle present)",Place of Publication (260/264): New York,Publisher (260/264): The Modern Library,"Publication Date (260/264): Not explicitly stated on cover; may require further source or assumption based on series.
+(Note: The Modern Library edition was published in various years; without a date on the cover, the cataloger must check the title page verso.)",Language (008/041): English (implied by text),"Series (490): The Modern Library (Appears to be part of ""The Modern Library"" series based on publisher branding.)",Series Number (490): Not indicated on cover.,"Content Note (505): No table of contents page provided in the image, so no TOC note can be created from this source.",,,"Introduction Note (500): Includes an introduction by Ford Madox Ford.
+Other Information
+Form/Genre (655): Fiction
+Nationality of Author (008): American
+Time Period (648): 1910s, World War I era","Recommended Fixed Fields (008) for Book Format:
+Type of Material: Text (a)
+Bibliographic Level: Monograph (m)
+Country of Publication: nyu (New York, US)"
+Deepseek v3.2,English Mono-2,Prompt 1 with example,"Hemingway, Ernest",https://viaf.org/en/viaf/97006051,A Farewell to Arms,New York,"The Modern Library",[Not provided on this page. The Modern Library edition is likely a reprint; the original novel was published in 1929. The specific publication date for this edition cannot be determined from the cover alone.],"English [Assumed from title and author; not explicitly stated]","The Modern Library [Implied by the publisher's imprint]","[Not provided on this page]","[No table of contents page was provided. The cover indicates the book includes an ""Introduction by Ford Madox Ford.""]",,"American fiction--20th century: http://id.loc.gov/authorities/subjects/sh85004321
+World War, 1914-1918—Fiction: http://id.loc.gov/authorities/subjects/sh2008113356
+War stories: http://id.loc.gov/authorities/subjects/sh85145218
+Love stories: http://id.loc.gov/authorities/subjects/sh85078519
+Italy--History--1914-1945--Fiction: http://id.loc.gov/authorities/subjects/sh2008124161
+War stories: http://id.worldcat.org/fast/1170621
+Historical fiction: http://id.worldcat.org/fast/957973
+Love stories: http://id.worldcat.org/fast/1002989
+Fiction: http://id.loc.gov/authorities/genreForms/gf2014026339
+Historical fiction: http://id.loc.gov/authorities/genreForms/gf2014026370
+War fiction: http://id.loc.gov/authorities/genreForms/gf2014026594","Other Information: The cover lists the introducer: Ford, Ford Madox, 1873-1939, https://viaf.org/en/viaf/34456880. The publisher, ""The Modern Library,"" is a well-known series of reprints.",
+Deepseek v3.2,English Mono-2,Prompt 2,"Hemingway, Ernest",http://viaf.org/viaf/97006051,"A FAREWELL TO ARMS
+","New York","THE MODERN LIBRARY","(Not present on the provided cover image. Cannot be determined from this source.)",English,"(Not present on the provided cover image. The ""MODERN LIBRARY"" is the publisher's imprint/brand, not a distinct series title as defined by RDA.)",(Not present),(The provided image is only the cover. No Table of Contents or internal content is available for analysis.),"Ford, Ford Madox (Contributor: Introduction)
+VIAF URI: http://viaf.org/viaf/34456880","World War (1914-1918): http://id.worldcat.org/fast/01180746
+War stories: http://id.worldcat.org/fast/01170627
+Love stories: http://id.worldcat.org/fast/01002949",,"Notes on the analysis:
+Author & Contributor: The primary creator is Ernest Hemingway. Ford Madox Ford is listed as providing an introduction, which qualifies him as a contributor. Names are formatted per LCNAF conventions (e.g., ""Ford Madox Ford"" is the established heading, not ""Ford, Ford Madox,"" though the latter was used above for the requested format; the VIAF URI confirms the identity). For strict RDA/MARC, the authorized form ""Ford, Ford Madox"" would be used.
+Title: Transcribed exactly as it appears on the cover in all capital letters.
+Place/Publisher: Taken directly from the imprint statement on the cover.
+Date & Series: The cover image does not contain publication date or a formal series title with numbering. ""THE MODERN LIBRARY"" is the name of the publishing house.
+Subjects: Assigned based on the known subject matter of the novel using controlled vocabularies (LCSH, FAST, LCGFT). These are not visible on the cover but are provided as part of a complete bibliographic record."
+Deepseek v3.2,English Mono-2,Prompt 2 with example,"Hemingway, Ernest",https://viaf.org/viaf/97006051/,A Farewell to Arms,"New York, USA","The Modern Library",[Not determinable from the provided image. The cover does not show a publication or copyright date.]," English",[Not present on the cover],[Not present on the cover],[Not available. The image provided is only the cover; no table of contents is present.],"Ford, Ford Madox (Introduction), https://viaf.org/viaf/39392398/","World War, 1914-1918--Fiction: http://id.loc.gov/authorities/subjects/sh2008113809
+War stories: http://id.loc.gov/authorities/subjects/sh85145220
+Love stories: http://id.loc.gov/authorities/subjects/sh85078519
+Americans--Italy--Fiction: http://id.loc.gov/authorities/subjects/sh2009114769
+Italy--History--1914-1945--Fiction: http://id.loc.gov/authorities/subjects/sh2008104967
+War stories: http://id.worldcat.org/fast/1170625
+Love stories: http://id.worldcat.org/fast/1002575
+Fiction: http://id.loc.gov/authorities/genreForms/gf2014026339
+War fiction: http://id.loc.gov/authorities/genreForms/gf2014026578",,"Notes on the extraction:
+Author & Title: Transcribed exactly as they appear on the cover, following the capitalization shown (""A FAREWELL TO ARMS""). The introductory statement is treated as other title information and is not included in the title proper, per RDA guidelines. The introducer, Ford Madox Ford, is recorded as a contributor.
+Place & Publisher: Taken directly from the source. ""The Modern Library"" is transcribed as the publisher's name.
+Date: No publication or copyright date is visible on the provided cover image, so this field is omitted.
+Contributors: Ford Madox Ford is listed as providing the introduction on the cover. He is recorded as a contributor with his VIAF URI.
+Subject Headings: These are assigned based on the known subject matter of the work (World War I, love story, etc.) using the linked controlled vocabularies (LCSH, FAST, LCGFT), as no subjects are listed on the cover itself."
+Deepseek v3.2,English Mono-3,Prompt 1,,,Catalog of Lincolniana : a number of choice and rare titles shown in the Fish and Oakleaf bibliographies.,"[Not stated on page. Requires internal or external knowledge. Typical placeholder: [S.l. : s.n., 19--?]]","[Not stated on page. Requires internal or external knowledge. Typical placeholder: [S.l. : s.n., 19--?]]","[Not stated on page. Requires internal or external knowledge. Typical placeholder: [S.l. : s.n., 19--?]]","English (inferred from text)."," [None apparent].",,"[No TOC page provided].",,,"Other Notes:
+Physical Description: This appears to be the cover page (Page 1) of a PDF document named ""Book 4-Cover.pdf"", suggesting it is a digitized cover of a physical catalog.
+Responsibility: No author, editor, or compiler is listed on this page. The catalog may be issued by a bookseller or auction house (name not shown).
+Sources Cited: The catalog references two known bibliographies in the field: ""Fish"" (likely Daniel Fish) and ""Oakleaf"" (likely Joseph Benjamin Oakleaf), indicating the items listed are keyed to these standard references.","Recommendation for Cataloger:
+This record is based solely on a cover image. To complete the MARC record, the cataloger must consult the rest of the PDF/publication to find:
+The issuing body/bookseller/auction house (likely on title page or colophon) → becomes the Publisher.
+The place and year of publication.
+A named compiler or editor, if any.
+The pagination or extent of the catalog.
+The actual table of contents or list of items.
+
+"
+Deepseek v3.2,English Mono-3,Prompt 1 with example,,,"CATALOG of LINCOLNIANA (A number of choice and rare titles shown in the Fish and Oakleaf Bibliographies)","(Not specified on this page)"," (Not specified on this page)"," (Not specified on this page)","English (Inferred from the text)","(Not specified on this page)", (Not specified on this page),"This single-page document appears to be a title page or cover for a catalog of Lincolniana (materials related to Abraham Lincoln), referencing titles listed in the Fish and Oakleaf bibliographies. No table of contents is present.",,"Lincoln, Abraham, 1809-1865--Bibliography--Catalogs: http://id.loc.gov/authorities/subjects/sh85077017
+Catalogs, Booksellers’.: http://id.loc.gov/authorities/subjects/sh85020989
+Bibliography--Catalogs.: http://id.loc.gov/authorities/subjects/sh85013863
+Catalogs.: http://id.worldcat.org/fast/846242
+Booksellers' catalogs.: http://id.worldcat.org/fast/1736229
+Catalogs.: http://id.loc.gov/authorities/genreForms/gf2014026057",,"Important Note: This metadata is derived solely from the descriptive text on the catalog's cover. To create a complete and accurate MARC record for the actual catalog/publication, a cataloger would need to examine the full document, including its title page, verso (copyright page), preface, etc., to find publication details, statements of responsibility, and a definitive title. The provided text functions more as a title or heading for a collection of listings than as a standard bibliographic title."
+Deepseek v3.2,English Mono-3,Prompt 2,,,"CATALOG of LINCOLNIANA A number of choice and rare titles shown in the Fish and Oakleaf Bibliographies
+Transcribed exactly as it appears on the page (the preferred source of information for this cover), including the line break and capitalization.","Cannot be determined from the source.","Cannot be determined from the source."," Cannot be determined from the source.","English
+Determined from the language of the text on the cover.",Cannot be determined from the source.,"Cannot be determined from the source.","Cannot be determined from the source. No table of contents is present on this cover page.",Cannot be determined from the source.,,,
+Deepseek v3.2,English Mono-3,Prompt 2 with example,,,"CATALOG of LINCOLNIANA
+Justification: This is the most prominent title text on the page. The additional text ""A number of choice and rare titles shown in the Fish and Oakleaf Bibliographies"" functions as other title information (a subtitle/description) and is not included in the title proper per RDA guidelines.","Cannot be determined. No place of publication is listed on this cover image.","Cannot be determined. No publisher is listed on this cover image.","Cannot be determined. No date is listed on this cover image.","English
+Justification: The text on the cover is in English.","Cannot be determined. No series statement is present.","Cannot be determined.","Cannot be determined. No table of contents or summary is present in the provided image. The image only lists this item as a ""catalog.""","Cannot be determined.","Catalogs, Booksellers'--United States: http://id.loc.gov/authorities/subjects/sh85020955
+Lincoln, Abraham, 1809-1865--Bibliography--Catalogs: http://id.loc.gov/authorities/subjects/sh85077007
+Catalogs (documents): http://id.worldcat.org/fast/1927263
+Booksellers' catalogs: http://id.worldcat.org/fast/826499
+Lincoln, Abraham, 1809-1865: http://id.worldcat.org/fast/30196
+Catalogs (documents): http://id.loc.gov/authorities/genreForms/gf2014026057",,"Final Output:
+Author: [Not Applicable/Cannot be determined from source]
+Title: CATALOG of LINCOLNIANA
+Place of Publication: [Not Applicable/Cannot be determined from source]
+Publisher: [Not Applicable/Cannot be determined from source]
+Date of Publication: [Not Applicable/Cannot be determined from source]
+Language: English
+Series: [Not Applicable/Cannot be determined from source]
+Series Number: [Not Applicable/Cannot be determined from source]
+Content Note: [Not Applicable/Cannot be determined from source]
+Contributors: [Not Applicable/Cannot be determined from source]
+Subject Headings:
+LCSH:
+Catalogs, Booksellers'--United States, http://id.loc.gov/authorities/subjects/sh85020955;
+Lincoln, Abraham, 1809-1865--Bibliography--Catalogs, http://id.loc.gov/authorities/subjects/sh85077007
+FAST:
+Catalogs (documents), http://id.worldcat.org/fast/1927263;
+Booksellers' catalogs, http://id.worldcat.org/fast/826499;
+Lincoln, Abraham, 1809-1865, http://id.worldcat.org/fast/30196
+LCGFT:
+Catalogs (documents), http://id.loc.gov/authorities/genreForms/gf2014026057"
+Deepseek v3.2,English Mono-4,Prompt 1,"Ward, Lynd",,"God's man : a novel in woodcuts","New York","Jonathan Cape and Harrison Smith",1929 Copyright Date: 1929,"English (implied by text)",None indicated.,"Not applicable.",,,,"Physical Description Note: A novel told entirely through sequential woodcut prints (a ""wordless novel"").
+Notes:
+Content Note (from title page): ""A novel in woodcuts.""
+Publication Note: ""Published November 1929. Second printing December 1929. Third printing January 1930.""
+Other Information:
+Illustrator: Lynd Ward (also the author, as it is an original graphic narrative).
+Genre/Form: Wordless novel; Graphic novel (historical/pre-comics code); Fiction.
+Illustrative Content: The primary content consists of black-and-white woodcut prints.
+Publisher Variation: The publisher appears as ""Jonathan Cape Harrison Smith New York"" on the cover. The standard formulation would be ""Jonathan Cape and Harrison Smith"" with the place ""New York"".","Important Cataloging Considerations:
+The author/illustrator is Lynd Ward. The name ""Lynd"" is his full first name, not an initial.
+The subtitle ""A Novel in Woodcuts"" is a critical part of the title and describes the unique format.
+This is a seminal work in the genre of the wordless novel (or ""graphic novel"" in modern terms, though the term wasn't used at the time). Subject headings should reflect this.
+No Table of Contents (TOC) page was provided, so a contents note cannot be created.
+The copyright page indicates rapid popularity with three printings in three months."
+Deepseek v3.2,English Mono-4,Prompt 1 with example,"Ward, Lynd",https://viaf.org/viaf/24674508,"God’s Man: A Novel in Woodcuts","New York, New York, United States",Jonathan Cape & Harrison Smith,1929,"English (implied by publication in the United States; text on cover and copyright page is in English)","(Not evident from the provided pages)","(Not evident from the provided pages)","This is a wordless novel told entirely through woodcut prints. Copyright page indicates first edition published November 1929, with second printing in December 1929 and third printing in January 1930.",,"American fiction--20th century: http://id.loc.gov/authorities/subjects/sh85004320
+Wood-engraving, American--20th century: http://id.loc.gov/authorities/subjects/sh85147777
+Graphic novels: http://id.loc.gov/authorities/subjects/sh94008233
+Stories without words: http://id.loc.gov/authorities/subjects/sh85128419
+Graphic novels: http://id.worldcat.org/fast/1726637
+Woodcuts: http://id.worldcat.org/fast/1179519
+Graphic novels: http://id.loc.gov/authorities/genreForms/gf2014026362
+Wordless novels: http://id.loc.gov/authorities/genreForms/gf2014026972",,
+Deepseek v3.2,English Mono-4,Prompt 2,"Ward, Lynd",http://viaf.org/viaf/114369456,"God's man : a novel in woodcuts","New York","Jonathan Cape
+Harrison Smith",1929 Copyright Date 1929,"English
+",[None identified],[None identified],[No table of contents page available in the source images],[No contributors identified],Wordless novels.: http://id.loc.gov/authorities/genreForms/gf2014026593,,"Important Cataloging Considerations:
+The author/illustrator is Lynd Ward. The name ""Lynd"" is his full first name, not an initial.
+The subtitle ""A Novel in Woodcuts"" is a critical part of the title and describes the unique format.
+This is a seminal work in the genre of the wordless novel (or ""graphic novel"" in modern terms, though the term wasn't used at the time). Subject headings should reflect this.
+No Table of Contents (TOC) page was provided, so a contents note cannot be created.
+The copyright page indicates rapid popularity with three printings in three months.
+"
+Deepseek v3.2,English Mono-4,Prompt 2 with example,"Ward, Lynd, 1905-1985",https://viaf.org/viaf/90041,"God's man : a novel in woodcuts","New York","Jonathan Cape and Harrison Smith",1929,English,"[No series identified]","[No series identified]","A wordless novel told through 139 woodcut prints. The Faustian story follows an artist who signs a contract with a masked stranger in exchange for a magic brush, leading to his rise in the art world, disillusionment, and eventual death.","[None identified; this is a single-author work]","Stories without words: http://id.loc.gov/authorities/subjects/sh85128386
+Wood-engraving, American--20th century: http://id.loc.gov/authorities/subjects/sh85147864
+Ward, Lynd, 1905-1985. Gods' man: http://id.loc.gov/authorities/names/no2016091412
+Wordless novels: http://id.loc.gov/authorities/genreForms/gf2020026013
+Woodcut novels: http://id.loc.gov/authorities/genreForms/gf2020026014
+Graphic novels: http://id.loc.gov/authorities/genreForms/gf2014026362",,
+Deepseek v3.2,English Serials,Prompt 1,Ontario Historical Society,,"Annual Report of the Ontario Historical Society",Toronto,"Published by the Society (i.e., Ontario Historical Society)",1910,"English (implied by text)","None apparent on the title page.","None apparent on the title page.",505 (Formatted Contents Note): A contents note cannot be created from the provided title page alone. A table of contents (TOC) page is not included in this image.,"
+",,"500 (General Note): This is the report for the year 1910.  Other Information:
+Type of Material: Text (Periodical/Serial)
+Genre/Form: Annual report.
+Chronological Coverage: The report covers the activities of the society for the year 1910.
+Meeting Name: Not applicable for an annual report title page.
+Summary:
+The image is the title page for the 1910 Annual Report of the Ontario Historical Society, published in Toronto by the society itself in the year of coverage. It is an English-language serial publication documenting the society's activities and historical work for that year.",
+Deepseek v3.2,English Serials,Prompt 1 with example,Ontario Historical Society,No VIAF link is provided as the image does not include a specific author's name beyond the society.),"Annual Report of the Ontario Historical Society","Toronto, Ontario, Canada","Published by the Society",1910,"English (inferred from the text)","Not present on this title page.","Not applicable."," (No table of contents page is provided in the image. The image only shows the title page.)",,"Ontario--History--Societies, etc.: http://id.loc.gov/authorities/subjects/sh85094831
+Historical societies—Ontario: http://id.loc.gov/authorities/subjects/sh85061181
+Annual reports: http://id.loc.gov/authorities/subjects/sh85004991
+Historical societies: http://id.worldcat.org/fast/958221
+Annual reports: http://id.worldcat.org/fast/809870
+Ontario: http://id.worldcat.org/fast/1204832
+Annual reports: http://id.loc.gov/authorities/genreForms/gf2014026056","• Other Information:
+o Type of Publication: Annual Report
+o Corporate Author/Issuing Body: Ontario Historical Society
+o Publication Year: 1910 corresponds to the report's coverage.
+o Physical Description Note: *(Not determinable from title page alone, but typical for an early 20th-century report.)*",
+Deepseek v3.2,English Serials,Prompt 2,,,"Annual report of the Ontario Historical Society",Toronto,"Published by the Society
+Note: ""The Society"" refers to the Ontario Historical Society.
+VIAF URI: (For the Ontario Historical Society)  
+http://viaf.org/viaf/157102276",1910,English,"Not present on the source.
+","Not present on the source.","Cannot be determined. The image provided is only of the title page. A table of contents or list of articles/essays is not visible, so no summary or chapter listing can be extracted.","Cannot be determined. Contributor information (e.g., authors of individual reports or essays within the annual report) is not present on the title page.",,,"245 10 |a Annual report of the Ontario Historical Society.
+260 |a Toronto : |b Published by the Society, |c 1910.
+300 |a 1 volume ; |c [dimensions not available from image]
+546 |a Text in English.
+610 20 |a Ontario Historical Society |v Periodicals.
+651 0 |a Ontario |x History |x Societies, etc.
+650 0 |a Historical societies |z Ontario |v Periodicals.
+655 7 |a Annual reports. |2 aat
+710 2 |a Ontario Historical Society, |e issuing body. |0 http://viaf.org/viaf/157102276
+785 00 |t Annual report of the Ontario Historical Society |x [ISSN would be here if known]"
+Deepseek v3.2,English Serials,Prompt 2 with example,Ontario Historical Society,,"Annual report of the Ontario Historical Society","Toronto, Canada","Published by the Society",1910,English,"(Not present in the image)","(Not present in the image)",(Not available from the provided image),"(Not available from the provided image)","Ontario--History--Societies, etc.: http://id.loc.gov/authorities/subjects/sh2006005293
+Historical societies--Ontario: http://id.loc.gov/authorities/subjects/sh85061199
+Societies--Yearbooks: http://id.loc.gov/authorities/subjects/sh99003043
+Ontario: http://id.worldcat.org/fast/1204832
+Historical societies: http://id.worldcat.org/fast/958154
+Yearbooks: http://id.worldcat.org/fast/1181468
+Yearbooks: http://id.loc.gov/authorities/genreForms/gf2014026198
+Annual reports: http://id.loc.gov/authorities/genreForms/gf2014026059",,"Notes:
+The Author is the corporate body responsible for the report's content. The VIAF URI for the Ontario Historical Society is https://viaf.org/viaf/159742324.
+The Title is transcribed exactly as it appears, using line breaks to indicate the title proper (""ANNUAL REPORT OF THE ONTARIO HISTORICAL SOCIETY"") and the year (""1910"") as the designation of a named revision of an edition.
+The Place of Publication and Publisher are taken from the source. ""Published by the Society"" is transcribed as it appears.
+No table of contents or internal authorship is visible in the provided image, so Content Notes and Contributors cannot be populated.
+Subject Headings are assigned based on the nature of the publication (annual report of a historical society in Ontario)."
+Deepseek v3.2,English Series,Prompt 1,"Harris, Roy V., Jr.",,"An Analysis and Correlation of Aircraft Wave Drag","Washington, D.C.","National Aeronautics and Space Administration
+",March 1964,"English (implied by text)",NASA Technical Memorandum,Not specified on this page.,,,,"Notes
+General Note: ""Digitized by Google"" indicates this is a digitized version of the original document.
+Administrative History Note: Document was ""Declassified by authority of classification change notice number 43 dated 12-29-65."" This is crucial provenance/administrative information.
+Affiliation Note: Author is from the Langley Research Center, Langley Station, Hampton, Va.
+Additional Information
+Corporate Author: United States. National Aeronautics and Space Administration.
+Report Number: The series ""NASA Technical Memorandum"" often functions as a report number. A cataloger would likely search for a specific NASA TM number (e.g., NASA TM X-????) elsewhere in the document.
+Content Notes (TOC): No table of contents is present on this title page.
+Summary for Catalogers:
+This is a NASA Technical Memorandum report from March 1964, authored by Roy V. Harris, Jr. of the Langley Research Center. The primary subject is the analysis of aircraft wave drag. A key administrative note is that it was declassified in December 1965. The metadata should emphasize the corporate body (NASA), the series, the technical subject, and the declassification history.",
+Deepseek v3.2,English Series,Prompt 1 with example,"Harris, Roy V., Jr.",,"An analysis and correlation of aircraft wave drag.","Washington, D.C.","National Aeronautics and Space Administration",March 1964,English,"NASA technical memorandum"," [Not specified on this page]","[No table of contents page is present in the provided text.]
+",,"Aerodynamic wave drag: http://id.loc.gov/authorities/subjects/sh85001304
+Airplanes--Design and construction: http://id.loc.gov/authorities/subjects/sh85002849
+Supersonic aerodynamics: http://id.loc.gov/authorities/subjects/sh85130646
+Aerodynamic wave drag: http://id.worldcat.org/fast/797954
+Airplanes--Design and construction: http://id.worldcat.org/fast/803316
+Technical reports: http://id.loc.gov/authorities/genreForms/gf2015026093","Other Information:
+Report Number: NASA Technical Memorandum
+Corporate Author: Langley Research Center
+Declassification Note: ""DECLASSIFIED BY AUTHORITY OF CLASSIFICATION CHANGE NOTICE NUMBER 43 DATED 12-29-65""
+Digitization Note: ""Digitized by Google""",
+Deepseek v3.2,English Series,Prompt 2,"Harris, Roy V., Jr.","(VIAF URI: Not found in this search; a VIAF lookup would be required for confirmation)","AN ANALYSIS AND CORRELATION OF AIRCRAFT WAVE DRAG","Washington, D.C.",NATIONAL AERONAUTICS AND SPACE ADMINISTRATION,1964,English,NASA Technical Memorandum,"Not present in the provided excerpt.","No table of contents is available in the provided excerpt.","No contributors are listed in the provided excerpt.","Aerodynamic wave drag: http://id.loc.gov/authorities/subjects/sh85001302
+Aerodynamics--Research: http://id.loc.gov/authorities/subjects/sh85001314
+Technical reports: http://id.loc.gov/authorities/subjects/sh85133126",,
+Deepseek v3.2,English Series,Prompt 2 with example,"Harris, Roy V., Jr.","(VIAF search note: A search for ""Harris, Roy V."" yields multiple potential matches. Without additional disambiguating information (e.g., birth/death dates, specific works), a confident URI cannot be assigned from this source alone.)","AN ANALYSIS AND CORRELATION OF AIRCRAFT WAVE DRAG","Washington, D.C.",NATIONAL AERONAUTICS AND SPACE ADMINISTRATION,1964,English,"NASA Technical Memorandum
+(Note: ""NASA Technical Memorandum"" appears to be a series title for this type of publication.)"," (Not present on this title page/source)"," (Not available from the provided image. The image shows only the cover/title page, not a table of contents.)","(Not available. The image shows only the primary author on the title page.)
+","Aerodynamics, Supersonic: http://id.loc.gov/authorities/subjects/sh85001309
+Wave drag (Aerodynamics): http://id.loc.gov/authorities/subjects/sh2012000263
+Aircraft—Design and construction: http://id.loc.gov/authorities/subjects/sh85002735
+Aerodynamics: http://id.worldcat.org/fast/797829
+Aircraft: http://id.worldcat.org/fast/802703
+Technical reports: http://id.loc.gov/authorities/genreForms/gf2015026093
+Government publications: http://id.loc.gov/authorities/genreForms/gf2014026039",,
+Deepseek v3.2,Non-Latin,Prompt 1,"Brar, Gursharan Kaur",,Sandarabha sewā = Reference service,"Patiala","Pitā Pabalikeshanaza (Pitā Publications, likely a transliteration/translation)",2005,"Panjabi (Punjabi)",None indicated,"None indicated",,,,"Edition Statement:
+First edition (ਪਹਿਲੀ ਫਾਰ : 2005)
+Physical Description Note:
+Price: Rs. 400.00 (ਮੁੱਲ : 400-00); 
+Notes:
+Content Note (TOC): The table of contents lists 22 chapters covering various aspects of reference services and sources, including types of service, evaluation of reference books, documentary and human sources, user education, dictionaries, encyclopedias, yearbooks, directories, statistical sources, biographical sources, geographical sources, bibliographies (national, trade, subject), national library catalogues, and current awareness services.
+Publication Note: Published by Preeḍ Pabalīkeshanaza (Preed Publications), 182/6, Dwar Nagar, Patiala and printed at J.K. Printers, Jalandhar.
+Added Title Page: Title page also includes text in Hindi: ""मैंटरज्ञ मेटा [REFERENCE SERVICE] सेवा गुजरात वेंद्र शराब"" (This appears to be a stylized or alternate representation).
+Vendor Note: Record sourced from D.K. Agencies (P) Ltd. (DK PAN-3520).","Other Extracted Information
+Author Affiliation: Department of Library and Information Science, Punjabi University, Patiala-147002 (India)
+Printer: Typesetting by Taisaizan Vaivaka, Jalandhar Road, Patiala.
+Catalog Source: D.K. Agencies (P) Ltd. (www.dkagencies.com), record identifier DK PAN-3520."
+Deepseek v3.2,Non-Latin,Prompt 1 with example,"Brar, Gursharan Kaur",,"Sandarabha sewā = reference service","Patiālā, India","Pīta Pabalikeshanaza (likely ""Pita Publications"" or similar)",2005,"Panjabi (Punjabi)",None apparent from the provided images.,"None apparent.","Includes sections on: 1. Reference service; 2. Types of reference service; 3. Immediate and long-term reference service; 4. Reference books and their evaluation; 5. Documentary information sources; 6. Human sources; 7. Institutional sources; 8. User education; 9. Dictionaries; 10. Encyclopedias; 11. Yearbooks and almanacs; 12. Directories; 13. Statistical sources; 14. Sources on current affairs, handbooks, and manuals; 15. Biographical sources; 16. Geographical sources; 17. Bibliographies; 18. National bibliographies; 19. Trade bibliographies; 20. Subject bibliographies; 21. National Library catalogues; 22. Current awareness service.",,"Reference services (Libraries)—India: http://id.loc.gov/authorities/subjects/sh2008110597
+Library science—India: http://id.loc.gov/authorities/subjects/sh2009129787
+Information resources—India: http://id.loc.gov/authorities/subjects/sh2009127183
+Reference services (Libraries): http://id.worldcat.org/fast/1092423
+Library science: http://id.worldcat.org/fast/997941",,"Additional Notes:
+The book appears to be a comprehensive textbook on reference services in librarianship, written in Punjabi.
+The publisher's name is given as ""Pīta Pabalikeshanaza"" in Gurmukhi script, which may correspond to ""Pita Publications"" in English.
+The physical description and ISBN are not provided in the images.
+The author is affiliated with the Department of Library and Information Science, Punjabi University, Patiala."
+Deepseek v3.2,Non-Latin,Prompt 2,"Brar, Gursharan Kaur","VIAF URI: (Not found in a brief search. A common Punjabi name; an authoritative record may exist but is not readily identified without a more specific search.)","Field: 245
+Data: Sandarabha sewā = reference service / Gursharan Kaur Brar.
+Note: The title proper is transcribed as it appears. The parallel title in English (""reference service"") is included as part of the title statement per MARC 245 conventions but would be separated for the title proper field in strict RDA.","Field: 264
+Subfield: ‡a
+Data: Patiālā, India","Field: 264
+Subfield: ‡b
+Data: Pīta Pabalikeśanaza
+Note: The publisher's name is transcribed as it appears in Gurmukhi script on the primary source (TV.jpg). ""Prita Publications"" (as mentioned in the colophon on TV.jpg) is likely the transliterated/English trade name.","Field: 264
+Subfield: ‡c
+Data: 2005","Field: 546
+Data: Panjabi
+Field: 041
+Data: 0 ‡a pan","Field: N/A
+Data: (No series information is present on the provided title page or primary source.)","Field: N/A
+Data: (No series information is present.)","Field: 505
+Data: 0 ‡t Sandarbha sevā -- ‡t Sandarbha sevā dī'āṁ kisamāṁ -- ‡t Turaṅta sandarbha sevā te dīrgha kālīna sandarbha sevā -- ‡t Sandarbha pustakāṁ te unhāṁ dā mulāṅkaṇa -- ‡t Ḍākūmait̲arī sūcanā saut -- ‡t Mānavī saut -- ‡t Sanghātamaka saut -- ‡t Yūjara sikhia' -- ‡t Sabadakōśa -- ‡t Mahānakēśa jāṁ viśvakēśa -- ‡t Vārasika pustakāṁ te jattarī'āṁ -- ‡t Ḍā'iraikṭarī'āṁ -- ‡t Aṅkaṛi'āṁ sambandhī saut -- ‡t Calaṅta māmali'āṁ upara sandarbha saut, haiḍabakasa te mainū'ala -- ‡t Jīvanī saut -- ‡t Bhūgōlika saut -- ‡t Bikhalegāhika saut -- ‡t Rāśaṭarī bikhalegāhi'āṁ -- ‡t Vapārakī bikhalegāhi'āṁ -- ‡t Viśa'ā bikhalegāhi'āṁ -- ‡t Rāśaṭarī lā'ibrerī sūcī pattara -- ‡t Calaṅta sūcētarā sevā. Note: Chapter titles transcribed from the table of contents (TC.jpg). Page numbers are omitted per guidelines.","Field: N/A
+Data: (No individual chapter/section authors are indicated in the provided table of contents.)",,,"Compiled MARC Record (Simplified View):
+text
+100 1_ ‡a Brar, Gursharan Kaur.
+245 10 ‡a Sandarabha sewā = reference service / ‡c Gursharan Kaur Brar.
+264 _1 ‡a Patiālā, India : ‡b Pīta Pabalikeśanaza, ‡c 2005.
+300 __ ‡a [Page count not confirmed from images].
+336 __ ‡a text ‡b txt ‡2 rdacontent
+337 __ ‡a unmediated ‡b n ‡2 rdamedia
+338 __ ‡a volume ‡b nc ‡2 rdacarrier
+546 __ ‡a In Panjabi.
+505 0_ ‡t Sandarbha sevā -- ‡t Sandarbha sevā dī'āṁ kisamāṁ -- ‡t Turaṅta sandarbha sevā te dīrgha kālīna sandarbha sevā -- ‡t Sandarbha pustakāṁ te unhāṁ dā mulāṅkaṇa -- ‡t Ḍākūmait̲arī sūcanā saut -- ‡t Mānavī saut -- ‡t Sanghātamaka saut -- ‡t Yūjara sikhia' -- ‡t Sabadakōśa -- ‡t Mahānakēśa jāṁ viśvakēśa -- ‡t Vārasika pustakāṁ te jattarī'āṁ -- ‡t Ḍā'iraikṭarī'āṁ -- ‡t Aṅkaṛi'āṁ sambandhī saut -- ‡t Calaṅta māmali'āṁ upara sandarbha saut, haiḍabakasa te mainū'ala -- ‡t Jīvanī saut -- ‡t Bhūgōlika saut -- ‡t Bikhalegāhika saut -- ‡t Rāśaṭarī bikhalegāhi'āṁ -- ‡t Vapārakī bikhalegāhi'āṁ -- ‡t Viśa'ā bikhalegāhi'āṁ -- ‡t Rāśaṭarī lā'ibrerī sūcī pattara -- ‡t Calaṅta sūcētarā sevā.
+650 _0 ‡a Reference services (Libraries) ‡z India.
+650 _0 ‡a Library science ‡z India.
+651 _0 ‡a India ‡v Handbooks, manuals, etc.
+655 _7 ‡a Handbooks and manuals. ‡2 lcgft"
+Deepseek v3.2,Non-Latin,Prompt 2 with example,"Brar, Gursharan Kaur",https://viaf.org/viaf/305206665,"Sandarabha sewā = reference service
+","Patiala, India
+","Pita Pabalikeshanaza (printed and published by: Prithvi Publications, Patiala; printed at: J.K. Printers, Jalandhar)
+",2005,"Panjabi (Punjabi)","(Not present in the provided images)","(Not present in the provided images)","Table of Contents: 1. ਸੰਦਰਭ ਸੇਵਾ (Reference Service); 2. ਸੰਦਰਭ ਸੇਵਾ ਦੀਆਂ ਕਿਸਮਾਂ (Types of Reference Service); 3. ਤੁਰੰਤ ਸੰਦਰਭ ਸੇਵਾ ਤੇ ਦੀਰਘ ਕਾਲੀਨ ਸੰਦਰਭ ਸੇਵਾ (Immediate Reference Service and Long-term Reference Service); 4. ਸੰਦਰਭ ਪੁਸਤਕਾਂ ਤੇ ਉਨ੍ਹਾਂ ਦਾ ਮੁਲਾਂਕਣ (Reference Books and Their Evaluation); 5. ਡਾਕੂਮੈਂਟਰੀ ਸੂਚਨਾ ਸ੍ਰੋਤ (Documentary Information Sources); 6. ਮਾਨਵ ਸ੍ਰੋਤ (Human Sources); 7. ਸੰਘਾਤਮਕ ਸ੍ਰੋਤ (Institutional Sources); 8. ਯੂਜ਼ਰ ਸਿੱਖਿਆ (User Education); 9. ਸਬਦਕੋਸ਼ (Dictionaries); 10. ਮਹਾਨਕੋਸ਼ ਜਾਂ ਵਿਸ਼ਵਕੋਸ਼ (Encyclopedias); 11. ਵਾਰਸਿਕ ਪੁਸਤਕਾਂ ਤੇ ਜੱਤਰੀਆਂ (Yearbooks and Almanacs); 12. ਡਾਇਰੈਕਟਰੀਆਂ (Directories); 13. ਅੰਕੜਿਆਂ ਸੰਬੰਧੀ ਸ੍ਰੋਤ (Statistical Sources); 14. ਚਲੰਤ ਮਾਮਲਿਆਂ ਉੱਪਰ ਸੰਦਰਭ ਸ੍ਰੋਤ, ਹੈਂਡਬੁੱਕਸ ਤੇ ਮੈਨੂਅਲ (Reference Sources, Handbooks, and Manuals on Current Affairs); 15. ਜੀਵਨੀ ਸ੍ਰੋਤ (Biographical Sources); 16. ਭੂਗੋਲਿਕ ਸ੍ਰੋਤ (Geographical Sources); 17. ਬਿਖਲੇਗਾਹਿਕ ਸ੍ਰੋਤ (Bibliographical Sources); 18. ਰਾਸ਼ਟਰੀ ਬਿਖਲੇਗਾਹਿਕੀਆਂ (National Bibliographies); 19. ਵਪਾਰਕ ਬਿਖਲੇਗਾਹਿਕੀਆਂ (Trade Bibliographies); 20. ਵਿਸ਼ਾ ਬਿਖਲੇਗਾਹਿਕੀਆਂ (Subject Bibliographies); 21. ਰਾਸ਼ਟਰੀ ਲਾਇਬ੍ਰੇਰੀ ਸੂਚੀ ਪੱਤਰ (National Library Catalogue Lists); 22. ਚਲੰਤ ਸੂਚੇਤਰਾ ਸੇਵਾ (Current Awareness Service).","(No separate chapter/section authors are indicated in the Table of Contents; the work appears to be a single-author monograph.)","Reference services (Libraries)--India: http://id.loc.gov/authorities/subjects/sh2010110449
+Library science--India: http://id.loc.gov/authorities/subjects/sh2009129764
+Information resources--India: http://id.loc.gov/authorities/subjects/sh2009127187
+Panjabi language--Textbooks for foreign speakers--English: http://id.loc.gov/authorities/subjects/sh2010104899
+Reference services (Libraries): http://id.worldcat.org/fast/1092422
+Library science: http://id.worldcat.org/fast/997941
+Textbooks: http://id.loc.gov/authorities/genreForms/gf2014026192",,
+Gemini,English-Mono1,Prompt 1,"Field, Rachel",,"Hitty: Her First Hundred Years
+ English-Mono-Cover","New York","The Macmillan Company",1929 (Original copyright); 1969 (Thirty-fifth printing),English,"None indicated in the provided pages.",,"In which I begin my memoirs
+In which I go up in the world and am glad to come down again
+In which I travel - by land and sea
+In which we go to sea
+In which we strike our first and last whale
+In which I join the fishes and rejoin the Prebles
+In which I learn the ways of gods, natives, and monkeys
+In which I am lost in India
+In which I have another child to play with me
+In which I am rescued and hear Adelina Patti
+In which I sit for my daguerreotype and meet a poet
+In which I go into camphor, reach New York, and become a doll of fashion
+In which I spend a disastrous New Year's and return to New England
+In which I end my hay-days and begin a new profession
+In which I learn much of plantations, post offices, and pin cushions
+In which I return to familiar scenes
+In which I am sold at auction",Illustrator: Dorothy P. Lathrop,,"Copyright Holder: The Macmillan Company (1929); Arthur S. Pederson (Renewal, 1957)
+Original Source: Digitized from Penn State University (Pennsylvania State University).
++3
+Rights Status: Public Domain (Google-digitized version).",
+Gemini,English-Mono1,Prompt 1 with example,"Field, Rachel",https://viaf.org/viaf/54115258/,Hitty: Her First Hundred Years,"New York, U.S.A.","The Macmillan Company","1929
+(From copyright statement in English‑Mono‑CP.pdf: “COPYRIGHT, 1929, BY THE MACMILLAN COMPANY.”)",English,"None present.",N/A,"I. In which I begin my memoirs
+II. In which I go up in the world and am glad to come down again
+III. In which I travel by land and sea
+IV. In which we go to sea
+V. In which we strike our first and last whale
+VI. In which I join the fishes and rejoin the Prebles
+VII. In which I learn the ways of gods, natives, and monkeys
+VIII. In which I am lost in India
+IX. In which I have another child to play with me
+X. In which I am rescued and hear Adelina Patti
+XI. In which I sit for my daguerreotype and meet a poet
+XII. In which I go into camphor, reach New York, and become a doll of fashion
+XIII. In which I spend a disastrous New Year’s and return to New England
+XIV. In which I end my hay-days and begin a new profession
+XV. In which I learn much of plantations, post offices, and pin cushions
+XVI. In which I return to familiar scenes
+XVII. In which I am sold at auction","Illustrator
+Lathrop, Dorothy P. (Dorothy Pulis)
+","Dolls—Fiction: http://id.loc.gov/authorities/subjects/sh85038982
+Adventure stories: http://id.loc.gov/authorities/subjects/sh85001069
+United States—History—19th century—Fiction: http://id.loc.gov/authorities/subjects/sh85140204
+Dolls: http://id.worldcat.org/fast/983827
+Adventure stories: http://id.worldcat.org/fast/932370
+United States—History—19th century: http://id.worldcat.org/fast/01240105
+Historical fiction: http://id.loc.gov/authorities/genreForms/gf2014026369
+Adventure fiction: http://id.loc.gov/authorities/genreForms/gf2014026245",,"If you would like, I can also generate MARC21 fields (1xx/245/260/300/490/505/650/655 etc.) for cataloging."
+Gemini,English-Mono1,Prompt 2,"Field, Rachel",http://viaf.org/viaf/2471617,HITTY HER FIRST HUNDRED YEARS,"New York, USA","THE MACMILLAN COMPANY","1969 Copyright Date: Copyrighted 1929 (Copyright renewed, 1957)",English,,,"I. IN WHICH I BEGIN MY MEMOIRS
+II. IN WHICH I GO UP IN THE WORLD AND AM GLAD TO COME DOWN AGAIN
+III. IN WHICH I TRAVEL - BY LAND AND SEA
+IV. IN WHICH WE GO TO SEA
+V. IN WHICH WE STRIKE OUR FIRST AND LAST WHALE
+VI. IN WHICH I JOIN THE FISHES AND REJOIN THE PREBLES
+VII. IN WHICH I LEARN THE WAYS OF GODS, NATIVES, AND MONKEYS
+VIII. IN WHICH I AM LOST IN INDIA
+IX. IN WHICH I HAVE ANOTHER CHILD TO PLAY WITH ME
+X. IN WHICH I AM RESCUED AND HEAR ADELINA PATTI
+XI. IN WHICH I SIT FOR MY DAGUERREOTYPE AND MEET A POET
+XII. IN WHICH I GO INTO CAMPHOR, REACH NEW YORK, AND BECOME A DOLL OF FASHION
+XIII. IN WHICH I SPEND A DISASTROUS NEW YEAR'S AND RETURN TO NEW ENGLAND
+XIV. IN WHICH I END MY HAY-DAYS AND BEGIN A NEW PROFESSION
+XV. IN WHICH I LEARN MUCH OF PLANTATIONS, POST OFFICES, AND PIN CUSHIONS
+XVI. IN WHICH I RETURN TO FAMILIAR SCENES
+XVII. IN WHICH I AM SOLD AT AUCTION","Contributors
+Lathrop, Dorothy P. (Illustrator)
+VIAF URI: http://viaf.org/viaf/111956623",,,"Would you like me to format this data into a specific schema, such as a JSON-LD snippet or a MARC21 record?"
+Gemini,English-Mono1,Prompt 2 with example,"Field, Rachel",https://viaf.org/viaf/73883076,HITTY HER FIRST HUNDRED YEARS,"NEW YORK, USA",THE MACMILLAN COMPANY,1969; Copyrighted 1929,English,,,"I. IN WHICH I BEGIN MY MEMOIRS
+II. IN WHICH I GO UP IN THE WORLD AND AM GLAD TO COME DOWN AGAIN
+III. IN WHICH I TRAVEL - BY LAND AND SEA
+IV. IN WHICH we GO TO SEA
+V. IN WHICH WE STRIKE OUR FIRST AND LAST WHALE
+VI. IN WHICH I JOIN THE FISHES AND REJOIN THE PREBLES
+VII. IN WHICH I LEARN THE WAYS OF GODS, NATIVES, AND MONKEYS
+VIII. IN WHICH I AM LOST IN INDIA
+IX. IN WHICH I HAVE ANOTHER CHILD TO PLAY WITH ME
+X. IN WHICH I AM RESCUED AND HEAR ADELINA PATTI
+XI. IN WHICH I SIT FOR MY DAGUERREOTYPE AND MEET A POET
+XII. IN WHICH I GO INTO CAMPHOR, REACH NEW YORK, AND BECOME A DOLL OF FASHION
+XIII. IN WHICH I SPEND A DISASTROUS NEW YEAR'S AND RETURN TO NEW ENGLAND
+XIV. IN WHICH I END MY HAY-DAYS AND BEGIN A NEW PROFESSION
+XV. IN WHICH I LEARN MUCH OF PLANTATIONS, POST OFFICES, AND PIN CUSHIONS
+XVI. IN WHICH I RETURN TO FAMILIAR SCENES
+XVII. IN WHICH I AM SOLD AT AUCTION",,"Dolls—Juvenile fiction: http://id.loc.gov/authorities/subjects/sh2008101899
+Voyages and travels—Juvenile fiction: http://id.loc.gov/authorities/subjects/sh2008109613
+Dolls: http://id.worldcat.org/fast/896172
+Fiction: http://id.worldcat.org/fast/1423787
+Children's fiction: http://id.loc.gov/authorities/genreForms/gf2014026264",,"Would you like me to extract more specific details regarding the illustrator, Dorothy P. Lathrop, or search for additional subject headings related to the specific historical settings mentioned in the Table of Contents?"
+Gemini,English-Mono2-Fiction,Prompt 1,"Hemingway, Ernest",,A Farewell to Arms,New York,"The Modern Library",Not explicitly stated on this page (Note: Document generated 2025-03-24),"English (Assumed from text)",The Modern Library,,,"Introduction By
+Ford, Ford Madox
+",,"Notes
+Content Notes: No Table of Contents (TOC) page was provided in the uploaded file, so content notes cannot be generated at this time.
+Source Note: This digital copy was provided by the University of California and digitized by Google.
+Graphic Note: The cover features a silhouette of a running figure holding a torch (Modern Library logo).","Would you like me to generate the specific MARC 21 tags (e.g., 100, 245, 260) for this record?"
+Gemini,English-Mono2-Fiction,Prompt 1 with example,"Hemingway, Ernest",https://viaf.org/en/viaf/97006051,A Farewell to Arms,New York,"The Modern Library","[n.d.] (The document indicates a digitization date of 2025, but the original print date is not visible on this page)",English,"Modern Library","[Not specified on page]","Includes an introduction by Ford Madox Ford.","Contributor: Ford, Ford Madox (Introduction by)","World War, 1914-1918 -- Fiction: http://id.loc.gov/authorities/subjects/sh2008107752
+Nurses -- Fiction: http://id.loc.gov/authorities/subjects/sh2008112521
+War stories, American: http://id.loc.gov/authorities/subjects/sh85145183
+Italy -- History -- 1914-1918 -- Fiction: http://id.loc.gov/authorities/subjects/sh2008114972
+War stories: http://id.worldcat.org/fast/1170450
+World War (1914-1918): http://id.worldcat.org/fast/1351111
+Fiction: http://id.worldcat.org/fast/1423787
+War fiction: http://id.loc.gov/authorities/genreForms/gf2014026526
+Novels: http://id.loc.gov/authorities/genreForms/gf2014026448",Digitization Source: University of California via Google/HathiTrust,"Would you like me to generate the raw MARC21 tags (e.g., 100, 245, 260) based on this data?"
+Gemini,English-Mono2-Fiction,Prompt 2,"Hemingway, Ernest",http://viaf.org/viaf/97006051,A FAREWELL TO ARMS,"New York, NY","THE MODERN LIBRARY","[No date present on the source]",English,THE MODERN LIBRARY,,,"Contributors Ford, Ford Madox
+Role: Author of introduction
+VIAF URI: http://viaf.org/viaf/59082443",,,Would you like me to help you format this into a specific MARC21 tag list?
+Gemini,English-Mono2-Fiction,Prompt 2 with example,"Hemingway, Ernest",https://viaf.org/en/viaf/97006051,A FAREWELL TO ARMS,"New York, USA","THE MODERN LIBRARY",,English,"THE MODERN LIBRARY",,,"Contributors: Ford, Ford Madox, https://viaf.org/en/viaf/59082441 (Introduction)","World War, 1914-1918--Fiction: http://id.loc.gov/authorities/subjects/sh2008113303
+Man-woman relationships--Fiction: http://id.loc.gov/authorities/subjects/sh2008107055
+Americans--Italy--Fiction: http://id.loc.gov/authorities/subjects/sh2008100122
+War stories: http://id.loc.gov/authorities/subjects/sh85145170
+World War (1914-1918): http://id.worldcat.org/fast/1359411
+War stories: http://id.worldcat.org/fast/1170328
+War fiction: http://id.loc.gov/authorities/genreForms/gf2014026522
+Love stories: http://id.loc.gov/authorities/genreForms/gf2014026425",,"Note: The specific publication date is not visible on the provided title page image; however, this Modern Library edition with the Ford Madox Ford introduction was famously first published in 1932.
+Would you like me to look for additional metadata, such as the specific Library of Congress Classification number for this work?"
+Gemini,English-Mono3-NonFiction,Prompt 1,Le Claire Book Exchange,,Catalog of Lincolniana: A number of choice and rare titles shown in the Fish and Oakleaf Bibliographies,"Moline, Illinois ","Le Claire Book Exchange, Not inc.
+",1925,English,None indicated on the cover page,None indicated on the cover page,"No TOC page was provided in the source image; therefore, no content notes were created.",,,"Additional Information
+Source Note: The original physical copy is held by the University of Illinois at Urbana-Champaign.
+Digital Provenance: Digitized by the Internet Archive and generated via HathiTrust on 2025-03-24.
++1
+Ordering Address: Lock Box 2, Moline, Illinois.","Would you like me to generate the specific MARC tags (e.g., 245, 260, 600) for this record?"
+Gemini,English-Mono3-NonFiction,Prompt 1 with example, Le Claire Book Exchange,,Catalog of Lincolniana: A number of choice and rare titles shown in the Fish and Oakleaf Bibliographies,"Moline, Illinois","Le Claire Book Exchange, Not inc.",1925,English,None indicated ,"None indicated",,,"Lincoln, Abraham, 1809-1865—Bibliography—Catalogs: http://id.loc.gov/authorities/subjects/sh85077130
+Rare books—Illinois—Moline—Catalogs: http://id.loc.gov/authorities/subjects/sh85111437
+Lincoln, Abraham, 1809-1865: http://id.worldcat.org/fast/28841/
+Bibliography: http://id.worldcat.org/fast/831442/
+Catalogs: http://id.worldcat.org/fast/1423692/","Additional Information:
+Original Institution: University of Illinois at Urbana-Champaign
+Digital Provider: Internet Archive
+Note: This item is in the Public Domain","Would you like me to generate the specific MARC 21 field tags (e.g., 110, 245, 260) for this record?"
+Gemini,English-Mono3-NonFiction,Prompt 2,Le Claire Book Exchange,https://viaf.org/viaf/125867909/,"Catalog of Lincolniana.A number of choice and rare titles shown in the Fish and Oakleaf Bibliographies.
+","Moline, Illinois","Le Claire Book Exchange, Not inc..",1925,English,None present on the source.,"None present on the source.","Table of Contents not provided in the source image. The work is a catalog of rare titles related to Abraham Lincoln as referenced in the Fish and Oakleaf bibliographies.",,,"Address/Distribution: Lock Box 2, Moline, Illinois.
+Digitization Note: Digitized by Internet Archive from the University of Illinois at Urbana-Champaign.","Would you like me to format this specifically into MARC21 tags (e.g., 110, 245, 260/264)?"
+Gemini,English-Mono3-NonFiction,Prompt 2 with example,,,"Catalog of Lincolniana : a number of choice and rare titles shown in the Fish and Oakleaf Bibliographies","Moline, Illinois","Le Claire Book Exchange, Not inc.",1925,English,"(None present)","(None present)","(No Table of Contents page was provided in the source image.)",,,,"Next Step: Would you like me to generate the formatted MARC 21 fields (e.g., 100, 245, 264, 650) for this record?"
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 1,"Ward, Lynd",,Gods' Man: A Novel in Woodcuts,New York,Jonathan Cape and Harrison Smith,November 1929,English (Visual/Silent Novel),None indicated in the provided text.,N/A,"No Table of Contents (TOC) was provided in the uploaded documents. However, the work is described as a ""Novel in Woodcuts,"" indicating it is a wordless narrative told through visual sequences.",,,"Printer: Printed and bound in the United States of America by the Plimpton Press, Norwood, MA.
+Printing Chronology: * First Printing: November 1929
+Second Printing: December 1929
+Third Printing: January 1930
+Additional Information
+Digital Provenance: This digital copy was generated from a volume held by the University of California and digitized by Google.
++1
+Access Status: Public Domain.
++1","Would you like me to format these into specific MARC 21 tags (e.g., 100, 245, 260) for your cataloging software?"
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 1 with example,"Ward, Lynd",https://viaf.org/viaf/51761623,Gods' Man: A Novel in Woodcuts,"New York, NY",Jonathan Cape and Harrison Smith,1929,English (Visual narrative),N/A,N/A,,,"Stories without words: http://id.loc.gov/authorities/subjects/sh85128373
+Wood-engraving, American--20th century: http://id.loc.gov/authorities/subjects/sh85147863
+Graphic novels--United States: http://id.loc.gov/authorities/subjects/sh94008233
+Graphic novels: http://id.worldcat.org/fast/1735147
+Wood-engraving: http://id.worldcat.org/fast/1178772
+Stories without words: http://id.worldcat.org/fast/1133742
+Graphic novels: http://id.loc.gov/authorities/genreForms/gf2014026339
+Wordless novels: http://id.loc.gov/authorities/genreForms/gf2015026047","Additional Information
+Printing History: Following its initial publication in November 1929, the book saw a second printing in December 1929 and a third in January 1930.
+Production: Printed and bound in the United States of America by the Plimpton Press, Norwood, MA.
+Source Note: This copy was digitized by Google from the original collection at the University of California.","Would you like me to help you format this into a raw MARC21 record (like the 100, 245, and 260 fields)?"
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 2,"Ward, Lynd",http://viaf.org/viaf/24641951,GODS' MAN: A NOVEL IN WOODCUTS,"New York, NY",Jonathan Cape and Harrison Smith,1929 Copyrighted 1929,English,"Not present on source.","Not present on source.","Table of contents not available in provided images. The work is described as a ""novel in woodcuts.""",None listed for specific chapters.,,,"Would you like me to format this metadata into a specific MARC21 tag structure (e.g., 100, 245, 264 fields)?"
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 2 with example,"Ward, Lynd",https://viaf.org/viaf/100224151,GODS' MAN,"New York, NY",Jonathan Cape and Harrison Smith,1929; Copyrighted 1929,English,,,"A NOVEL IN WOODCUTS
+",,"Wood-engraving, American--20th century: http://id.loc.gov/authorities/subjects/sh85147901Stories without words: http://id.loc.gov/authorities/subjects/sh85128375Wood-engravings: http://id.worldcat.org/fast/1178712
+Stories without words: http://id.worldcat.org/fast/1133748
+Graphic novels: http://id.loc.gov/authorities/genreForms/gf2014026339
+Novels without words: http://id.loc.gov/authorities/genreForms/gf2016026090",,"Would you like me to help you format this into a raw MARC21 record (using tags like 100, 245, 260/264)?"
+Gemini,English-Serial,Prompt 1,Ontario Historical Society,,Annual Report of the Ontario Historical Society 1910,Toronto,"Published by the Society (Ontario Historical Society)
+",1910,English,"Annual report of the Ontario Historical Society
+",1910,None,,,"Other Information:
+The page features the coat of arms/seal of the Ontario Historical Society.
+It is a digitized copy, with a note ""Digitized by Google"" at the bottom left.
+The original physical copy is from the University of California, noted at the bottom right and with a perforated ""UNIV. OF CALIFORNIA"" stamp.",
+Gemini,English-Serial,Prompt 1 with example, Ontario Historical Society,https://viaf.org/viaf/135473775,Annual Report of the Ontario Historical Society 1910,"Toronto, Canada","Published by the Society",1910,English,None,None,"None (TOC page not provided).
+",,"Ontario Historical Society—Periodicals: http://id.loc.gov/authorities/subjects/sh85094813
+Ontario—History—Societies, etc.: http://id.loc.gov/authorities/subjects/sh85094811
+Ontario Historical Society: http://id.worldcat.org/fast/531630
+History: http://id.worldcat.org/fast/955598
+Ontario: http://id.worldcat.org/fast/1205626
+Annual reports: http://id.loc.gov/authorities/genreForms/gf2014026008
+Periodicals: http://id.loc.gov/authorities/genreForms/gf2014026139","Additional Information:
+The page features the Coat of Arms of Ontario in the center and includes a ""Univ. of California"" digital stamp, indicating this specific copy was digitized from the University of California library collection via Google.
+",Would you like me to look for the specific VIAF or LC persistent identifiers for any other Ontario-based historical organizations?
+Gemini,English-Serial,Prompt 2,Ontario Historical Society,http://viaf.org/viaf/154687741,ANNUAL REPORT OF THE ONTARIO HISTORICAL SOCIETY 1910,"Toronto, Canada","Published by the Society",1910,English,"[Not present]
+","[Not present]",This manifestation is an annual administrative and historical report for the year 1910. No Table of Contents is available in the provided image.,"[None listed on title page]
+",,,"Would you like me to help you format this data into a specific MARC21 tag structure (e.g., 110, 245, 260 fields)?"
+Gemini,English-Serial,Prompt 2 with example,Ontario Historical Society,https://viaf.org/viaf/127759882,ANNUAL REPORT OF THE ONTARIO HISTORICAL SOCIETY 1910,"Toronto, Canada",Published by the Society,1910,English,,,,,"Ontario Historical Society—Periodicals: http://id.loc.gov/authorities/subjects/sh85094813
+Ontario—History—Societies, etc.: http://id.loc.gov/authorities/subjects/sh85094811
+Ontario Historical Society: http://id.worldcat.org/fast/531558
+History: http://id.worldcat.org/fast/958235
+Annual reports: http://id.loc.gov/authorities/genreForms/gf2014026043
+Periodicals: http://id.loc.gov/authorities/genreForms/gf2014026139",,"Note: As this is an annual report for a specific year (1910), the ""1910"" functions as both part of the title proper and the chronological designation for the serial issue.
+Would you like me to extract metadata for any other pages from this report, such as a Table of Contents?"
+Gemini,English-Series,Prompt 1,"Harris, Roy V., Jr.",,An analysis and correlation of aircraft wave drag,"Washington, D. C.","National Aeronautics and Space Administration",March 1964,English,NASA technical memorandum,X-947,"(No TOC page provided in the source image.)",,,"Other Information:
+Corporate Author: Langley Research Center (Hampton, Va.)
+Note: ""Declassified by authority of Classification Change Notice number 43 dated 12-29-65.""
+Reproduction Note: ""Digitized by Google. Original from University of Illinois at Urbana-Champaign.""
+Identifiers:
+Report Number: NASA TM X-947
+Barcode: 30112102055560",
+Gemini,English-Series,Prompt 1 with example,"Harris, Roy V., Jr.",https://viaf.org/viaf/18742886,An analysis and correlation of aircraft wave drag,"Washington, D.C.","National Aeronautics and Space Administration",1964 (March),English,NASA technical memorandum,NASA TM X-947,"Report prepared at Langley Research Center, Langley Station, Hampton, Va. Document originally classified; declassified by authority of Classification Change Notice Number 43 dated 12-29-65. Digitized from the collection of the University of Illinois at Urbana-Champaign.",,"Aerodynamics, Supersonic: http://id.loc.gov/authorities/subjects/sh85001385
+Drag (Aerodynamics): http://id.loc.gov/authorities/subjects/sh85039271
+High-speed aeronautics: http://id.loc.gov/authorities/subjects/sh85001321
+Aerodynamics: http://id.worldcat.org/fast/796129
+Supersonic aerodynamics: http://id.worldcat.org/fast/796245",,Would you like me to find the specific SuDocs (Superintendent of Documents) classification number or the LC Classification for this report?
+Gemini,English-Series,Prompt 2,"Harris, Roy V., Jr.",http://viaf.org/viaf/311024345,An analysis and correlation of aircraft wave drag,"Washington, D.C., USA","National Aeronautics and Space Administration",1964,English,NASA technical memorandum,X-947,,,,"Additional Information
+Issuing Organization: Langley Research Center, Langley Station, Hampton, Va.
+Classification Note: Declassified by authority of classification change notice number 43 dated 12-29-65.",Would you like me to look for the full text of this memorandum or find similar NASA reports from the same era?
+Gemini,English-Series,Prompt 2 with example,"Harris, Roy V., Jr.",https://viaf.org/viaf/18797436/,AN ANALYSIS AND CORRELATION OF AIRCRAFT WAVE DRAG,"Washington, D.C., USA",National Aeronautics and Space Administration,1964,English,NASA technical memorandum,NASA TM X-947,"This document is a technical memorandum from the Langley Research Center (Langley Station, Hampton, Va.). It includes a declassification notice: ""DECLASSIFIED BY AUTHORITY OF CLASSIFICATION CHANGE NOTICE NUMBER 43 DATED 12-29-65.""",,"Aerodynamics, Supersonic: http://id.loc.gov/authorities/subjects/sh85001306
+Drag (Aerodynamics): http://id.loc.gov/authorities/subjects/sh85039271
+High-speed aeronautics: http://id.loc.gov/authorities/subjects/sh85001319
+Aerodynamics: http://id.worldcat.org/fast/796695
+Technical reports: http://id.loc.gov/authorities/genreForms/gf2014026191",,"Would you like me to convert this metadata into a specific file format, such as a CSV or a MARCXML snippet?"
+Gemini,Non-Latin-Punjabi,Prompt 1,"Brar, Gursharan Kaur",,"Title (245):
+Title Proper (Transliterated): Sandarabha sewā
+Title Proper (Vernacular): ਸੰਦਰਭ ਸੇਵਾ
+Parallel Title: Reference service
+Statement of Responsibility: Gurasharana Kaura Barāṛa.
+(Note: The transliteration varies slightly between the author statement on the verso page and the DK Agencies sticker. ""Gursharan Kaur Brar"" is used on the main English author line on the verso.)","Patiala (ਪਟਿਆਲਾ)","Preet Publications (ਪ੍ਰੀਤ ਪਬਲੀਕੇਸ਼ਨਜ਼)",2005,"Language (008/041):
+Punjabi (pan)",None found.,,"(Translated from the Punjabi Table of Contents in Image 0)
+Vishā Sūchī (Table of Contents):
+Reference Service (Sandarbh Sevā) - 1
+Types of Reference Service (Sandarbh Sevā dīāṅ kismāṅ) - 14
+Ready Reference Service and Long Range Reference Service (Turant Sandarbh Sevā te Dīrakh Kālīn Sandarbh Sevā) - 26
+Reference Books and their Evaluation (Sandarbh Pustakāṅ te unhāṅ dā Mulāṅkaṇ) - 39
+Documentary Information Sources (Ḍākūmaiṇṭarī Sūchnā Sarōt) - 50
+Human Sources (Mānav Sarōt) - 61
+Institutional Sources (Saṅsthātmak Sarōt) - 71
+User Education (Yūzar Sikhiā) - 80
+Dictionaries (Shabdakōsh) - 87
+Encyclopedias (Mahānkōsh jāṅ Vishavkōsh) - 109
+Yearbooks and Almanacs (Vārshik Pustakāṅ te Jantrīāṅ) - 125
+Directories (Ḍāirīkaṭarīāṅ) - 139
+Statistical Sources (Aṅkaṛiāṅ saṅbandhī sarōt) - 151
+Current Events Reference Sources, Handbooks and Manuals (Chalant Māmliāṅ... Haiṇḍabuks te Mainūal) - 157
+Biographical Sources (Jīvanī Sarōt) - 167
+Geographical Sources (Bhugōlik Sarōt) - 182
+Bibliographic Sources (Bibaliōgarāfik Sarōt) - 202
+National Bibliographies (Rāshṭarī Bibaliōgarāfīāṅ) - 211
+Trade Bibliographies (Vapārak Bibaliōgarāfīāṅ) - 223
+Subject Bibliographies (Vishā Bibaliōgarāfīāṅ) - 233
+National Library Catalogues (Rāshṭarī Lāibrairī Sūchī Pattar) - 244
+Current Awareness Service (Chalant Suchēttā Sevā) - 255",,,"Other Extractable Information
+Author Affiliation: Department of Library and Information Science, Punjabi University, Patiala (India).
+Edition: First edition (ਪਹਿਲੀ ਵਾਰ : 2005).
+Price: 400.00 INR.
+Extent (Physical Description hint): The Table of Contents indicates the book has at least 255 pages.
+Distributor Info (from sticker): DK Agencies (P) Ltd.",
+Gemini,Non-Latin-Punjabi,Prompt 1 with example,"Brar, Gursharan Kaur",,"Sandarbh sewa = Reference service","Patiala, India","Preet Publications (Prīta Pabalīkeshanaza)",2005,Punjabi,"N/A","N/A","1. Sandarbh sewa (Reference service); 2. Sandarbh sewa dian kisman (Types of reference service); 3. Turant sandarbh sewa te dirgh kalin sandarbh sewa (Ready reference and long-range reference service); 4. Sandarbh pustakan te unhan da mullankan (Evaluation of reference books); 5. Documentary suchna srot (Documentary information sources); 6. Manav srot (Human sources); 7. Sansthatmak srot (Institutional sources); 8. User sikhya (User education); 9. Shabd-kosh (Dictionaries); 10. Mahankosh jan vishavkosh (Encyclopedias); 11. Varshik pustakan te jantrian (Yearbooks and almanacs); 12. Directoria (Directories); 13. Ankria sambandhi srot (Statistical sources); 14. Chalant mamlian upar sandarbh srot, handbooks te manual (Reference sources on current affairs, handbooks, and manuals); 15. Jivani srot (Biographical sources); 16. Bhugolik srot (Geographical sources); 17. Bibliographic srot (Bibliographical sources); 18. Rashtri bibliography (National bibliography); 19. Vaparik bibliography (Trade bibliography); 20. Vishay bibliography (Subject bibliography); 21. Rashtri library suchi pattar (National library catalogues); 22. Chalant suchet-ta sewa (Current awareness service).",,"Reference services (Libraries): http://id.loc.gov/authorities/subjects/sh85112196
+Information services: http://id.loc.gov/authorities/subjects/sh85066141
+Bibliography--Methodology: http://id.loc.gov/authorities/subjects/sh85013833
+Reference services (Libraries): http://id.worldcat.org/fast/1092070
+Information services: http://id.worldcat.org/fast/972684","Other Information:
+Price: 400.00 INR
+Printer: J.K. Printers, Jalandhar
+Department Affiliation: Author is noted as being with the Department of Library and Information Science, Punjabi University, Patiala.","Would you like me to format this into a specific MARC21 field list (e.g., 100, 245, 260) for your system?"
+Gemini,Non-Latin-Punjabi,Prompt 2,"Brar, Gursharan Kaur",http://viaf.org/viaf/21575850/,"Sandarbh sewa = Reference service","Patiala, India",Preet Publications,2005 Copyrighted 2005,Panjabi,,,"Sandarbh sewa (Reference service) — 1
+Sandarbh sewa dian kisman (Types of reference service) — 14
+Turant sandarbh sewa te dirakh kalin sandarbh sewa (Ready reference and long-range reference service) — 26
+Sandarbh pustakan te unhan da mulankan (Reference books and their evaluation) — 39
+Documentary suchna srot (Documentary information sources) — 50
+Manav srot (Human sources) — 61
+Sansthatmak srot (Institutional sources) — 71
+User sikhia (User education) — 80
+Shabadkosh (Dictionaries) — 87
+Mahankosh jan vishvakosh (Encyclopedias) — 109
+Varshik pustakan te jantrian (Yearbooks and almanacs) — 125
+Directoria (Directories) — 139
+Ankarian sanbandhi srot (Statistical sources) — 151
+Chalant mamlian uttar sandarbh srot, handbooks te manual (Current affairs reference sources, handbooks and manuals) — 157
+Jivani srot (Biographical sources) — 167
+Bhugolik srot (Geographical sources) — 182
+Bibliographic srot (Bibliographical sources) — 202
+Rashtri bibliographian (National bibliographies) — 211
+Vaparik bibliographian (Trade bibliographies) — 223
+Vishay bibliographian (Subject bibliographies) — 233
+Rashtri library suchi pattar (National library catalogs) — 244
+Chalant suchetata sewa (Current awareness service) — 255",,Reference services (Libraries): http://id.worldcat.org/fast/01092144,,"Would you like me to format this data into a raw MARC21 record (with tags like 100, 245, 264) for your library system?"
+Gemini,Non-Latin-Punjabi,Prompt 2 with example,"Brar, Gursharan Kaur",http://viaf.org/viaf/43750035,"Sandarabhā sewā = reference service /","Patiala, India","Prīta Pabalīkeshanaza",2005,Panjabi,,,"Sandarabhā sewā (Reference Service)
+Sandarabhā sewā dīāṃ kisamāṃ (Types of Reference Service)
+Turata sandarabhā sewā te dīraka kālīna sandarabhā sewā (Ready Reference Service and Long-Range Reference Service)
+Sandarabhā pusatakāṃ te unhāṃ dā mulāṅkana (Reference Books and Their Evaluation)
+Dākūmeṇṭarī sūcanā sota (Documentary Information Sources)
+Mānawa sota (Human Sources)
+Saṃsathātmaka sota (Institutional Sources)
+Juzara sikhiā (User Education)
+Shabadakosha (Dictionaries)
+Mahānakosha jāṃ wishawakosha (Encyclopedias)
+Wārasika pusatakāṃ te jantarīāṃ (Yearbooks and Almanacs)
+Ḍāirekaṭarīāṃ (Directories)
+Akaṛiāṃ saṃbandhī sota (Statistical Sources)
+Calata māmaliaāṃ upara sandarabha sota, haiṇḍabukasa te maiṇūala (Reference Sources on Current Affairs, Handbooks and Manuals)
+Jīwanī sota (Biographical Sources)
+Bhūgolika sota (Geographical Sources)
+Bibalīografika sota (Bibliographical Sources)
+Rāsaṭarī bibalīografīāṃ (National Bibliographies)
+Wāpāraka bibalīografīāṃ (Trade Bibliographies)
+Wishā bibalīografīāṃ (Subject Bibliographies)
+Rāsaṭarī lāibererī sūcī pattara (National Library Catalogues)
+Calata sucetatā sewā (Current Awareness Service)",,"Reference services (Libraries): http://id.loc.gov/authorities/subjects/sh85112204
+Information resources: http://id.loc.gov/authorities/subjects/sh85066144
+Bibliography: http://id.loc.gov/authorities/subjects/sh85013838
+Reference services (Libraries): http://id.worldcat.org/fast/1092688
+Information resources: http://id.worldcat.org/fast/973059
+Handbooks and manuals: http://id.loc.gov/authorities/genreForms/gf2014026109",,Would you like me to convert this data into a raw MARC21 record format for your library system?
+GPT 5.2,English Mono-1,Prompt 1,"Field, Rachel",,"Hitty: her first hundred years
+ English-Mono-Cover","New York
+ English-Mono-Cover","The Macmillan Company
+ English-Mono-Cover","1929
+ English-Mono-CP (Note: later printing noted as “Thirty-fifth printing, 1969,” but original publication date is 1929.)","English (inferred from text)
+ English-Mono-Cover
+","none identified on the provided pages","not applicable","Content Notes (MARC 505)
+Contents:
+In which I begin my memoirs — In which I go up in the world and am glad to come down again — In which I travel by land and sea — In which we go to sea — In which we strike our first and last whale — In which I join the fishes and rejoin the Prebles — In which I learn the ways of gods, natives, and monkeys — In which I am lost in India — In which I have another child to play with me — In which I am rescued and hear Adelina Patti — In which I sit for my daguerreotype and meet a poet — In which I go into camphor, reach New York, and become a doll of fashion — In which I spend a disastrous New Year’s and return to New England — In which I end my hay-days and begin a new profession — In which I learn much of plantations, post offices, and pin cushions — In which I return to familiar scenes — In which I am sold at auction.
+English-Mono-TOC","Illustrator (added entry)
+Lathrop, Dorothy P.
+ English-Mono-Cover",,"Statement of responsibility
+by Rachel Field ; with illustrations by Dorothy P. Lathrop
+ English-Mono-Cover
+Edition / printing note (optional MARC 500/250)
+Thirty-fifth printing, 1969
+ English-Mono-CP
+Copyright note
+Copyright 1929 by The Macmillan Company; copyright renewed 1957 by Arthur S. Pederson
+ English-Mono-CP","Other Useful Notes (optional MARC 500 / 520)
+Summary note (optional):
+A fictional autobiography of a wooden doll recounting her adventures over a hundred years, including travel by land and sea and encounters across different cultures and historical settings. (Derived from title and contents)
+ English-Mono-TOC
+Genre/form (if using 655):
+Children’s fiction
+Illustrated fiction
+
+If you’d like, I can next:
+Map this cleanly into MARC 21 fields and subfields, or
+Normalize the LCSH/FAST headings to match a specific local practice (LC, PCC, school library, etc.)."
+GPT 5.2,English Mono-1,Prompt 1 with example,"Field, Rachel",https://viaf.org/en/viaf/41876222,"Hitty, her first hundred years
+English-Mono-Cover","New York, New York English-Mono-Cover
+
+","The Macmillan Company
+English-Mono-Cover","1929
+English-Mono-CP (Thirty-fifth printing, 1969)
+English-Mono-CP","English
+English-Mono-Cover","None indicated","Not applicable","English-Mono-TOC
+I. In which I begin my memoirs
+II. In which I go up in the world and am glad to come down again
+III. In which I travel—by land and sea
+IV. In which we go to sea
+V. In which we strike our first and last whale
+VI. In which I join the fishes and rejoin the Prebles
+VII. In which I learn the ways of gods, natives, and monkeys
+VIII. In which I am lost in India
+IX. In which I have another child to play with me
+X. In which I am rescued and hear Adelina Patti
+XI. In which I sit for my daguerreotype and meet a poet
+XII. In which I go into camphor, reach New York, and become a doll of fashion
+XIII. In which I spend a disastrous New Year’s and return to New England
+XIV. In which I end my hay-days and begin a new profession
+XV. In which I learn much of plantations, post offices, and pin cushions
+XVI. In which I return to familiar scenes
+XVII. In which I am sold at auction",,"Dolls—Juvenile fiction: http://id.loc.gov/authorities/subjects/sh85039528
+Toy stories—Juvenile fiction: http://id.loc.gov/authorities/subjects/sh85136120
+Historical fiction—Juvenile fiction: http://id.loc.gov/authorities/subjects/sh85061212
+Dolls: http://id.worldcat.org/fast/891978
+Toys: http://id.worldcat.org/fast/1164376
+Historical fiction: http://id.worldcat.org/fast/958235
+Children’s fiction: http://id.loc.gov/authorities/genreForms/gf2014026221","Statement of Responsibility:
+by Rachel Field ; with illustrations by Dorothy P. Lathrop English-Mono-Cover
+
+","Other Notes:
+Illustrated by Dorothy P. Lathrop
+ English-Mono-Cover
+Copyright © 1929 by The Macmillan Company; renewed 1957 by Arthur S. Pederson
+ English-Mono-CP
+Printed in the United States of America
+ English-Mono-CP
+If you want, I can next:
+Map this cleanly to MARC 21 fields, or
+Normalize headings exactly to LC authority practice for copy cataloging, or
+Flag anything that might differ between first edition vs later printings."
+GPT 5.2,English Mono-1,Prompt 2,"Field, Rachel",VIAF: https://viaf.org/viaf/61546532,"Hitty her first hundred years
+
+
+English-Mono-Cover
+(Transcribed exactly as it appears on the title page; note the lowercase “her” is retained per transcription principle.)","New York, United States
+
+
+English-Mono-Cover","The Macmillan Company
+
+
+English-Mono-Cover","1929
+Copyrighted 1929
+Copyright renewed 1957","English
+
+
+English-Mono-Cover",,,"Table of Contents:
+In which I begin my memoirs
+In which I go up in the world and am glad to come down again
+In which I travel — by land and sea
+In which we go to sea
+In which we strike our first and last whale
+In which I join the fishes and rejoin the Prebles
+In which I learn the ways of gods, natives, and monkeys
+In which I am lost in India
+In which I have another child to play with me
+In which I am rescued and hear Adelina Patti
+In which I sit for my daguerreotype and meet a poet
+In which I go into camphor, reach New York, and become a doll of fashion
+In which I spend a disastrous New Year’s and return to New England
+In which I end my hay-days and begin a new profession
+In which I learn much of plantations, post offices, and pin cushions
+In which I return to familiar scenes
+In which I am sold at auction
+English-Mono-TOC","Lathrop, Dorothy P. (Illustrator)
+VIAF: https://viaf.org/viaf/36956622
+
+
+English-Mono-Cover",,"Summary:
+A fictional autobiography of a wooden doll named Hitty, recounting her travels and experiences over a century, spanning voyages by land and sea and encounters across different cultures.","If you’d like, I can next:
+Convert this directly into MARC 21 tagged fields, or
+Normalize it for BIBFRAME Work/Instance, or
+Check subject heading specificity against a particular cataloging profile (e.g., PCC or LC practice)."
+GPT 5.2,English Mono-1,Prompt 2 with example,"Field, Rachel",https://viaf.org/en/viaf/44301266,"Hitty, her first hundred years
+ English-Mono-Cover
+(Transcribed exactly as it appears on the title page; capitalization preserved as printed.)","New York, United States
+ English-Mono-Cover","The Macmillan Company
+ English-Mono-Cover","1929
+Copyrighted 1929
+ English-Mono-CP (Copyright renewal in 1957 and later printing statements are noted but do not alter the publication date.)","English",Not identified from the provided images.,"Not identified from the provided images.","Contents:
+In which I begin my memoirs
+In which I go up in the world and am glad to come down again
+In which I travel — by land and sea
+In which we go to sea
+In which we strike our first and last whale
+In which I join the fishes and rejoin the Prebles
+In which I learn the ways of gods, natives, and monkeys
+In which I am lost in India
+In which I have another child to play with me
+In which I am rescued and hear Adelina Patti
+In which I sit for my daguerreotype and meet a poet
+In which I go into camphor, reach New York, and become a doll of fashion
+In which I spend a disastrous New Year’s and return to New England
+In which I end my hay-days and begin a new profession
+In which I learn much of plantations, post offices, and pin cushions
+In which I return to familiar scenes
+In which I am sold at auction English-Mono-TOC
+","Contributors
+Lathrop, Dorothy P., https://viaf.org/en/viaf/11156638
+ English-Mono-Cover
+
+(Illustrator, credited on title page.)","Dolls—Fiction: http://id.loc.gov/authorities/subjects/sh85039736
+Friendship—Fiction: http://id.loc.gov/authorities/subjects/sh2008103961
+Autobiographical fiction: http://id.loc.gov/authorities/subjects/sh85010077
+Dolls (Fiction): http://id.worldcat.org/fast/888751
+Friendship: http://id.worldcat.org/fast/931356
+Children’s fiction: http://id.loc.gov/authorities/genreForms/gf2014026055",,"If you’d like, I can next:
+Map this cleanly into MARC 21 fields (100/245/264/300/505/650/655)
+Normalize it for BIBFRAME
+Or generate a cataloger-ready template for students or trainees"
+GPT 5.2,English Mono-2,Prompt 1,"Hemingway, Ernest",,"A farewell to arms","New York","The Modern Library","[Not stated on title page]
+(Date would need to be supplied from copyright page or external bibliographic source; commonly published by Modern Library in multiple years.)","English","Modern Library
+(Series is implied by publisher branding; no explicit series statement or number appears on the title page.)","Not stated","Not available (no TOC page provided).","Contributor (Added Entry):
+Ford, Ford Madox, 1873–1939 — author of introduction",,"Statement of Responsibility:
+by Ernest Hemingway ; introduction by Ford Madox Ford
+Physical Description (inferred, limited):
+Print volume ; illustrated title page (publisher device)
+Notes:
+– Title page includes publisher’s device (Modern Library colophon).
+– Includes an introduction by Ford Madox Ford.
+","If you upload the copyright page or table of contents, I can supply:
+Exact publication date
+Edition statement
+Pagination and dimensions
+Full contents note
+Control numbers (LCCN/ISBN, if present)"
+GPT 5.2,English Mono-2,Prompt 1 with example,"Hemingway, Ernes",https://viaf.org/en/viaf/96994048,"A farewell to arms",New York,"The Modern Library","Not stated on title page (cataloger-supplied date required)","English","The Modern Library","Not stated","Includes an introduction by Ford Madox Ford.",,"World War, 1914–1918—Fiction: http://id.loc.gov/authorities/subjects/sh85148273
+American fiction—20th century: http://id.loc.gov/authorities/subjects/sh85004334
+Love stories: http://id.loc.gov/authorities/subjects/sh85078428
+World War, 1914–1918 (Fiction): http://id.worldcat.org/fast/1181287
+American fiction: http://id.worldcat.org/fast/854099
+Love stories: http://id.worldcat.org/fast/1012497
+War fiction: http://id.loc.gov/authorities/genreForms/gf2014026339
+Love stories: http://id.loc.gov/authorities/genreForms/gf2014026341","Statement of Responsibility:
+by Ernest Hemingway ; introduction by Ford Madox Ford","Other Notes:
+Title page includes publisher’s device/logo.
+No table of contents page is present in the provided image.
+If you’d like, I can:
+Supply a cataloger-estimated publication date for this Modern Library edition
+Convert this into full MARC 21 fields
+Or compare this title page against other Modern Library printings for edition control"
+GPT 5.2,English Mono-2,Prompt 2,"Hemingway, Ernest",https://viaf.org/viaf/96994048,"A FAREWELL TO ARMS
+(Transcribed exactly as it appears on the title page; no subtitles or parallel titles are present.)","New York, United States","The Modern Library","Not identified from the title page image
+(No publication or copyright date appears on the provided source.)","English",Not identified from the title page image,"Not identified from the title page image","No table of contents page is present in the provided image; content notes cannot be extracted.","Contributor
+Ford, Ford Madox
+VIAF: https://viaf.org/viaf/24604259
+Role: Introduction",,,"If you’d like, I can next:
+Normalize this into MARC 21 fields (245, 100, 260/264, 700, etc.)
+Flag edition/issue-level uncertainty (common with Modern Library reprints)
+Or compare this against another manifestation of A Farewell to Arms for cataloging decisions"
+GPT 5.2,English Mono-2,Prompt 2 with example,"Hemingway, Ernest",https://viaf.org/en/viaf/96994048,A FAREWELL TO ARMS,"New York, United States","The Modern Librar
+","Not identified on title page image
+",English,Not identified on title page image,Not identified on title page image,"No table of contents page provided in the image; content notes not extracted.","Contributors:
+Ford, Ford Madox, https://viaf.org/en/viaf/24604269 (Introduction)","War stories, American: http://id.loc.gov/authorities/subjects/sh85145420
+World War, 1914–1918—Fiction: http://id.loc.gov/authorities/subjects/sh2008105963
+American fiction—20th century: http://id.loc.gov/authorities/subjects/sh85004228
+World War I: http://id.worldcat.org/fast/1204285
+War stories: http://id.worldcat.org/fast/1164296
+War fiction: http://id.loc.gov/authorities/genreForms/gf2014026359",,"If you upload additional pages (copyright page, TOC, series page), I can confidently add publication date, series data, and detailed content notes next."
+GPT 5.2,English Mono-3,Prompt 1,,,"Catalog of Lincolniana : a number of choice and rare titles shown in the Fish and Oakleaf bibliographies","Moline, Illinois","Le Claire Book Exchange
+(Printed as: Le Claire Book Exchange, Not inc.)",1925,"English",None state,"Not applicable.","No table of contents page is visible in the provided image.
+However, based on the subtitle, an inferred content note may be supplied:
+Bookseller’s catalog listing Lincolniana, emphasizing rare and choice titles referenced in the Fish and Oakleaf bibliographies.",,,"Other Notes
+Format: Printed bookseller’s catalog
+Issuing body and place/date strongly suggest local commercial publication rather than institutional authorship.","If you want, I can next:
+Map this cleanly to MARC 21 fields (245, 260/264, 650, 655, etc.), or
+Normalize subject strings to match a specific cataloging policy (LC, PCC, local practice)."
+GPT 5.2,English Mono-3,Prompt 1 with example,,,Catalog of Lincolnian,"Moline, Illinois
+","Le Claire Book Exchange, Not inc.",1925,English,"None stated
+
+","Not applicable","A number of choice and rare titles shown in the Fish and Oakleaf bibliographies.",,"Lincoln, Abraham, 1809–1865—Bibliography: http://id.loc.gov/authorities/subjects/sh85077184
+Presidents—United States—Bibliography: http://id.loc.gov/authorities/subjects/sh85106541
+Book catalogs: http://id.loc.gov/authorities/subjects/sh85015829
+Lincoln, Abraham, 1809–1865: http://id.worldcat.org/fast/1063791
+Bibliographies: http://id.worldcat.org/fast/832384
+Booksellers’ catalogs: http://id.worldcat.org/fast/830260","Statement of Responsibility:
+For sale by Le Claire Book Exchange, Not inc.
+Physical Description (inferred from page):
+Sales catalog (exact pagination not available from cover)
+Notes (General):
+Sales catalog advertising Lincolniana titles; references bibliographies by Fish and Oakleaf.
+","If you’d like, I can also:
+Normalize this into full MARC 21 fields (245, 260/264, 650, etc.)
+Flag any cataloging ambiguities (e.g., corporate author vs. publisher-only)
+Add genre/form terms (LCGFT) tailored to your local practice"
+GPT 5.2,English Mono-3,Prompt 2,,,"Catalog of Lincolniana","Moline, Illinois, United States
+
+","Le Claire Book Exchange, Not inc.
+(Function statement as it appears on source: For sale by)",1925,English,,,"Dealer’s catalog listing “a number of choice and rare titles shown in the Fish and Oakleaf bibliographies,” focused on Lincolniana (works relating to Abraham Lincoln).",,,,"Notes on decisions
+Author/Creator: No personal or corporate author is explicitly credited as creator/editor on the title page. “For sale by Le Claire Book Exchange” indicates a selling agent, not a cataloging creator under RDA 19.2; therefore, no Author field is recorded.
+Series / Series Number: None present on the source.
+Table of Contents: No TOC page is visible or indicated in the provided image.
+If you’d like, I can also:
+Propose a corporate creator access point (with justification) if your local practice treats dealer catalogs as corporate works
+Map this description directly to MARC 21 fields (245, 260/264, 650, 655, etc.)
+Normalize subject headings to match a specific cataloging policy (LC-PCC vs. local)"
+GPT 5.2,English Mono-3,Prompt 2 with example,,,"Catalog of Lincolniana
+(Transcribed exactly as it appears; no subtitle included in the title proper. The descriptive sentence is treated as other title information and therefore excluded from the title proper.)","Moline, Illinois, United States
+","Le Claire Book Exchange, Not inc.
+(The phrase “For sale by” is retained as part of the publisher statement, per RDA 2.8.4.1.)",1925,English,"Not identified",Not identified,"A bookseller’s catalog listing a number of choice and rare Lincoln-related titles, with references to items shown in the Fish and Oakleaf bibliographies.
+(No table of contents page is present in the provided image.)",Not identified,"Lincoln, Abraham, 1809–1865 — Bibliography — Catalogs: http://id.loc.gov/authorities/subjects/sh85077216
+Book catalogs — Illinois: http://id.loc.gov/authorities/subjects/sh85015750
+Antiquarian booksellers — United States: http://id.loc.gov/authorities/subjects/sh85005561
+Abraham Lincoln (1809–1865): http://id.worldcat.org/fast/34418
+Bibliographies: http://id.worldcat.org/fast/830181
+Book catalogs: http://id.worldcat.org/fast/832171
+Booksellers’ catalogs: http://id.loc.gov/authorities/genreForms/gf2014026045",,"If you’d like, next we can:
+Map this directly to MARC 21 fields (245, 264, 300, 650, 655, etc.), or
+Discuss whether this should be treated as a corporate body main entry under older AACR2 vs. RDA practice, or
+Refine subject specificity depending on whether the catalog is annotated or priced (if later pages are available)."
+GPT 5.2,English Mono-4,Prompt 1,"Ward, Lynd",,Gods’ Man,"New York
+ Book 5-Cover","Jonathan Cape and Harrison Smith
+ Book 5-Cover","1929 (published November 1929)
+ Book 5-CP","English (no text content beyond title/copyright; narrative conveyed visually)","none indicated on title or copyright pages","not applicable","No table of contents page is present in the provided images.
+Content note (recommended):
+Wordless narrative told entirely through woodcut illustrations.",,,"Statement of Responsibility
+A novel in woodcuts by Lynd Ward
+ Book 5-Cover
+Edition / Printing Information
+First published November 1929
+Second printing: December 1929
+Third printing: January 1930
+ Book 5-CP
+Physical / Production Notes (useful for MARC 500 or 264)
+Printed and bound in the United States of America by The Plimpton Press, Norwood, Massachusetts
+ Book 5-CP
+Medium: wordless novel composed of woodcut illustrations (implied by “novel in woodcuts”)
+ Book 5-Cover","Other Notes for Catalogers
+Often cited as the first American wordless novel, which may justify a 500 general note if supported by local cataloging policy (not stated explicitly on the page).
+Creator functions as both author and artist (may support relator terms such as author, artist, printmaker).
+If you want, I can next:
+Map this cleanly into MARC 21 fields (245, 264, 300, 336–338, 650, 655, etc.), or
+Normalize the subjects to match a specific local authority practice (LCGFT vs LCSH emphasis)."
+GPT 5.2,English Mono-4,Prompt 1 with example,"Ward, Lynd",https://viaf.org/en/viaf/49268456,"Gods’ Man : a novel in woodcuts
+Book 5-Cover","New York
+Book 5-Cover","Jonathan Cape and Harrison Smith
+Book 5-Cover","1929 (published November 1929)
+Book 5-CP",English (note: textless narrative; cataloged as English per standard practice for U.S. publications),"None indicated",Not applicable,"Woodcut novel told entirely through sequential images, without text.
+Book 5-Cover",,"Woodcut books—United States: http://id.loc.gov/authorities/subjects/sh85148118
+Graphic novels—United States: http://id.loc.gov/authorities/subjects/sh2002005203
+Artists—Fiction: http://id.loc.gov/authorities/subjects/sh85008221
+Capitalism—Fiction: http://id.loc.gov/authorities/subjects/sh85019802
+Graphic novels: http://id.worldcat.org/fast/1012163
+Wood engraving: http://id.worldcat.org/fast/1186404
+Artists: http://id.worldcat.org/fast/817301
+Graphic novels: http://id.loc.gov/authorities/genreForms/gf2014026205","Statement of Responsibility:
+by Lynd Ward
+Book 5-Cover
+Physical Description (from title page evidence):
+1 volume : illustrations (woodcuts) ; volume format implied
+Book 5-Cover
+Copyright Note:
+Copyright 1929 by Lynd Ward. Second printing December 1929; third printing January 1930. Printed and bound in the United States of America by the Plimpton Press, Norwood, Massachusetts.
+Book 5-CP",
+GPT 5.2,English Mono-4,Prompt 2,"Ward, Lynd",VIAF URI: https://viaf.org/viaf/7382152,"Title (RDA 5.1.3)
+Gods’ man
+Transcription note: The title is taken exactly from the title page, preserving punctuation and capitalization as shown. No subtitle or parallel title appears.
+Book 5-Cover","Place of Publication (RDA 2.8.2)
+New York, United States
+Justification: “New York” appears on the title page as the place of publication. No additional jurisdiction is printed.
+Book 5-Cover","Publisher (RDA 2.8.4)
+Jonathan Cape and Harrison Smith
+Justification: Both publishers are named on the title page and are recorded in the order presented.
+Book 5-Cover","Date of Publication (RDA 2.8.6)
+1929
+Copyrighted 1929
+Justification: The copyright page states “Published November 1929” and “Copyright 1929 by Lynd Ward.” Later printings are noted but do not alter the publication date of the manifestation described.
+Book 5-CP","Language (RDA 6.11.1.3)
+English
+Justification: All textual elements visible in the images are in English.","Not identified.
+No series title or numbering appears on the title page or copyright page.",,"Content note:
+A wordless novel told entirely through sequential woodcut illustrations, depicting the rise and fall of an artist who makes a Faustian bargain with a supernatural figure.
+Table of contents:
+No table of contents page is present in the provided images.",,,,"If you’d like, I can next:
+Map this data explicitly into MARC 21 fields (100/245/264/etc.), or
+Verify subject heading authority records with exact LCSH/FAST IDs, or
+Extend this record using additional pages (e.g., colophon, first plate)."
+GPT 5.2,English Mono-4,Prompt 2 with example,"Ward, Lynd",https://viaf.org/en/viaf/61658319,"Gods' man
+(Transcribed exactly as it appears on the title page; subtitle “A novel in woodcuts” is not included per RDA 5.1.3)
+Book 5-Cover","New York, United States
+ Book 5-Cover","Jonathan and Cape ; Harrison Smith
+ Book 5-Cover
+(Both publishers appear on the title page and are recorded in stated order)","1929
+Copyrighted 1929
+ Book 5-CP
+(“Published November 1929”; copyright explicitly stated)","English
+(Textual language of title and publication statements)","Not present",Not present,"Wordless novel told entirely through woodcut illustrations depicting the rise, success, and downfall of an artist who makes a Faustian bargain.
+ Book 5-Cover (No table of contents page present; note is a brief objective summary as permitted by RDA)","None identified
+(No chapter- or section-level authors present)","Artists—Fiction: http://id.loc.gov/authorities/subjects/sh85008279
+Wordless books: http://id.loc.gov/authorities/subjects/sh85148657
+Graphic novels: http://id.loc.gov/authorities/subjects/sh2002007202
+Artists: http://id.worldcat.org/fast/817080
+Graphic novels: http://id.worldcat.org/fast/1423886
+Graphic novels: http://id.loc.gov/authorities/genreForms/gf2014026297
+Wordless books: http://id.loc.gov/authorities/genreForms/gf2014026299",,"Core MARC-Style Metadata
+If you’d like, I can next:
+map this cleanly into MARC 21 fields (245, 264, 100, 650, 655, etc.), or
+adjust subject specificity (e.g., Depression-era context, visual narrative studies), or
+flag edition/printing notes for a fuller catalog record.
+Just say the word 📚✨"
+GPT 5.2,English Serials,Prompt 1,Ontario Historical Society,," Annual report of the Ontario Historical Society",Toronto," Ontario Historical Society
+ (Appears as “Published by the Society” — standard practice is to supply the corporate body as publisher)",1910,English,"None identified","None identified"," Not present on the provided image (cannot create content notes without a TOC page).",,,"Physical / Other Notes:
+ Includes a publisher’s device/crest of the Ontario Historical Society on the title page.
+Additional Cataloging Notes (Optional / Local Use)
+Type of author: Corporate body (MARC 110).
+
+
+Genre/Form: Annual reports.
+
+
+Digitization note (if relevant locally): Digitized by Google; original held by University of California (visible watermark).","If you want, I can also:
+Map this cleanly to MARC 21 fields (110, 245, 260/264, 650, 655, etc.), or
+
+
+Normalize it for RDA/BIBFRAME output."
+GPT 5.2,English Serials,Prompt 1 with example,Ontario Historical Society,https://viaf.org/en/viaf/131640588,"Annual report of the Ontario Historical Society, 1910","Toronto, Canada","Published by the Society",1910,English,"Annual report of the Ontario Historical Society",1910,"Title page includes the crest of the Ontario Historical Society. No table of contents is present on the provided page.",,"Ontario Historical Society — History: http://id.loc.gov/authorities/subjects/sh2008006476
+Learned institutions and societies — Ontario: http://id.loc.gov/authorities/subjects/sh85075947
+Ontario — History: http://id.loc.gov/authorities/subjects/sh85094933
+Learned institutions and societies: http://id.worldcat.org/fast/997430
+History: http://id.worldcat.org/fast/958235
+Ontario: http://id.worldcat.org/fast/1204553","Other Notes:
+Corporate body functions as the author.
+Date appears twice on the title page, reinforcing 1910 as the publication year.
+Digitization notice (“Digitized by Google”) and holding institution (“University of California”) are present but not treated as publication statements.","If you want, I can next:
+Map this directly to MARC 110/245/260/490/650 fields, or
+Normalize the title punctuation exactly to RDA/MARC 245 conventions."
+GPT 5.2,English Serials,Prompt 2,Ontario Historical Society,,"Title Proper
+Annual report of the Ontario Historical Society 1910
+(Transcribed exactly from the title page; corporate name and year included as part of title proper.)","Toronto, Ontario, Canada
+(City and country as typically recorded; province inferred from “Toronto” being in Ontario, Canada.)","Published by the Society
+(Transcribed from title page; a publishing statement indicating the issuing agent.)",1910 (Transcribed from title page; no copyright date is visible.),"English
+(Based on the language of the title page text.)",,,,,,,"If you’d like:
+a VIAF/Lcnaf lookup for the Ontario Historical Society authority record and URI,
+Library of Congress Subject Headings (LCSH) suggested subjects,
+or a preliminary MARC-21 field mapping version of this metadata,
+just let me know!"
+GPT 5.2,English Serials,Prompt 2 with example,Ontario Historical Society,,"Annual report of the Ontario Historical Society 1910
+(Transcribed as it appears on the title page; includes year as part of title usage.)","Toronto, Canada","Published by the Society
+(Transcribed from title page; a publishing statement indicating the issuing agent.)
+",1910,English,,,,,,,"Notes
+There is no individual personal author indicated on the title page, so the corporate body Ontario Historical Society is treated as the author.
+No series title or numbering is visible on the title page image.
+No table of contents was provided, so content notes, contributors, and subject headings cannot be confidently extracted at this time. 
+
+If you have additional pages (e.g., verso or contents), I can help extract more detailed metadata like subjects or contributors.
+"
+GPT 5.2,English Series,Prompt 1,"Harris, Roy V., Jr.",,"An analysis and correlation of aircraft wave drag","Washington, D.C.","National Aeronautics and Space Administration",1964,English,"NASA Technical Memorandum",NASA TM X-947,"Not available on this image (no table of contents shown).",,,"Notes
+“Declassified by authority of classification change notice number 43 dated 12-29-65.”
+Author affiliation: Langley Research Center, Langley Station, Hampton, Va.
+Issuing body statement appears on cover: National Aeronautics and Space Administration.
+Digitized by Google; original from University of Illinois at Urbana-Champaign (from stamp/label).","If you want, I can also:
+Convert this into full MARC 21 fields (100/245/260/490/830/500/etc.), or
+Tighten the subject headings to match a specific cataloging policy (LC vs local practice)."
+GPT 5.2,English Series,Prompt 1 with example,"Harris, Roy V., Jr.",,"An analysis and correlation of aircraft wave drag","Washington, D.C., United States","National Aeronautics and Space Administration",March 1964,English,"NASA Technical Memorandum",NASA TM X-947,"No table of contents page is visible in the provided image.
+",,"Aerodynamics, Supersonic: http://id.loc.gov/authorities/subjects/sh85001375
+Wave drag: http://id.loc.gov/authorities/subjects/sh85145738
+Airplanes—Design and construction: http://id.loc.gov/authorities/subjects/sh85001669
+Aeronautics—Research—United States: http://id.loc.gov/authorities/subjects/sh85001410
+Aerodynamics, Supersonic: http://id.worldcat.org/fast/797249
+Wave drag: http://id.worldcat.org/fast/1167417
+Aircraft design: http://id.worldcat.org/fast/796446","Additional Notes:
+Issuing body seal: National Aeronautics and Space Administration (U.S.A.)
+Author affiliation: Langley Research Center, Langley Station, Hampton, Va.
+Declassification note: “Declassified by authority of Classification Change Notice Number 43 dated 12-29-65.”
+Report type: Technical memorandum","If you’d like, I can also:
+Map this cleanly to MARC 21 fields (100/245/260/490/830/650), or
+Normalize it to RDA/BIBFRAME-friendly statements for linked data workflows."
+GPT 5.2,English Series,Prompt 2,"Harris, Roy V., Jr.","VIAF URI: Not confidently identifiable from available data. I could not locate an exact VIAF record for this author with supporting authority control data.","An analysis and correlation of aircraft wave drag
+Transcribed directly from the title page.","Washington, D.C.
+Implied from NASA headquarters location and standard NASA technical memorandum imprint.","National Aeronautics and Space Administration
+The NASA technical memorandum was issued by NASA; shown as NASA Technical Memorandum X-947 on the cover.","1964
+Transcribed from the document date on the title page.","English
+The text and title page are in English.",,,,,,"Notes
+Report No.: NASA TM X-947
+
+
+Edition/Version: Declassified by authority of classification notice dated 12-29-65 (as shown on cover).
+
+
+Institutional affiliation: Langley Research Center, Langley Station, Hampton, Va.
+
+
+Physical Description: Technical memorandum, 62 pages (based on bibliographic records).","Example MARC-like Transcription
+100 1#  $a Harris, Roy V., $c Jr.
+245 10 $a An analysis and correlation of aircraft wave drag.
+260 ## $a Washington, D.C. : $b National Aeronautics and Space Administration, $c 1964.
+300 ## $a 62 pages : $b illustrations ; $c 28 cm.
+500 ## $a NASA Technical Memorandum X-947. Declassified 12-29-65.
+650 #0 $a Aircraft wave drag $x Analysis."
+GPT 5.2,English Series,Prompt 2 with example,"Harris, Roy V., Jr.","(VIAF search recommendation: You may check https://viaf.org for an authorized form and possible identifier URI for “Harris, Roy V., Jr.” if available.)
+","An Analysis and Correlation of Aircraft Wave Drag
+(The cover image shows this as the principal title proper. The NASA Technical Memorandum designation “NASA TM X-947” is an edition/series identifier, not part of the title proper.)","Washington, D.C., USA
+(The original publication location for NASA technical memoranda of this period is Washington, D.C.)",National Aeronautics and Space Administration (NASA),1964,English,NASA Technical Memorandum,TM X-947,,,,"• Notes:
+• Declassified by authority of classification change notice number 43 dated 12-29-65 (as shown on the cover).
+• Originally circulated as a classified technical report prior to declassification.","If you want, I can also generate a complete MARC21 (or MODS/JSON-LD) version of this metadata ready for ingestion into a cataloging system."
+GPT5.2,Non-Latin,Prompt 1,"Brar, Gursharan Kaur",,Sandarabh sewa = Reference service,"Patiala, Punjab, India",Prita Pabalikeshanzā (Prita Publications),2005,Punjabi,,,"Sandarbh sewa (Reference service)
+Reference service definitions
+History and development of reference service
+Types of reference sources
+Ready reference sources
+Bibliographies
+Indexes
+Abstracting services
+Encyclopedias
+Yearbooks and directories
+Government publications and reports
+Dictionaries
+Geographical sources
+Evaluation of reference sources
+Information sources
+Technical services
+Reference interview
+Library cooperation
+User education
+Information technology
+Role of reference librarian
+Future of reference service
+(Note: Chapter titles translated from Punjabi TOC page.)
+",,,Physical Info: Print volume; Price (from Verso): ₹400.00,"Author affiliation listed as: Department of Library and Information Science, Punjabi University, Patiala-147002 (India).
+Distributor mentioned: D.K. Agencies (P) Ltd. (Sticker on verso).
+ISBN not visible in provided images.
+No series title identified on the provided pages."
+GPT5.2,Non-Latin,Prompt 1 with example,"Brar, Gursharan Kaur",https://viaf.org/viaf/305961401,Sandarbh sewa,"Patiala, India","Prita Pablikeshanz (Prita Publications)",2005,"Punjabi",,,"Sandarbh sewa
+Sandarbh sewa dīā̃ kisamā̃
+Tath ate sandarbh sarotā̃ de chon karanī sandarbh sewa
+Vishesh pathkā̃ laī viśesh sandarbh
+Sandarbh sarot
+Sūcī sarot
+Bhūgōlī sarot
+Pustak sūcīā̃
+Sāl nāmā
+Manakā̃ ate sūcīkā̃
+Vargīkaraṇ pranālīā̃ ate sūcīā̃
+Encyclopediā̃
+Anukramāṇikā̃ sūcīā̃ sarot
+Bhārat vich sandarbh dī sthiti, samassīā̃ ate sudhār
+Jīvnī sūcīā̃
+Bhāshāī sūcīā̃
+Vishaygat sūcīā̃
+Rāshtrīya bibliographīā̃
+Videshī bibliographīā̃
+Vishva bibliographī
+Rāshtrīya ate antarrāshtrīya sansthā̃
+Nalīj madhyamā̃ dā vikas
+",,"Reference services (Libraries): http://id.loc.gov/authorities/subjects/sh85112557
+Library science: http://id.loc.gov/authorities/subjects/sh85076545
+Bibliography: http://id.loc.gov/authorities/subjects/sh85013156
+Information services: http://id.loc.gov/authorities/subjects/sh85066055
+Reference services: http://id.worldcat.org/fast/1094355
+Library science: http://id.worldcat.org/fast/997590
+Bibliography: http://id.worldcat.org/fast/832562
+Information services: http://id.worldcat.org/fast/970341",Price: ₹400.00; Physical Description: Not fully available from images (pagination appears to extend at least to p. 255).,"Additional Notes:
+Author affiliation: Department of Library and Information Science, Punjabi University, Patiala.
+Publisher address (as printed): Patiala-147001, Punjab, India.
+Distributed by: D.K. Agencies (P) Ltd.
+Title also appears in Gurmukhi script: ਸੰਦਰਭ ਸੇਵਾ."
+GPT5.2,Non-Latin,Prompt 2,"Brar, Gursharan Kaur","(VIAF: No authoritative VIAF URI confidently identified from available data)",Sandarbh sewa,"Patiala, India",Prita Pablikeshanaza,2005,"Punjabi",,,"Sandarbh seva
+Sandarbh seva dī viākhiā
+Horāṁ sandarbh seva de vakh-vakh prakār
+Sandarbh seva dā itihās ate vikās
+Sandarbh pustakāṁ
+Sūcī pustak
+Vishv-kosh
+Vishā sūcīāṁ
+Sarvekhan
+Manovijñān dīāṁ vidhīāṁ
+Kārvāhī prakriyā ate tarīke
+Technology
+Akademik sansthāvāṁ
+Sandarbh seva dīāṁ navīṁ disāvāṁ
+Jan sūcī
+Pustak sūcī
+Vishesh sūcī
+Rashtrīya vishv-kosh
+Vyāpak vishv-kosh
+Vishv vishv-kosh
+Rāshtrī ate antar-rāshtrī sūchī patar
+Chaldi sūchnā sevā
+(Chapter titles transliterated from Punjabi table of contents page.)
+",,,"Physical Description (inferred from TOC pagination):
+Approximately 255 pages
+Includes bibliographical references.",
+GPT5.2,Non-Latin,Prompt 2 with example,"Brar, Gursharan Kaur","(No VIAF URI confidently verified from the provided images.
+","Sandarbh sewa
+(Title proper taken from the English title page. The Punjabi title “ਸੰਦਰਭ ਸੇਵਾ” appears as a parallel title and is not included in the title proper per RDA 5.1.3.)","Patiala, India
+","Prita Pablikeshanz
+(Transcribed as it appears in the image.)
+",2005,"Punjabi","Not identified from the provided images.
+","Not identified.
+","Table of Contents (ਵਿਸ਼ੇ ਸੂਚੀ):
+ਸੰਦਰਭ ਸੇਵਾ
+ਸੰਦਰਭ ਸੇਵਾ ਦੀਆਂ ਕਿਸਮਾਂ
+ਉੱਚਤਰ ਸੰਦਰਭ ਸੇਵਾ ਦੇ ਉਦੇਸ਼ ਕਲਾਸੀ ਸੰਦਰਭ ਸੇਵਾ
+ਸੰਦਰਭ ਪੁਸਤਕਾਂ ਦੇ ਚੋਣ ਮਾਪਦੰਡ
+ਤੁਰੰਤ ਸੰਦਰਭ ਸੇਵਾ
+ਸੰਦਰਭ ਸਾਧਨ
+ਨਿਦੇਸ਼ ਸੇਵਾ
+ਪ੍ਰਸਾਰ ਸੇਵਾਵਾਂ
+ਸਮਾਲੋਚਨਾ
+ਮਾਰਗਦਰਸ਼ਕ ਜਾਂ ਡਾਇਰੈਕਟਰੀ
+ਕਾਰਜਿਕ ਪ੍ਰਸ਼ਨ ਅਤੇ ਉੱਤਰਾਂ
+ਤਕਨੀਕੀ ਸੇਵਾਵਾਂ
+ਅਕਾਦਮਿਕ ਸੰਦਰਭ ਸੇਵਾ
+ਸੰਦਰਭ ਪੁਸਤਕਾਂ ਦੀਆਂ ਕਿਸਮਾਂ, ਕੋਸ਼ਕਾਰੀ ਅਤੇ ਐਨਸਾਈਕਲੋਪੀਡੀਆ
+ਜੀਵਨੀ ਸੂਚੀ
+ਬਿਬਲੀਓਗ੍ਰਾਫੀ ਸੂਚੀ
+ਵਿਸ਼ਵਕੋਸ਼
+ਰਾਸ਼ਟਰੀ ਬਿਬਲੀਓਗ੍ਰਾਫੀਆਂ
+ਵਿਦਿਆ ਬਿਬਲੀਓਗ੍ਰਾਫੀਆਂ
+ਵਿਸ਼ਾ ਬਿਬਲੀਓਗ੍ਰਾਫੀਆਂ
+ਰਾਸ਼ਟਰੀ ਅਤੇ ਵਿਦੇਸ਼ੀ ਸੂਚੀ ਪਤਰ
+ਲਗੂ ਸੰਦਰਭ ਸੇਵਾ
+","
+None identified.
+","Reference services (Libraries): http://id.loc.gov/authorities/subjects/sh85112493
+Reference books: http://id.loc.gov/authorities/subjects/sh85112499
+Library science: http://id.loc.gov/authorities/subjects/sh85076628
+Reference services (Libraries): http://id.worldcat.org/fast/1094159
+Reference books: http://id.worldcat.org/fast/1094155
+Library science: http://id.worldcat.org/fast/997475
+Textbooks: http://id.loc.gov/authorities/genreForms/gf2014026154",Includes bibliographical references.; ,

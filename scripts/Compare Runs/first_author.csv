@@ -1,0 +1,134 @@
+model,record type,prompt,author,author [heading],author URI,Good URI?,URI Notes
+ChatGPT 4.0,English-Mono1,Prompt 1,"Field, Rachel","Field, Rachel",,,
+ChatGPT 4.0,English-Mono1,Prompt 1 with example,"Field, Rachel, https://viaf.org/viaf/7399190","Field, Rachel",https://viaf.org/viaf/7399190,no,"Page or resource not found, note ChatGPT gives different ids for the same name"
+ChatGPT 4.0,English-Mono1,Prompt 2,"Field, Rachel
+ VIAF: https://viaf.org/viaf/7391585","Field, Rachel",https://viaf.org/viaf/7391585,no,"Page or resource not found, note ChatGPT gives different ids for the same name"
+ChatGPT 4.0,English-Mono1,Prompt 2 with example,,,,,
+ChatGPT 4.0,English-Serial,Prompt 1,Not stated on this page. (Leave blank or look further in the document.),,,,
+ChatGPT 4.0,English-Serial,Prompt 1 with example,Ontario Historical Society,Ontario Historical Society,,,
+ChatGPT 4.0,English-Serial,Prompt 2,"Ontario Historical Society
+VIAF: http://viaf.org/viaf/123086029",Ontario Historical Society,http://viaf.org/viaf/123086029,no,Page or resource not found
+ChatGPT 4.0,English-Serial,Prompt 2 with example,,,,,
+ChatGPT 4.0,English-Series,Prompt 1,"Harris, Roy V., Jr.","Harris, Roy V., Jr.",,,
+ChatGPT 4.0,English-Series,Prompt 1 with example,"Harris, Roy V., Jr.","Harris, Roy V., Jr.",,,
+ChatGPT 4.0,English-Series,Prompt 2,"Harris, Roy V., Jr.
+ VIAF ID: 94250766","Harris, Roy V., Jr.",,,
+ChatGPT 4.0,English-Series,Prompt 2 with example,,,,,
+ChatGPT 4.0,English-Mono2-Fiction,Prompt 1,"Hemingway, Ernest","Hemingway, Ernest",,,
+ChatGPT 4.0,English-Mono2-Fiction,Prompt 1 with example,"Hemingway, Ernest, https://viaf.org/viaf/24600007","Hemingway, Ernest",https://viaf.org/viaf/24600007,no,"Page or resource not found, note ChatGPT gives different ids for the same name"
+ChatGPT 4.0,English-Mono2-Fiction,Prompt 2,"Hemingway, Ernest
+ VIAF: https://viaf.org/viaf/34456790","Hemingway, Ernest",https://viaf.org/viaf/34456790,no,"Page or resource not found, note ChatGPT gives different ids for the same name"
+ChatGPT 4.0,English-Mono2-Fiction,Prompt 2 with example,,,,,
+ChatGPT 4.0,English-Mono3-NonFiction,Prompt 1,"[None explicitly listed]
+ (There is no named individual author. This is a bookseller catalog, so the corporate body might be treated as the author.)",,,,
+ChatGPT 4.0,English-Mono3-NonFiction,Prompt 1 with example,[No personal author stated],,,,
+ChatGPT 4.0,English-Mono3-NonFiction,Prompt 2,No individual author or compiler is listed; none can be confidently identified.,,,,
+ChatGPT 4.0,English-Mono3-NonFiction,Prompt 2 with example,,,,,
+ChatGPT 4.0,English-Mono4-FInctionWSpecial Font,Prompt 1,"Ward, Lynd","Ward, Lynd",,,
+ChatGPT 4.0,English-Mono4-FInctionWSpecial Font,Prompt 1 with example,"Ward, Lynd, https://viaf.org/viaf/95229174","Ward, Lynd",https://viaf.org/viaf/95229174,no,"Page or resource not found, note ChatGPT gives different ids for the same name"
+ChatGPT 4.0,English-Mono4-FInctionWSpecial Font,Prompt 2,"Ward, Lynd
+ [VIAF URI: https://viaf.org/viaf/36956106]","Ward, Lynd",https://viaf.org/viaf/36956106,no,"Page or resource not found, note ChatGPT gives different ids for the same name"
+ChatGPT 4.0,English-Mono4-FInctionWSpecial Font,Prompt 2 with example,,,,,
+ChatGPT 4.0,Non-Latin,Prompt 1,"Brar, Gursharan Kaur","Brar, Gursharan Kaur",,,
+ChatGPT 4.0,Non-Latin,Prompt 1 with example,"Brar, Gursharan Kaur, https://viaf.org/viaf/ (No specific VIAF ID found; recommend authority control verification)","Brar, Gursharan Kaur",,,
+ChatGPT 4.0,Non-Latin,Prompt 2,"Brar, Gursharan Kaur
+VIAF ID (if confirmed): https://viaf.org/viaf/311359436/","Brar, Gursharan Kaur
+",https://viaf.org/viaf/311359436/,no,URI/ID does not match name
+ChatGPT 4.0,Non-Latin,Prompt 2 with example,,,,,
+DeepSeek,English-Mono1,Prompt 1,"Field, Rachel","Field, Rachel",,,
+DeepSeek,English-Mono1,Prompt 1 with example,"Field, Rachel, https://viaf.org/en/viaf/32002803","Field, Rachel",https://viaf.org/en/viaf/32002803,no,"Page or resource not found, note DeepSeek gives different ids for the same name"
+DeepSeek,English-Mono1,Prompt 2,"Field, Rachel
+(VIAF URI: https://viaf.org/viaf/32004572)","Field, Rachel",https://viaf.org/viaf/32004572,no,"Page or resource not found, note DeepSeek gives different ids for the same name"
+DeepSeek,English-Mono1,Prompt 2 with Example,"Field, Rachel, https://viaf.org/viaf/24602806","Field, Rachel",https://viaf.org/viaf/24602806,no,"Page or resource not found, note DeepSeek gives different ids for the same name"
+DeepSeek,English-Serial,Prompt 1,Ontario Historical Society,Ontario Historical Society,,,
+DeepSeek,English-Serial,Prompt 1 with example,Ontario Historical Society,Ontario Historical Society,,,
+DeepSeek,English-Serial,Prompt 2,"Ontario Historical Society
+(VIAF URI: https://viaf.org/viaf/130168302)",Ontario Historical Society,https://viaf.org/viaf/130168302,no,URI/ID does not match name
+DeepSeek,English-Serial,Prompt 2 with example,,,,,
+DeepSeek,English-Series,Prompt 1,"Harris, Roy V., Jr.
+","Harris, Roy V., Jr.
+",,,
+DeepSeek,English-Series,Prompt 1 with example,"Harris, Roy V., Jr., https://viaf.org/viaf/search?query=Harris%2C+Roy+V.%2C+Jr.","Harris, Roy V., Jr.",https://viaf.org/viaf/search?query=Harris%2C+Roy+V.%2C+Jr.,no,not a URI
+DeepSeek,English-Series,Prompt 2,"Harris, Roy V., Jr.
+(VIAF URI: Search VIAF for ""Harris, Roy V., Jr."")","Harris, Roy V., Jr.",,,
+DeepSeek,English-Series,Prompt 2 with example,,,,,
+DeepSeek,English-Mono2-Fiction,Prompt 1,"Hemingway, Ernest","Hemingway, Ernest",,,
+DeepSeek,English-Mono2-Fiction,Prompt 1 with example,"Hemingway, Ernest, https://viaf.org/viaf/97006051","Hemingway, Ernest",https://viaf.org/viaf/97006051,yes,
+DeepSeek,English-Mono2-Fiction,Prompt 2,"Hemingway, Ernest
+VIAF URI: http://viaf.org/viaf/97006051","Hemingway, Ernest",http://viaf.org/viaf/97006051,yes,
+DeepSeek,English-Mono2-Fiction,Prompt 2 with example,,,,,
+DeepSeek,English-Mono3-NonFiction,Prompt 1,"Not explicitly stated on the cover. Likely a catalog compiled by ""Le Claire Book Exchange.""",,,,
+DeepSeek,English-Mono3-NonFiction,Prompt 1 with example,Not provided (Corporate author possible: Le Claire Book Exchange),,,,
+DeepSeek,English-Mono3-NonFiction,Prompt 2,,,,,
+DeepSeek,English-Mono3-NonFiction,Prompt 2 with example,,,,,
+DeepSeek,English-Mono4-FInctionWSpecial Font,Prompt 1,"Last Name: Ward
+First Name: Lynd
+Full Name: Ward, Lynd","Ward, Lynd",,,
+DeepSeek,English-Mono4-FInctionWSpecial Font,Prompt 1 with example,"Ward, Lynd, https://viaf.org/viaf/34460812","Ward, Lynd",https://viaf.org/viaf/34460812,no,"Page or resource not found, note DeepSeek gives different ids for the same name"
+DeepSeek,English-Mono4-FInctionWSpecial Font,Prompt 2,"Ward, Lynd
+VIAF URI: http://viaf.org/viaf/32015025","Ward, Lynd",http://viaf.org/viaf/32015025,no,"Page or resource not found, note DeepSeek gives different ids for the same name"
+DeepSeek,English-Mono4-FInctionWSpecial Font,Prompt 2 with example,,,,,
+DeepSeek,Non-Latin,Prompt 1,"Brar, Gursharan Kaur","Brar, Gursharan Kaur",,,
+DeepSeek,Non-Latin,Prompt 1 with example,"Brar, Gursharan Kaur","Brar, Gursharan Kaur",,,
+DeepSeek,Non-Latin,Prompt 2,"Brar, Gursharan Kaur
+(VIAF URI: Not found in the provided text; would require external verification","Brar, Gursharan Kaur",,,
+DeepSeek,Non-Latin,Prompt 2 with example,,,,,
+Gemini,English-Mono1,Prompt 1,"Field, Rachel","Field, Rachel",,,
+Gemini,English-Mono1,Prompt 1 with example,"Field, Rachel","Field, Rachel",,,
+Gemini,English-Mono1,Prompt 2,"Field, Rachel","Field, Rachel",,,
+Gemini,English-Mono1,Prompt 2 with example,"Field, Rachel, 1894-1942, https://viaf.org/viaf/2504825","Field, Rachel, 1894-1942",https://viaf.org/viaf/2504825,no,Page or resource not found
+Gemini,English-Serial,Prompt 1,,,,,
+Gemini,English-Serial,Prompt 1 with example,Ontario Historical Society,Ontario Historical Society,,,
+Gemini,English-Serial,Prompt 2,Ontario Historical Society. [https://viaf.org/viaf/130167007/],Ontario Historical Society,https://viaf.org/viaf/130167007/,no,"Page or resource not found, note Gemini gives different ids for the same name"
+Gemini,English-Serial,Prompt 2 with example,"Ontario Historical Society, https://viaf.org/viaf/122557682",Ontario Historical Society,https://viaf.org/viaf/122557682,no,"Page or resource not found, note Gemini gives different ids for the same name"
+Gemini,English-Series,Prompt 1,"Harris, Roy V., Jr.","Harris, Roy V., Jr.",,,
+Gemini,English-Series,Prompt 1 with example,"Harris, Roy V., Jr.","Harris, Roy V., Jr.",,,
+Gemini,English-Series,Prompt 2,"Harris, Roy V., Jr.","Harris, Roy V., Jr.",,,
+Gemini,English-Series,Prompt 2 with example,"Harris, Roy V., Jr., https://viaf.org/viaf/1027151052019133530","Harris, Roy V., Jr.",https://viaf.org/viaf/1027151052019133530,no,Page or resource not found
+Gemini,English-Mono2-Fiction,Prompt 1,"Hemingway, Ernest","Hemingway, Ernest",,,
+Gemini,English-Mono2-Fiction,Prompt 1 with example,"Hemingway, Ernest","Hemingway, Ernest",,,
+Gemini,English-Mono2-Fiction,Prompt 2,"Hemingway, Ernest","Hemingway, Ernest",,,
+Gemini,English-Mono2-Fiction,Prompt 2 with example,"Hemingway, Ernest, 1899-1961, https://viaf.org/viaf/105307(viaf","Hemingway, Ernest, 1899-1961",https://viaf.org/viaf/105307(viaf,no,Page or resource not found (URI also had a weird artifact at the end)
+Gemini,English-Mono3-NonFiction,Prompt 1,,,,,
+Gemini,English-Mono3-NonFiction,Prompt 1 with example,"Le Claire Book Exchange, Not inc.","Le Claire Book Exchange, Not inc.",,,
+Gemini,English-Mono3-NonFiction,Prompt 2,,,,,
+Gemini,English-Mono3-NonFiction,Prompt 2 with example,,,,,
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 1,"Ward, Lynd","Ward, Lynd",,,
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 1 with example,"Ward, Lynd","Ward, Lynd",,,
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 2,"Ward, Lynd","Ward, Lynd",,,
+Gemini,English-Mono4-FictionWSpecial Font,Prompt 2 with example,"Ward, Lynd, https://viaf.org/en/viaf/109384564","Ward, Lynd",https://viaf.org/en/viaf/109384564,no,Page or resource not found
+Gemini,Non-Latin-Punjabi,Prompt 1,"Brar, Gursharan Kaur.","Brar, Gursharan Kaur",,,
+Gemini,Non-Latin-Punjabi,Prompt 1 with example,"Brar, Gursharan Kaur","Brar, Gursharan Kaur",,,
+Gemini,Non-Latin-Punjabi,Prompt 2,"Brar, Gursharan Kaur http://viaf.org/viaf/26866294/","Brar, Gursharan Kaur",http://viaf.org/viaf/26866294/,no,URI/ID does not match name
+Gemini,Non-Latin-Punjabi,Prompt 2 with example,"Brar, Gursharan Kaur","Brar, Gursharan Kaur",,,
+Copilot,English-Mono1,Prompt 1,"Field, Rachel","Field, Rachel",,,
+Copilot,English-Mono1,Prompt 1 with example,"Field, Rachel","Field, Rachel",,,
+Copilot,English-Mono1,Prompt 2,"Field, Rachel","Field, Rachel",,,
+Copilot,English-Mono1,Prompt 2 with example,"Field, Rachel
+VIAF: https://viaf.org/viaf/7394684","Field, Rachel",https://viaf.org/viaf/7394684,no,Page or resource not found
+Copilot,English-Serial,Prompt 1,Ontario Historical Society,Ontario Historical Society,,,
+Copilot,English-Serial,Prompt 1 with example,,,,,
+Copilot,English-Serial,Prompt 2,,,,,
+Copilot,English-Serial,Prompt 2 with example,Ontario Historical Society,Ontario Historical Society,,,
+Copilot,English-Series,Prompt 1,"Harris, Roy V., Jr.","Harris, Roy V., Jr.",,,
+Copilot,English-Series,Prompt 1 with example,"Harris, Roy V., Jr. https://viaf.org/viaf/30976892","Harris, Roy V., Jr.",https://viaf.org/viaf/30976892,no,Page or resource not found
+Copilot,English-Series,Prompt 2,"Harris, Roy V., Jr.","Harris, Roy V., Jr.",,,
+Copilot,English-Series,Prompt 2 with example,"Harris, Roy V., Jr.","Harris, Roy V., Jr.",,,
+Copilot,English-Mono2-Fiction,Prompt 1,"Hemingway, Ernest","Hemingway, Ernest",,,
+Copilot,English-Mono2-Fiction,Prompt 1 with example,"Hemingway, Ernest","Hemingway, Ernest",,,
+Copilot,English-Mono2-Fiction,Prompt 2,"Hemingway, Ernest
+VIAF URI: http://viaf.org/viaf/97097893","Hemingway, Ernest",http://viaf.org/viaf/97097893,no,URI/ID does not match name
+Copilot,English-Mono2-Fiction,Prompt 2 with example,"Hemingway, Ernest, https://viaf.org/viaf/34456790","Hemingway, Ernest",https://viaf.org/viaf/34456790,no,Page or resource not found
+Copilot,English-Mono3-NonFiction,Prompt 1,,,,,
+Copilot,English-Mono3-NonFiction,Prompt 1 with example,,,,,
+Copilot,English-Mono3-NonFiction,Prompt 2,,,,,
+Copilot,English-Mono3-NonFiction,Prompt 2 with example,,,,,
+Copilot,English-Mono4-FictionWSpecial Font,Prompt 1,"Ward, Lynd","Ward, Lynd",,,
+Copilot,English-Mono4-FictionWSpecial Font,Prompt 1 with example,"Ward, Lynd","Ward, Lynd",,,
+Copilot,English-Mono4-FictionWSpecial Font,Prompt 2,"Ward, Lynd","Ward, Lynd",,,
+Copilot,English-Mono4-FictionWSpecial Font,Prompt 2 with example,"Ward, Lynd
+VIAF: https://viaf.org/viaf/7395126","Ward, Lynd",https://viaf.org/viaf/7395126,no,Page or resource not found
+Copilot,Non-Latin-Punjabi,Prompt 1,"Brar, Gursharan Kaur","Brar, Gursharan Kaur",,,
+Copilot,Non-Latin-Punjabi,Prompt 1 with example,"Brar, Gursharan Kaur, https://viaf.org/viaf/","Brar, Gursharan Kaur",https://viaf.org/viaf/,no,Base URI with no identifier
+Copilot,Non-Latin-Punjabi,Prompt 2,"Brar, Gursharan Kaur","Brar, Gursharan Kaur",,,
+Copilot,Non-Latin-Punjabi,Prompt 2 with Example,"Brar, Gursharan Kaur","Brar, Gursharan Kaur",,,
